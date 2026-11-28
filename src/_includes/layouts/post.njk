@@ -1,0 +1,67 @@
+---
+layout: layouts/base.njk
+---
+
+<article class="mb-10">
+    <header class="mb-5">
+        <h1 class="font-medium">{{ title }}</h1>
+        <div id="article-meta" class="mt-1.5">
+            <p class="mt-2 text-black/50">
+                <time datetime="{{ page.date }}">
+                    {{ page.date | date }}
+                </time>
+                · {{ content | readingTime }} мин чтения
+            </p>
+        </div>
+    </header>
+
+    <div class="post-content">
+
+        {{ content | safe }}
+
+    </div>
+
+    <div class="mt-14">
+        <div class="flex flex-col md:flex-row gap-6">
+            
+            Теги: 
+
+            {% if tags %}
+            <ul class="flex flex-wrap gap-6">
+                {% for tag in tags %}
+                {% if tag != "posts" %}
+                <li class="flex">
+                    <a class="" href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
+                </li>
+                {% endif %}
+                {% endfor %}
+            </ul>
+            {% endif %}
+    
+        </div>
+    </div>
+</article>
+
+{% set relatedPosts = collections.posts | relatedPosts(tags, page.url, 3) %}
+
+{% if relatedPosts | length %}
+    <section class="mt-24">
+        <h2 class="mb-4 font-medium">
+            Читайте также
+        </h2>
+
+        <ul class="space-y-4">
+            {% for post in relatedPosts %}
+            <li class="flex">
+                <a class="" href="{{ post.url }}">
+                    {{ post.data.title }}
+                </a>
+            </li>                      
+            {% endfor %}
+        </ul>
+    </section>
+{% endif %}
+
+<nav class="mt-12">
+    <a href="/">← Все заметки</a>
+</nav>

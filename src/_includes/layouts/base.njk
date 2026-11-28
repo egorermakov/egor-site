@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru" class="scrollbar-gutter-stable">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<!-- Robots -->
+	{% if noindex %}
+	<meta name="robots" content="noindex, follow">
+	<meta name="yandex" content="noindex, follow">
+	{% endif %}
+
+	<!-- Title -->
+	<title>{% if metatitle %}{{ metatitle }}{% elif tag %}Тег: {{ tag.name }}{% else %}{{ title }}{% endif %}</title>
+
+	<!-- SEO -->
+	{% if metatitle %}
+	<meta name="title" content="{{ metatitle }}">
+	{% endif %}
+
+	{% if metadescription %}
+	<meta name="description" content="{{ metadescription }}">
+	{% endif %}
+
+	<meta name="author" content="{{ site.author.name }}">
+
+	<!-- Canonical -->
+	{% if site.url and page.url %}
+	<link rel="canonical" href="{{ site.url + page.url }}">
+	{% endif %}
+
+	<!-- Open Graph -->
+	<meta property="og:type" content="website">
+	<meta property="og:locale" content="ru_RU">
+	<meta property="og:site_name" content="{{ site.author.name }}">
+
+	{% if site.url and page.url %}
+	<meta property="og:url" content="{{ site.url + page.url }}">
+	{% endif %}
+
+	{% if metatitle %}
+	<meta property="og:title" content="{{ metatitle }}">
+	{% endif %}
+
+	{% if metadescription %}
+	<meta property="og:description" content="{{ metadescription }}">
+	{% endif %}
+
+	{% if site.url and image %}
+	<meta property="og:image" content="{{ site.url + image }}">
+	{% endif %}
+
+	{% if imageAlt %}
+	<meta property="og:image:alt" content="{{ imageAlt }}">
+	{% endif %}
+
+	<!-- Twitter Cards -->
+	<meta name="twitter:card" content="summary_large_image">
+
+	{% if site.url and page.url %}
+	<meta name="twitter:url" content="{{ site.url + page.url }}">
+	{% endif %}
+
+	{% if metatitle %}
+	<meta name="twitter:title" content="{{ metatitle }}">
+	{% endif %}
+
+	{% if metadescription %}
+	<meta name="twitter:description" content="{{ metadescription }}">
+	{% endif %}
+
+	{% if site.url and image %}
+	<meta name="twitter:image" content="{{ site.url + image }}">
+	{% endif %}
+
+	{% if site.author.twitter %}
+	<meta name="twitter:creator" content="{{ site.author.twitter }}">
+	{% endif %}
+
+	<!-- Theme -->
+	<meta name="theme-color" content="#fafafa">
+
+	<!-- Styles -->
+	<link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+
+<body class="min-h-dvh flex flex-col p-4 md:p-8 bg-white text-[#1d1d1f] font-sans text-base leading-relaxed">
+
+	<header class="w-full max-w-2xl">
+		<a href="/" class="p-0 flex w-fit flex-col text-inherit bg-transparent hover:bg-transparent hover:text-inherit">
+			<span class="font-medium">
+				{% if page.url == "/" %}
+					<h1>{{ site.author.name }}</h1>
+				{% else %}
+					<p>{{ site.author.name }}</p>
+				{% endif %}
+			</span>
+			<p class="text-black/50">{{ site.author.descriptor }}</p>
+		</a>
+
+		<nav class="mt-14 flex gap-6">
+			<a href="/">Заметки</a>
+			<a href="/about/">Обо мне</a>
+		</nav>
+	</header>
+
+	<main class="w-full max-w-2xl mt-14 flex-1">
+		{{ content | safe }}
+	</main>
+
+	<footer class="w-full max-w-2xl mt-auto pt-24">
+		<nav class="flex flex-wrap gap-6">
+			{% for contact in site.contacts %}
+					{% include "components/contact-link.njk" %}
+			{% endfor %}
+
+		</nav>
+		<div class="mt-6 text-black/50 text-sm flex flex-wrap gap-x-6">
+			<div>&copy; 2026 {{ site.author.name }}</div>
+			<!-- <a href="/polyce/">Политика конфиденциальности</a> -->
+			<!-- <a href="">Политика использования cookie</a> -->
+		</div>
+	</footer>
+
+	<!-- {% include "components/cookie-banner.njk" %} -->
+
+	<!-- <script type="module" src="/assets/js/main.js"></script> -->
+</body>
+</html>

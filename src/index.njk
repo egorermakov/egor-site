@@ -1,0 +1,18 @@
+---
+layout: layouts/base.njk
+title: "Егор Ермаков — личный блог"
+metatitle: "Егор Ермаков — личный блог"
+metadescription: "Заметки о веб-разработке, PHP, WordPress, Laravel и собственных проектах."
+---
+
+<section class="mb-9">
+	<h2 class="mb-4 font-medium">Заметки</h2>
+	<div class="space-y-4">
+
+		{% for post in collections.posts | reverse %}
+			{% include "components/post-item.njk" %}
+		{% endfor %}			
+
+	</div>
+</section>
+	

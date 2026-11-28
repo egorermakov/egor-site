@@ -1,0 +1,16 @@
+---
+title: Теги
+permalink: /tags/index.html
+layout: layouts/base.njk
+---
+
+<h1 class="mb-4 font-medium">{{ title }}</h1>
+
+<ul class="space-y-4">
+	{% for tag, posts in collections.tagPosts %}
+	<li class="flex">
+		<a href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
+		({{ posts.length }})
+	</li>
+	{% endfor %}
+</ul>

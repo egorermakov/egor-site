@@ -1,0 +1,10 @@
+<article>
+	<a href="{{ post.url }}" class="flex flex-col md:items-center md:flex-row w-full justify-between text-black rounded-lg *:transition-colors **:duration-150 hover:*:text-black">
+		<div class="flex gap-2 items-center">
+			<h3>{{ post.data.title }}</h3>
+		</div>
+			
+		
+		<span class="text-[#999]">{{ post.date | date }}</span>
+	</a>
+</article>

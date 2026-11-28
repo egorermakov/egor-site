@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@layer base {
+    body {
+        min-height: 100vh;
+        -webkit-font-smoothing: antialiased;
+    }
+    
+    a,
+    button {
+        @apply text-black/50 hover:text-black no-underline;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        @apply text-neutral-900;
+    }
+}
+
+@layer components {
+
+    /* Paragraphs */
+    .post-content p {
+        @apply my-4;
+    }
+
+    .post-content p:last-child {
+        @apply mb-0;
+    }
+
+    /* Headings */
+    .post-content h2,
+    .post-content h3,
+    .post-content h4 {
+        @apply mt-12 mb-4 leading-snug font-medium;
+    }
+
+    /* Lists */
+    .post-content ul,
+    .post-content ol {
+        @apply space-y-4;
+    }
+
+    .post-content ul {
+        @apply list-disc pl-4;
+    }
+
+    .post-content ol {
+        @apply list-decimal pl-5;
+    }
+
+    /* Blockquote */
+    .post-content blockquote {
+        @apply my-5 pl-4 text-black/60;
+    }
+
+    /* Inline code */
+    .post-content :not(pre)>code {
+        @apply p-0.5 bg-black/5 rounded-sm text-sm;
+    }
+
+    /* Code blocks */
+    .post-content pre {
+        @apply my-5 overflow-x-auto rounded rounded-md bg-black/5 p-4 leading-relaxed normal-case text-sm;
+    }
+    
+    /* Images */
+    .post-content img {
+        @apply my-5 block h-auto max-w-full border border-[oklch(0.92_0_0)];
+    }
+    
+    /* Tables */
+    .post-content table {
+        @apply my-5 w-full border-collapse text-base;
+    }
+
+    .post-content th {
+        @apply pb-2 text-left font-semibold;
+    }
+
+    .post-content td {
+        @apply py-2 pr-4 align-top;
+    }
+
+    /* Horizontal rule */
+    .post-content hr {
+        @apply my-8 border-0 border-t border-black/10;
+    }
+
+    /* Strong / emphasis */
+    .post-content strong {
+        @apply font-semibold;
+    }
+
+    .post-content em {
+        @apply italic;
+    }
+}
+
+/* Темная тема */
+/* @media (prefers-color-scheme: dark) {
+    a.text-\[\#0000ee\],
+    button.text-\[\#0000ee\],
+    a.text-\[\#0000ee\]:hover,
+    button.text-\[\#0000ee\]:hover {
+        color: #8ab4f8;
+    }
+
+    .post-content {
+        @apply text-neutral-200;
+    }
+
+    .post-content a {
+        @apply text-blue-400;
+    }
+
+    .post-content blockquote {
+        @apply text-white/60;
+    }
+
+    .post-content code {
+        background-color: #242424;
+    }
+
+    .post-content pre {
+        background-color: #242424;
+    }
+
+    .post-content hr {
+        border-color: rgb(255 255 255 / 15%);
+    }
+} */
