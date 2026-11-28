@@ -58,12 +58,12 @@
 
     /* Inline code */
     .post-content :not(pre)>code {
-        @apply p-0.5 bg-black/5 rounded-sm text-sm;
+        @apply p-0.5 bg-black/5 rounded-sm text-base;
     }
 
     /* Code blocks */
     .post-content pre {
-        @apply my-5 overflow-x-auto rounded rounded-md bg-black/5 p-4 leading-relaxed normal-case text-sm;
+        @apply my-5 overflow-x-auto rounded rounded-md bg-black/5 p-4 leading-relaxed normal-case text-base;
     }
     
     /* Images */
