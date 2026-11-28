@@ -8,7 +8,7 @@
     
     a,
     button {
-        @apply text-black/50 hover:text-black no-underline;
+        @apply text-[#999] hover:text-black no-underline;
     }
 
     h1,
