@@ -9,10 +9,12 @@ import { configurePosts } from "./src/_config/posts.js";
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(EleventyVitePlugin, {
     viteOptions: {
+      publicDir: "public",
       plugins: [tailwindcss()],
     },
   });
 
+  eleventyConfig.addPassthroughCopy("src/sitemap.njk");
   eleventyConfig.addPassthroughCopy("src/assets");
 
   eleventyConfig.addPassthroughCopy(
