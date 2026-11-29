@@ -3,6 +3,14 @@ layout: layouts/base.njk
 title: "Егор Ермаков — личный блог"
 metatitle: "Егор Ермаков — личный блог"
 metadescription: "Заметки о веб-разработке, PHP, WordPress, Laravel и собственных проектах."
+pagination:
+  data: collections.posts
+  size: 10
+  alias: notes
+  reverse: true
+
+permalink: "{% if pagination.pageNumber == 0 %}/index.html{% else %}/page/{{ pagination.pageNumber + 1 }}/index.html{%
+endif %}"
 ---
 
 <section class="post-list">
@@ -14,9 +22,11 @@ metadescription: "Заметки о веб-разработке, PHP, WordPress,
 		<div class="list-header__cell">Дата</div>
 	</div>
 
-	{% for post in collections.posts | reverse %}
+	{% for post in notes %}
 		{% include "components/list-row.njk" %}
 	{% endfor %}
+
+	{% include "partials/pagination.njk" %}
 </section>
 
 {% include "partials/about.njk" %}
