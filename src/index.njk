@@ -6,7 +6,7 @@ metadescription: "Заметки о веб-разработке, PHP, WordPress,
 pagination:
   data: collections.posts
   size: 10
-  alias: notes
+  alias: posts
   reverse: true
 
 permalink: "{% if pagination.pageNumber == 0 %}/index.html{% else %}/page/{{ pagination.pageNumber + 1 }}/index.html{%
@@ -22,7 +22,7 @@ endif %}"
 		<div class="list-header__cell">Дата</div>
 	</div>
 
-	{% for post in notes %}
+	{% for post in posts %}
 		{% include "components/list-row.njk" %}
 	{% endfor %}
 

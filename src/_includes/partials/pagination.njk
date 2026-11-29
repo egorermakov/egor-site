@@ -1,34 +1,41 @@
-<nav class="notes-pagination" aria-label="Переключение страниц заметок">
-	<p class="pagination-summary">
-		Страница {{ pagination.pageNumber + 1 }} из {{ pagination.pages.length }}
-	</p>
 
-	<div class="pagination-controls">
-		{% if pagination.href.previous %}
-		<a class="pagination-step" href="{{ pagination.href.previous }}#notes">
-			Назад
-		</a>
-		{% else %}
-		<span class="pagination-step" aria-disabled="true">
-			Назад
-		</span>
-		{% endif %}
+<nav class="posts-pagination" aria-label="Переключение страниц заметок">
+    <p class="pagination-summary">
+        Страница {{ pagination.pageNumber + 1 }} из {{ pagination.pages.length }}
+    </p>
 
-		{% for href in pagination.hrefs %}
-		<a class="pagination-number" href="{{ href }}#notes" aria-label="Страница {{ loop.index }}" {% if
-			pagination.pageNumber==loop.index0 %} aria-current="page" {% endif %}>
-			{{ loop.index }}
-		</a>
-		{% endfor %}
+    <div class="pagination-controls">
+        {% if pagination.href.previous %}
+            <a class="pagination-step" href="{{ pagination.href.previous }}#posts">
+                Назад
+            </a>
+        {% else %}
+            <span class="pagination-step" aria-disabled="true">
+                Назад
+            </span>
+        {% endif %}
 
-		{% if pagination.href.next %}
-		<a class="pagination-step" href="{{ pagination.href.next }}#notes" aria-label="Следующая страница">
-			Далее
-		</a>
-		{% else %}
-		<span class="pagination-step" aria-disabled="true">
-			Далее
-		</span>
-		{% endif %}
-	</div>
+        {% for href in pagination.hrefs %}
+            <a
+                class="pagination-number"
+                href="{{ href }}#posts"
+                aria-label="Страница {{ loop.index }}"
+                {% if pagination.pageNumber == loop.index0 %}
+                    aria-current="page"
+                {% endif %}
+            >
+                {{ loop.index }}
+            </a>
+        {% endfor %}
+
+        {% if pagination.href.next %}
+            <a class="pagination-step" href="{{ pagination.href.next }}#posts" aria-label="Следующая страница">
+                Далее
+            </a>
+        {% else %}
+            <span class="pagination-step" aria-disabled="true">
+                Далее
+            </span>
+        {% endif %}
+    </div>
 </nav>

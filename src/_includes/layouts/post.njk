@@ -2,66 +2,67 @@
 layout: layouts/base.njk
 ---
 
-<article class="mb-10">
-    <header class="mb-5">
-        <h1 class="font-medium">{{ title }}</h1>
-        <div id="article-meta" class="mt-1.5">
-            <p class="mt-2 text-[#999]">
-                <time datetime="{{ page.date }}">
-                    {{ page.date | date }}
-                </time>
-                · {{ content | readingTime }} мин чтения
-            </p>
+<div class="note-layout">
+    <article class="note-article">
+
+        <p class="note-meta">
+            <time datetime="{{ page.date }}">
+                {{ page.date | date }}
+            </time>
+            · {{ content | readingTime }} мин чтения
+        </p>
+
+        <h1>{{ title }}</h1>
+
+        <div class="note-content">
+            {{ content | safe }}
         </div>
-    </header>
 
-    <div class="post-content">
-
-        {{ content | safe }}
-
-    </div>
-
-    <div class="mt-14">
-        <div class="flex flex-col md:flex-row gap-6">
-            
-            Теги: 
-
-            {% if tags %}
-            <ul class="flex flex-wrap gap-6">
-                {% for tag in tags %}
-                {% if tag != "posts" %}
-                <li class="flex">
-                    <a class="" href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
-                </li>
-                {% endif %}
-                {% endfor %}
-            </ul>
+        {% if tags %}
+        <div class="note-tags note-article-tags" aria-label="Теги статьи">
+                        {% for tag in tags %}
+                            {% if tag != " posts" %} <a class="note-tag" href="/tags/{{ tag | slugify }}/">{{ tag
+            }}</a>
             {% endif %}
-    
-        </div>
-    </div>
-</article>
-
-{% set relatedPosts = collections.posts | relatedPosts(tags, page.url, 3) %}
-
-{% if relatedPosts | length %}
-    <section class="mt-24">
-        <h2 class="mb-4 font-medium">
-            Читайте также
-        </h2>
-
-        <ul class="space-y-4">
-            {% for post in relatedPosts %}
-            <li class="flex">
-                <a class="" href="{{ post.url }}">
-                    {{ post.data.title }}
-                </a>
-            </li>                      
             {% endfor %}
-        </ul>
-    </section>
-{% endif %}
+        </div>
+        {% endif %}
 
-<nav class="mt-12">
-    <a href="/">← Все заметки</a>
-</nav>
+    </article>
+
+    <aside class="note-sidebar" aria-label="Информация о заметке">
+        {% set nextPost = collections.posts | getNextCollectionItem(page) %}      
+        
+        {% if nextPost %}
+        <section class="note-sidebar-card">
+            <p class="note-sidebar-eyebrow">СЛЕДУЮЩАЯ СТАТЬЯ</p>
+            <h2 id="next-note-title">
+                <a class="next-note-link" href="{{ nextPost.url }}">{{ nextPost.data.title }}</a></h2>
+
+                <p class="note-sidebar-summary">{{ nextPost.data.metadescription }}</p>
+        </section>
+        {% endif %}
+
+        {% set relatedPosts = collections.posts | relatedPosts(tags, page.url, 3) %}
+        
+        {% if relatedPosts | length %}
+            <section class="related-posts">
+                <h2 class="related-posts-title">
+                    Читайте также
+                </h2>
+            
+                <ul class="related-posts-list">
+                    {% for post in relatedPosts %}
+                    <li>
+                        <a class="related-note-link" href="{{ post.url }}">
+                            <span>{{ post.data.title }}</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </li>
+                    {% endfor %}
+                </ul>
+            </section>
+        {% endif %}
+        
+    </aside>
+</div>
