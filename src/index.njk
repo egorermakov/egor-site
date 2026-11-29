@@ -5,14 +5,18 @@ metatitle: "Егор Ермаков — личный блог"
 metadescription: "Заметки о веб-разработке, PHP, WordPress, Laravel и собственных проектах."
 ---
 
-<section class="mb-9">
-	<h2 class="mb-4 font-medium">Заметки</h2>
-	<div class="space-y-4">
+<section class="post-list">
+	<h2 class="sr-only">Заметки</h2>
 
-		{% for post in collections.posts | reverse %}
-			{% include "components/post-item.njk" %}
-		{% endfor %}			
-
+	<div class="list-row list-header">
+		<div class="list-header__cell">Заметки</div>
+		<div class="list-header__cell">Теги</div>
+		<div class="list-header__cell">Дата</div>
 	</div>
+
+	{% for post in collections.posts | reverse %}
+		{% include "components/list-row.njk" %}
+	{% endfor %}
 </section>
-	
+
+{% include "partials/about.njk" %}

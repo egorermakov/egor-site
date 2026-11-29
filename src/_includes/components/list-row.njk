@@ -1,0 +1,15 @@
+<article class="list-row">
+	<a href="{{ post.url }}" class="list-row__link">
+		<h3 class="list-row__title">{{ post.data.title }}</h3>
+
+		{% if post.data.tags %}
+		<span class="list-row__tags">
+			{% for tag in post.data.tags %}
+			<span class="list-row__tag">{{ tag }}</span>
+			{% endfor %}
+		</span>
+		{% endif %}
+
+		<time class="list-row__date">{{ post.date | date }}</time>
+	</a>
+</article>

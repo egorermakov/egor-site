@@ -1,0 +1,72 @@
+<!-- Robots -->
+{% if noindex %}
+<meta name="robots" content="noindex, follow">
+<meta name="yandex" content="noindex, follow">
+{% endif %}
+
+<!-- SEO -->
+{% if metatitle %}
+<meta name="title" content="{{ metatitle }}">
+{% endif %}
+
+{% if metadescription %}
+<meta name="description" content="{{ metadescription }}">
+{% endif %}
+
+<meta name="author" content="{{ site.author.name }}">
+
+<!-- Canonical -->
+{% if site.url and page.url %}
+<link rel="canonical" href="{{ site.url + page.url }}">
+{% endif %}
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="{{ site.author.name }}">
+
+{% if site.url and page.url %}
+<meta property="og:url" content="{{ site.url + page.url }}">
+{% endif %}
+
+{% if metatitle %}
+<meta property="og:title" content="{{ metatitle }}">
+{% endif %}
+
+{% if metadescription %}
+<meta property="og:description" content="{{ metadescription }}">
+{% endif %}
+
+{% if site.url and image %}
+<meta property="og:image" content="{{ site.url + image }}">
+{% endif %}
+
+{% if imageAlt %}
+<meta property="og:image:alt" content="{{ imageAlt }}">
+{% endif %}
+
+<!-- Twitter Cards -->
+<meta name="twitter:card" content="summary_large_image">
+
+{% if site.url and page.url %}
+<meta name="twitter:url" content="{{ site.url + page.url }}">
+{% endif %}
+
+{% if metatitle %}
+<meta name="twitter:title" content="{{ metatitle }}">
+{% endif %}
+
+{% if metadescription %}
+<meta name="twitter:description" content="{{ metadescription }}">
+{% endif %}
+
+{% if site.url and image %}
+<meta name="twitter:image" content="{{ site.url + image }}">
+{% endif %}
+
+{% if site.author.twitter %}
+<meta name="twitter:creator" content="{{ site.author.twitter }}">
+{% endif %}
+
+<!-- Theme -->
+<meta name="theme-color" content="#fff">
