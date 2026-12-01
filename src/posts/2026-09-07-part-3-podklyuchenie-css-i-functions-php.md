@@ -3,7 +3,7 @@ title: "Часть 3: Подключение CSS и знакомство с func
 metatitle: "Подключение CSS в WordPress через functions.php — часть 3"
 metadescription: "Как правильно регистрировать стили через wp_enqueue_style() вместо тегов link, зачем нужен хук wp_enqueue_scripts и как проверить результат."
 tags:
-  - PHP
+  - WordPress
   - CSS
   - functions.php
 ---

@@ -4,13 +4,11 @@ permalink: /tags/index.html
 layout: layouts/base.njk
 ---
 
-<h1 class="mb-4 font-medium">{{ title }}</h1>
+<h1>{{ title }}</h1>
 
-<ul class="space-y-4">
+<div class="note-tags note-article-tags">
 	{% for tag, posts in collections.tagPosts %}
-	<li class="flex">
-		<a href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
-		({{ posts.length }})
-	</li>
+		<a class="note-tag" href="/tags/{{ tag | slugify }}/">{{ tag }} ({{ posts.length }})</a>
+		
 	{% endfor %}
-</ul>
+</div>

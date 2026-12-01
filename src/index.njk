@@ -8,25 +8,21 @@ pagination:
   size: 10
   alias: posts
   reverse: true
-
-permalink: "{% if pagination.pageNumber == 0 %}/index.html{% else %}/page/{{ pagination.pageNumber + 1 }}/index.html{%
-endif %}"
+permalink: "{% if pagination.pageNumber == 0 %}/index.html{% else %}/page/{{ pagination.pageNumber + 1 }}/index.html{% endif %}"
 ---
 
-<section class="post-list">
-	<h2 class="sr-only">Заметки</h2>
+<div class="notes-table-row notes-table-head">
+	<div>Заметки</div>
+	<div>Теги</div>
+	<div class="text-right">Дата</div>
+</div>
 
-	<div class="list-row list-header">
-		<div class="list-header__cell">Заметки</div>
-		<div class="list-header__cell">Теги</div>
-		<div class="list-header__cell">Дата</div>
-	</div>
-
+<div>
 	{% for post in posts %}
-		{% include "components/list-row.njk" %}
+		{% include "components/notes-table-row.njk" %}
 	{% endfor %}
+</div>
 
-	{% include "partials/pagination.njk" %}
-</section>
+{% include "partials/home-pagination.njk" %}
 
-{% include "partials/about.njk" %}
+{% include "partials/home-about.njk" %}

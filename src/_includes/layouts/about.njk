@@ -1,0 +1,33 @@
+---
+layout: layouts/base.njk
+---
+
+<div class="note-topbar">
+	{% include "components/back-home.njk" %}
+</div>
+
+<div class="note-layout note-layout--body">
+	<aside class="note-left" aria-label="Контакты">
+		<div class="hidden lg:flex flex-col gap-2 pt-2 text-[14px] text-[#666666]">
+			<a href="https://t.me/egorermakov" target="_blank" rel="noreferrer" class="w-fit underline underline-offset-4 transition-colors hover:text-[#0020f4]">Telegram ↗</a>
+			<a href="https://github.com/egorermakov" target="_blank" rel="noreferrer" class="w-fit underline underline-offset-4 transition-colors hover:text-[#0020f4]">GitHub ↗</a>
+			<a href="https://x.com/egorermakov" class="w-fit underline underline-offset-4 transition-colors hover:text-[#0020f4]">X ↗</a>
+		</div>
+		
+	</aside>
+
+	<div>
+		<article class="note-article">
+			<h1 class="note-article__title">{{ title }}</h1>
+
+			<div class="note-article__prose">
+				{{ content | safe }}
+			</div>
+
+		</article>
+	</div>
+
+	<aside class="note-right">
+		{% include "../components/reading-card.njk" %}
+	</aside>
+</div>

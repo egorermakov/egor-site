@@ -9,19 +9,23 @@
 	
 	{% include "../partials/meta.njk" %}
 
+	<link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | url }}">
+
 	<!-- Styles -->
-	<link rel="stylesheet" href="/assets/css/styles.css">
+	<link rel="stylesheet" href="{{ '/assets/css/styles.css' | url }}">
 </head>
 
 <body>
+	<div class="min-h-screen bg-white text-[#111111] ">
+		<div class="site-container">
+			{% include "partials/header.njk" %}
 
-	{% include "partials/header.njk" %}
+			<main>
+				{{ content | safe }}
+			</main>
 
-	<main>
-		{{ content | safe }}
-	</main>
-
-	{% include "partials/footer.njk" %}
-
+			{% include "partials/footer.njk" %}
+		</div>
+	</div>
 </body>
 </html>

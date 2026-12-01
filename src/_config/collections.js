@@ -4,6 +4,23 @@ function getPublishedPosts(collectionApi) {
     .filter((item) => item.data.status !== "draft");
 }
 
+function getTagPosts(collectionApi) {
+  const posts = getPublishedPosts(collectionApi);
+  const tagPosts = {};
+
+  for (const post of posts) {
+    for (const tag of post.data.tags ?? []) {
+      if (tag === "posts") continue;
+
+      if (!tagPosts[tag]) tagPosts[tag] = [];
+
+      tagPosts[tag].push(post);
+    }
+  }
+
+  return tagPosts;
+}
+
 export function configureCollections(eleventyConfig) {
   eleventyConfig.addCollection("posts", function (collectionApi) {
     return getPublishedPosts(collectionApi);
@@ -47,5 +64,21 @@ export function configureCollections(eleventyConfig) {
     }
 
     return tagPosts;
+  });
+
+  eleventyConfig.addCollection("tagPages", function (collectionApi) {
+    const tagPosts = getTagPosts(collectionApi);
+
+    return Object.entries(tagPosts).flatMap(([name, posts]) => {
+      const totalPages = Math.ceil(posts.length / 10);
+
+      return Array.from({ length: totalPages }, (_, pageNumber) => ({
+        name,
+        posts: posts.slice(pageNumber * 10, (pageNumber + 1) * 10),
+        pageNumber,
+        totalPages,
+        pageNumbers: Array.from({ length: totalPages }, (_, i) => i),
+      }));
+    });
   });
 }
