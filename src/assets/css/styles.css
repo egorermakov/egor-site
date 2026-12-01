@@ -729,14 +729,18 @@ body {
         padding-bottom: 32px;
     }
 
-    .notes-table-head {
-        display: none;
-    }
-
     .notes-table-row {
         grid-template-columns: 1fr;
         gap: 10px;
         padding: 16px 0;
+    }
+    
+    .notes-table-head {
+        padding: 0 0 12px;
+    }
+
+    .notes-table-head> :not(:first-child) {
+        display: none;
     }
 
     .home-pagination {
