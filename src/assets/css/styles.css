@@ -181,7 +181,7 @@ body {
 
 .note-article__title {
     margin: 0 0 28px;
-    font-size: clamp(2rem, 3.5vw, 3.25rem);
+    font-size: clamp(2rem, 3.3vw, 3rem);
     font-weight: 700;
     line-height: 1.08;
     letter-spacing: -0.025em;
