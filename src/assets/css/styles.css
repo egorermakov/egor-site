@@ -142,7 +142,7 @@ body {
 /* Единая 3-колоночная сетка статьи */
 .note-layout {
     display: grid;
-    grid-template-columns: minmax(200px, 1fr) minmax(0, 680px) minmax(240px, 1fr);
+    grid-template-columns: minmax(200px, 1fr) minmax(0, 720px) minmax(240px, 1fr);
     column-gap: 48px;
     align-items: start;
 }
