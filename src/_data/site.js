@@ -9,7 +9,7 @@ export default {
   ymCounterId: 12345678, // Замените на реальный ID счетчика Яндекс Метрики
   author: {
     name: "Егор Ермаков",
-    descriptor: "PHP-разработчик · WordPress-разработчик",
+    descriptor: "PHP-разработчик · WordPress-разработка",
     about:
       "Привет ✌🏻 Я Егор — PHP-разработчик, работаю с WordPress и Laravel. Занимаюсь коммерческими и собственными проектами, открыт к сотрудничеству.",
     aboutFollowup:
