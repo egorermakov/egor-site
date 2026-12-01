@@ -4,6 +4,11 @@
 <meta name="yandex" content="noindex, follow">
 {% endif %}
 
+<!-- Закрываем пагинацию от индексации -->
+{% if pagination and pagination.pageNumber > 0 %}
+<meta name="robots" content="noindex, follow">
+{% endif %}
+
 <!-- SEO -->
 {% if metatitle %}
 <meta name="title" content="{{ metatitle }}">
