@@ -15,6 +15,7 @@
 
 html {
     scroll-behavior: smooth;
+    scrollbar-gutter: stable;
 }
 
 body {
@@ -83,6 +84,7 @@ body {
     margin-top: 20px;
 }
 
+.menu-item,
 .menu summary {
     list-style: none;
     cursor: pointer;
@@ -91,6 +93,7 @@ body {
     background: var(--surface);
     font-size: 16px;
     line-height: 1.2;
+    text-transform: uppercase;
     user-select: none;
     transition: background-color 160ms ease;
 }
@@ -143,8 +146,27 @@ body {
 .note-layout {
     display: grid;
     grid-template-columns: minmax(200px, 1fr) minmax(0, 720px) minmax(240px, 1fr);
-    column-gap: 48px;
+    grid-template-areas:
+            "meta article related"
+            ".    navigation related";
+        gap: 0 48px;
     align-items: start;
+}
+
+.note-left {
+    grid-area: meta;
+}
+
+.note-article {
+    grid-area: article;
+}
+
+.note-footer-nav {
+    grid-area: navigation;
+}
+
+.note-right {
+    grid-area: related;
 }
 
 .note-layout--body {
@@ -198,35 +220,6 @@ body {
     font-weight: 700;
     line-height: 1.25;
     letter-spacing: -0.015em;
-}
-
-.note-code {
-    margin: 28px 0 0;
-    background-color: #f0f0f0;
-    color: #111111;
-    border-radius: 6px;
-    overflow: hidden;
-}
-
-.note-code__header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 10px 16px;
-    border-bottom: 1px solid #e0e0e0;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 12px;
-    letter-spacing: 0.04em;
-    color: #555555;
-}
-
-.note-code__pre {
-    margin: 0;
-    padding: 18px 16px;
-    overflow-x: auto;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 13.5px;
-    line-height: 1.6;
 }
 
 /* Кнопки Предыдущая / Следующая строго по ширине колонки статьи */
@@ -630,13 +623,18 @@ body {
     margin: 24px 0 28px;
     padding: 18px 20px;
     background-color: #f2f2f2;
-    /* border: 1px solid #d8d8d8; */
     color: #111111;
     overflow-x: auto;
     font-family: 'JetBrains Mono', monospace;
     font-size: 14px;
     line-height: 1.6;
     border-radius: 6px;
+
+        width: 0;
+            min-width: 100%;
+            max-width: 100%;
+            overflow-x: auto;
+            box-sizing: border-box;
 }
 
 .note-article pre code {
@@ -779,11 +777,25 @@ body {
         0 0 0 1px rgba(0, 0, 0, 0.06);
 }
 
+        /* По умолчанию показываем десктопное меню */
+        .menu--mobile {
+            display: none;
+        }
+
 /* Адаптив (< 960px) */
 @media (max-width: 960px) {
     .site-container {
         padding-left: 16px;
         padding-right: 16px;
+    }
+
+    .menu--desktop {
+        display: none;
+    }
+
+    .menu--mobile {
+        margin-top: 4px;
+        display: block;
     }
 
     .site-header {
@@ -797,18 +809,22 @@ body {
     }
 
     .note-layout--body {
-        display: flex;
-        flex-direction: column;
-        gap: 22px;
+        gap: 0;
         padding-bottom: 36px;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "article"
+            "meta"
+            "navigation"
+            "related";
     }
 
     .note-left {
-        order: 1;
-        gap: 12px;
+        gap: 16px;
     }
 
     .note-left__meta {
+        margin-top: 12px;
         flex-direction: row;
         flex-wrap: wrap;
         align-items: center;
@@ -821,17 +837,19 @@ body {
     }
 
     .note-article {
-        order: 2;
     }
 
     .note-right {
-        order: 3;
+        margin-top: 76px;
         width: 100%;
-        padding-top: 8px;
     }
 
     .note-footer-nav {
-        margin-top: 32px;
+        margin-top: 48px;
+    }
+
+    .note-footer-nav .menu-pill {
+        font-size: 14px;
     }
 
     .site-footer {
@@ -854,14 +872,14 @@ body {
     }
 
     .home-pagination {
+        padding-bottom: 76px;
         flex-wrap: wrap;
-        padding-bottom: 36px;
     }
 
     .home-about {
         grid-template-columns: 1fr;
         gap: 28px;
-        padding-bottom: 32px;
+        padding-bottom: 36px;
     }
 }
 

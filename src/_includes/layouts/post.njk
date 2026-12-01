@@ -12,9 +12,9 @@ layout: layouts/base.njk
     <aside class="note-left" aria-label="Информация о заметке">
 
         <div class="note-left__meta">
-            <time>{{ page.date | date }}</time>
+            <span>Опубликовано <time>{{ page.date | date }}</time></span>
             <span class="note-left__reading-sep" aria-hidden="true">·</span>
-            <span>{{ content | readingTime }} мин чтения</span>
+            <span>Время чтения: {{ content | readingTime }} мин</span>
         </div>
 
         {% if tags %}
@@ -29,38 +29,36 @@ layout: layouts/base.njk
 
     </aside>
 
-    <div>
-        <article class="note-article">
-            <h1 class="note-article__title">{{ title }}</h1>
+    <article class="note-article">
+        <h1 class="note-article__title">{{ title }}</h1>
 
-            <div class="note-article__prose">
-                {{ content | safe }}
-            </div>
+        <div class="note-article__prose">
+            {{ content | safe }}
+        </div>
 
-        </article>
+    </article>
 
-        <nav class="note-footer-nav" aria-label="Предыдущая и следующая статьи">
-            {% set prevPost = collections.posts | getPreviousCollectionItem(page) %}
-            {% set nextPost = collections.posts | getNextCollectionItem(page) %}
-
-            {% if prevPost %}
-            <a href="{{ prevPost.url }}" title="{{ prevPost.data.title }}"
-                class="menu-pill cursor-pointer gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0020f4]">
-                <span aria-hidden="true">←</span>
-                <span>ПРЕДЫДУЩАЯ</span>
-            </a>
-            {% endif %}
-
-            {% if nextPost %}
-            <a href="{{ nextPost.url }}" title="{{ nextPost.data.title }}"
-                class="menu-pill cursor-pointer gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0020f4]">
-                <span>СЛЕДУЮЩАЯ</span>
-                <span aria-hidden="true">→</span>
-            </a>
-            {% endif %}
-
-        </nav>
-    </div>
+    <nav class="note-footer-nav" aria-label="Предыдущая и следующая статьи">
+        {% set prevPost = collections.posts | getPreviousCollectionItem(page) %}
+        {% set nextPost = collections.posts | getNextCollectionItem(page) %}
+    
+        {% if prevPost %}
+        <a href="{{ prevPost.url }}" title="{{ prevPost.data.title }}"
+            class="menu-pill cursor-pointer gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0020f4]">
+            <span aria-hidden="true">←</span>
+            <span>ПРЕДЫДУЩАЯ</span>
+        </a>
+        {% endif %}
+    
+        {% if nextPost %}
+        <a href="{{ nextPost.url }}" title="{{ nextPost.data.title }}"
+            class="menu-pill cursor-pointer gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0020f4]">
+            <span>СЛЕДУЮЩАЯ</span>
+            <span aria-hidden="true">→</span>
+        </a>
+        {% endif %}
+    
+    </nav>
 
 
     <aside class="note-right" aria-label="Читайте также">
