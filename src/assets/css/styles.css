@@ -745,6 +745,40 @@ body {
     border-bottom: none;
 }
 
+/* Баннер cookies + Яндекс.Метрика в стиле Liquid Glass */
+.cookie-banner-wrap {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 16px;
+    z-index: 40;
+    pointer-events: none;
+}
+
+.cookie-banner {
+    pointer-events: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 24px;
+    width: 100%;
+    padding: 16px 24px;
+    border-radius: 16px;
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.72) 0%,
+            rgba(243, 245, 249, 0.52) 50%,
+            rgba(255, 255, 255, 0.66) 100%);
+    backdrop-filter: blur(22px) saturate(185%);
+    -webkit-backdrop-filter: blur(22px) saturate(185%);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.95),
+        inset 0 -1px 2px rgba(17, 17, 17, 0.05),
+        0 10px 32px rgba(0, 0, 0, 0.09),
+        0 1px 3px rgba(0, 0, 0, 0.06),
+        0 0 0 1px rgba(0, 0, 0, 0.06);
+}
+
 /* Адаптив (< 960px) */
 @media (max-width: 960px) {
     .site-container {
