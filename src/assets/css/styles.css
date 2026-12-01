@@ -98,6 +98,7 @@ body {
     transition: background-color 160ms ease;
 }
 
+.menu-item,
 .menu summary:hover {
     background-color: #e3e3e3;
 }
