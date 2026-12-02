@@ -1,5 +1,5 @@
 <header class="site-header">
-	<div class="site-header__identity flex items-center gap-4">
+	<div class="site-header__identity relative flex items-center gap-4">
 		<a href="{{ '/' | url }}"
 			class="site-header__brand cursor-pointer rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0020f4]">
 			<div class="text-[18px] font-medium leading-tight text-[#111111]"><span class="block md:inline">{{ site.author.name }}</span></div>
@@ -7,8 +7,10 @@
 		</a>
 	
 		<a href="{{ '/about/' | url }}"
-			class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[#f3f3f3] hover:bg-[#e3e3e3] px-3 py-1 text-[12px] leading-tight text-[#333333]">
-			<span class="h-1.5 w-1.5 rounded-full bg-[#00e054]"></span>Ищу работу</a>
+			class="site-header__status absolute bottom-full left-0 mb-2 inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[#f3f3f3] px-3 py-1 text-[12px] leading-tight text-[#333333] hover:bg-[#e3e3e3] md:static md:mb-0 w-max">
+			<span class="h-1.5 w-1.5 rounded-full bg-[#00e054]"></span>
+			Ищу работу
+		</a>
 	</div>
 	
 	<a href="{{ '/' | url }}" aria-label="На главную"
