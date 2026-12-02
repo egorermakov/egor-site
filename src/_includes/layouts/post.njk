@@ -2,11 +2,7 @@
 layout: layouts/base.njk
 ---
 
-<div class="note-topbar">
-    <a href="{{ '/' | url }}"
-        class="inline-flex cursor-pointer items-center gap-1.5 text-[18px] font-semibold text-[#111111] transition-colors hover:text-[#0020f4] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0020f4]"><span
-            aria-hidden="true">←</span> Все заметки</a>
-</div>
+{% include "components/back-home.njk" %}
 
 <div class="note-layout note-layout--body">
     <aside class="note-left" aria-label="Информация о заметке">

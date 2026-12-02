@@ -1,9 +1,15 @@
 <header class="site-header">
-	<a href="{{ '/' | url }}"
-		class="site-header__brand cursor-pointer rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0020f4]">
-		<div class="text-[18px] font-medium leading-tight text-[#111111]"><span class="block md:inline">{{ site.author.name }}</span></div>
-		<div class="mt-0.5 hidden text-[18px] leading-tight text-[#666666] md:block">{{ site.author.descriptor }}</div>
-	</a>
+	<div class="site-header__identity flex items-center gap-4">
+		<a href="{{ '/' | url }}"
+			class="site-header__brand cursor-pointer rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0020f4]">
+			<div class="text-[18px] font-medium leading-tight text-[#111111]"><span class="block md:inline">{{ site.author.name }}</span></div>
+			<div class="mt-0.5 hidden text-[18px] leading-tight text-[#666666] md:block">{{ site.author.descriptor }}</div>
+		</a>
+	
+		<a href="{{ '/about/' | url }}"
+			class="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[#f3f3f3] hover:bg-[#e3e3e3] px-3 py-1 text-[12px] leading-tight text-[#333333]">
+			<span class="h-1.5 w-1.5 rounded-full bg-[#00e054]"></span>Ищу работу</a>
+	</div>
 	
 	<a href="{{ '/' | url }}" aria-label="На главную"
 		class="site-header__logo cursor-pointer rounded-md p-1 transition-transform duration-150 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0020f4]"><img
@@ -13,19 +19,26 @@
 
 	<div class="site-header__actions relative flex items-center">
 		<!-- Десктопное меню -->
-		<nav class="menu menu--desktop flex gap-6" aria-label="Основная навигация">
-			<a href="{{ '/' | url }}" class="menu-item">Заметки</a>
-			<a href="{{ '/about/' | url }}" class="menu-item">Обо мне</a>
-			<a href="https://t.me/egorermakov" class="menu-item">Telegram ↗</a>
+		<nav class="menu menu--desktop flex gap-4" aria-label="Основная навигация">
+			{% for item in site.navigation %}
+			<a href="{{ item.url | url }}" class="menu-item" {% if item.external %}target="_blank" rel="noopener noreferrer" {%
+				endif %}>
+				{{ item.title }}
+				<!-- {% if item.external %} ↗{% endif %} -->
+			</a>
+			{% endfor %}
 		</nav>
-	
+		
 		<!-- Мобильное меню -->
 		<details class="menu menu--mobile">
 			<summary>МЕНЮ</summary>
 			<nav class="menu-panel" aria-label="Мобильная навигация">
-				<a href="{{ '/' | url }}">Заметки</a>
-				<a href="{{ '/about/' | url }}">Обо мне</a>
-				<a href="https://t.me/egorermakov">Telegram ↗</a>
+				{% for item in site.navigation %}
+				<a href="{{ item.url | url }}" {% if item.external %}target="_blank" rel="noopener noreferrer" {% endif %}>
+					{{ item.mobileTitle or item.title }}
+					<!-- {% if item.external %} ↗{% endif %} -->
+				</a>
+				{% endfor %}
 			</nav>
 		</details>
 	</div>
