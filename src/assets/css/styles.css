@@ -6,7 +6,7 @@
     --muted: #666666;
     --accent: #0020f4;
     --surface: #f0f0f0;
-    --container-max: 1360px;
+    --container-max: 1440px;
 }
 
 * {
@@ -151,7 +151,7 @@ body {
     grid-template-areas:
             "meta article related"
             ".    navigation related";
-        gap: 0 48px;
+     gap: 0 48px;
     align-items: start;
 }
 
