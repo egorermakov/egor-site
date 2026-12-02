@@ -11,7 +11,6 @@ metadescription: "Веб-разработчик. Пишу о разработк�
 <a href="https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d
 " target="_blank" rel="noreferrer" class="menu-pill cursor-pointer gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0020f4] !no-underline uppercase"><span>Резюме на HeadHunter</span><span aria-hidden="true">↗</span></a>
 
-
 Этот сайт — место, где я собираю рабочие заметки: от пошагового создания тем WordPress с нуля до прикладных решений для бэкенда и верстки.
 
 ## Связаться
