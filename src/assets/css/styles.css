@@ -6,7 +6,7 @@
     --muted: #666666;
     --accent: #0020f4;
     --surface: #f0f0f0;
-    --container-max: 1600px;
+    --container-max: 1360px;
 }
 
 * {
@@ -42,7 +42,7 @@ body {
     gap: 24px;
     /* padding-top: 28px;
     padding-bottom: 44px; */
-    padding: 20px 0;
+    padding: 20px 0 0;
 }
 
 .site-header__brand {
@@ -82,7 +82,7 @@ body {
     position: relative;
     justify-self: end;
     z-index: 2;
-    margin-top: 20px;
+    margin-top: 10px;
 }
 
 .menu-item,
@@ -139,7 +139,7 @@ body {
 
 /* Полоса навигации над сплошной чертой — только ссылка назад */
 .note-topbar {
-    padding-bottom: 14px;
+    padding-bottom: 12px;
     border-bottom: 2px solid #000000;
     margin-bottom: 36px;
 }
@@ -290,7 +290,7 @@ body {
 /* Таблица заметок на главной */
 .notes-table-row {
     display: grid;
-    grid-template-columns: minmax(0, 1.6fr) minmax(180px, 1fr) 120px;
+    grid-template-columns: minmax(0, 2fr) minmax(180px, 1fr) 120px;
     gap: 24px;
     align-items: center;
     padding: 18px 0;
