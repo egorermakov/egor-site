@@ -38,7 +38,7 @@
 				{% for item in site.navigation %}
 				<a href="{{ item.url | url }}" {% if item.external %}target="_blank" rel="noopener noreferrer" {% endif %}>
 					{{ item.mobileTitle or item.title }}
-					<!-- {% if item.external %} ↗{% endif %} -->
+					{% if item.external %} ↗{% endif %}
 				</a>
 				{% endfor %}
 			</nav>
