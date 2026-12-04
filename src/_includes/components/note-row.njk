@@ -6,7 +6,7 @@
 	<div class="tags" aria-label="Теги">
 		{% if post.data.tags %}
 			{% for tag in post.data.tags %}
-				<a class="tag" href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
+				<span class="tag">{{ tag }}</span>
 			{% endfor %}
 		{% endif %}
 	</div>
