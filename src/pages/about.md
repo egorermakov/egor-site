@@ -15,5 +15,5 @@ metadescription: "Веб-разработчик. Пишу о разработк�
 Если вам нужна помощь с разработкой сайта на WordPress, доработкой темы или проектом на Laravel — напишите в Telegram или на почту.
 
 <div class="page-action">
-	<a class="button" type="button" disabled="" title="Ссылка пока не указана">Написать в Telegram ↗</a>
+	<a class="button" href="https://t.me/egorermakov" target="_blank" rel="noopener noreferrer">Написать в Telegram ↗</a>
 </div>
