@@ -1,0 +1,24 @@
+<nav class="article-navigation" aria-label="Навигация между записями">
+	{% set prevPost = collections.posts | getPreviousCollectionItem(page) %}
+	{% set nextPost = collections.posts | getNextCollectionItem(page) %}
+
+	{% if prevPost %}
+	<a href="{{ prevPost.url }}" aria-label="Предыдущая запись: {{ prevPost.data.title }}">
+		<span aria-hidden="true">←</span> Предыдущая
+	</a>
+	{% else %}
+	<span class="article-navigation-disabled" role="link" aria-disabled="true" aria-label="Нет предыдущей записи">
+		<span aria-hidden="true">←</span> Предыдущая
+	</span>
+	{% endif %}
+
+	{% if nextPost %}
+	<a href="{{ nextPost.url }}" aria-label="Следующая запись: {{ nextPost.data.title }}">
+		Следующая <span aria-hidden="true">→</span>
+	</a>
+	{% else %}
+	<span class="article-navigation-disabled" role="link" aria-disabled="true" aria-label="Нет следующей записи">
+		Следующая <span aria-hidden="true">→</span>
+	</span>
+	{% endif %}
+</nav>

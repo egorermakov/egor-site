@@ -4,31 +4,29 @@ pagination:
   data: collections.tagPages
   size: 1
   alias: tagPage
-permalink: "/tags/{{ tagPage.name | slugify }}{% if tagPage.pageNumber > 0 %}/page/{{ tagPage.pageNumber + 1 }}{% endif
-%}/index.html"
+permalink: "/tags/{{ tagPage.name | slugify }}/index.html"
 eleventyComputed:
-  title: "{{ tagPage.name }}"
+  title: "Записи с тегом {{ tagPage.name }}"
 ---
 
-<h1 class="sr-only">Тег: {{ tagPage.name }}</h1>
+<main>
+<section class="tag-archive"> 
 
-<div class="mb-6 flex items-center gap-3 text-[15px]">
-  <span class="text-[#666666]">Фильтр по тегу:</span>
-  <span class="tag-pill tag-pill--active">{{ tagPage.name }}</span>
-  <a href="{{ '/' | url }}"
-    class="cursor-pointer text-[14px] text-[#666666] underline underline-offset-4 hover:text-black">
-    Сбросить
-  </a>
-</div>
+  <h1>Записи с тегом: {{ tagPage.name }}</h1>
 
-<div class="notes-table-row notes-table-head">
-  <div>Заметки</div>
-  <div>Теги</div>
-  <div class="text-right">Дата</div>
-</div>
+  <div class="tag-archive-heading" aria-hidden="true">
+    <span>Заметки</span>
+    <span>Теги</span>
+    <span>Дата</span>
+  </div>
+  
+  <ul class="notes-list">
+    {% for post in tagPage.posts %}
+      {% include "components/note-row.njk" %}
+    {% endfor %}
+  </ul>
+  
+</section>
+</main>
 
-{% for post in tagPage.posts %}
-  {% include "components/notes-table-row.njk" %}
-{% endfor %}
 
-{% include "partials/tag-pagination.njk" %}

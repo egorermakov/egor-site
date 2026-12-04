@@ -1,0 +1,35 @@
+<div class="pagination">
+    <p aria-live="polite">
+        Страница {{ pagination.pageNumber + 1 }} из {{ pagination.pages.length }}
+    </p>
+
+    <nav aria-label="Страницы заметок">
+        {% if pagination.href.previous %}
+        <button type="button" onclick="window.location.href='{{ pagination.href.previous }}'">
+            Назад
+        </button>
+        {% else %}
+        <button type="button" disabled>
+            Назад
+        </button>
+        {% endif %}
+
+        {% for href in pagination.hrefs %}
+        <button type="button" class="{% if pagination.pageNumber == loop.index0 %}active{% endif %}"
+            aria-label="Страница {{ loop.index }}" {% if pagination.pageNumber==loop.index0 %} aria-current="page"
+            disabled {% else %} onclick="window.location.href='{{ href }}'" {% endif %}>
+            {{ loop.index }}
+        </button>
+        {% endfor %}
+
+        {% if pagination.href.next %}
+        <button type="button" onclick="window.location.href='{{ pagination.href.next }}'">
+            Далее
+        </button>
+        {% else %}
+        <button type="button" disabled>
+            Далее
+        </button>
+        {% endif %}
+    </nav>
+</div>

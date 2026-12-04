@@ -1,47 +1,45 @@
 <header class="site-header">
-	<div class="site-header__identity relative flex items-center gap-4">
-		<a href="{{ '/' | url }}"
-			class="site-header__brand cursor-pointer rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0020f4]">
-			<div class="text-[18px] font-semibold leading-tight text-[#111111]"><span class="block md:inline">{{ site.author.name }}</span></div>
-			<div class="mt-0.5 hidden text-[18px] leading-tight text-[#666666] md:block">{{ site.author.descriptor }}</div>
-		</a>
-	
-		<a href="{{ '/about/' | url }}"
-			class="site-header__status absolute bottom-full left-0 mb-2 inline-flex shrink-0 items-center gap-1.5 rounded-full bg-[#f3f3f3] px-3 py-1 text-[12px] leading-tight text-[#333333] hover:bg-[#e3e3e3] md:static md:mb-0 w-max md:-rotate-12 md:transition-transform md:duration-200 md:hover:rotate-0 md:mt-4">
-			<span class="h-1.5 w-1.5 rounded-full bg-[#00e054]"></span>
+	<div class="identity">
+		<div>
+			<a class="site-name" href="{{ '/' | url }}">{{ site.author.name }}</a>
+			<p class="site-description">{{ site.author.descriptor }}</p>
+		</div>
+		<a class="availability" href="https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d" target="_blank"
+			rel="noopener noreferrer" aria-label="Ищу работу — посмотреть резюме на HeadHunter">
+			<span class="status-dot"></span>
 			Ищу работу
 		</a>
 	</div>
-	
-	<a href="{{ '/' | url }}" aria-label="На главную"
-		class="site-header__logo cursor-pointer rounded-md p-1 transition-transform duration-150 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0020f4]"><img
-			alt="" width="100" height="100" referrerpolicy="no-referrer"
-			class="h-[100px] w-[100px] object-contain" src="{{ '/assets/images/logo-wolf.svg' | url }}">
-	</a>
 
-	<div class="site-header__actions relative flex items-center">
-		<!-- Десктопное меню -->
-		<nav class="menu menu--desktop flex gap-4" aria-label="Основная навигация">
-			{% for item in site.navigation %}
-			<a href="{{ item.url | url }}" class="menu-item" {% if item.external %}target="_blank" rel="noopener noreferrer" {%
-				endif %}>
+	<nav class="main-nav" aria-label="Основная навигация">
+		{% for item in site.navigation %}
+			<a class="button" href="{{ item.url | url }}" {% if item.external %}target="_blank" rel="noopener noreferrer" {% endif %}>
 				{{ item.title }}
-				<!-- {% if item.external %} ↗{% endif %} -->
+				{% if item.external %} ↗{% endif %}
 			</a>
-			{% endfor %}
-		</nav>
-		
-		<!-- Мобильное меню -->
-		<details class="menu menu--mobile">
-			<summary>МЕНЮ</summary>
-			<nav class="menu-panel" aria-label="Мобильная навигация">
-				{% for item in site.navigation %}
-				<a href="{{ item.url | url }}" {% if item.external %}target="_blank" rel="noopener noreferrer" {% endif %}>
-					{{ item.mobileTitle or item.title }}
-					{% if item.external %} ↗{% endif %}
-				</a>
-				{% endfor %}
-			</nav>
-		</details>
-	</div>
+		{% endfor %}
+	</nav>
 </header>
+
+
+
+<!-- {% for item in site.navigation %}
+<a href="{{ item.url | url }}" class="menu-item" {% if item.external %}target="_blank" rel="noopener noreferrer" {%
+	endif %}>
+	{{ item.title }}
+	{% if item.external %} ↗{% endif %}
+</a>
+{% endfor %} -->
+
+		<!-- Мобильное меню -->
+		<!-- <details class="menu menu--mobile">
+					<summary>МЕНЮ</summary>
+					<nav class="menu-panel" aria-label="Мобильная навигация">
+						{% for item in site.navigation %}
+						<a href="{{ item.url | url }}" {% if item.external %}target="_blank" rel="noopener noreferrer" {% endif %}>
+							{{ item.mobileTitle or item.title }}
+							{% if item.external %} ↗{% endif %}
+						</a>
+						{% endfor %}
+					</nav>
+				</details> -->

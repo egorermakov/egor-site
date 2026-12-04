@@ -18,18 +18,14 @@
 </head>
 
 <body>
-	<div class="min-h-screen bg-white text-[#111111] ">
-		<div class="site-container">
-			{% include "partials/header.njk" %}
+	<div class="site-shell" id="top">
+		
+		{% include "partials/header.njk" %}
 
-			<main>
-				{{ content | safe }}
-			</main>
+		{{ content | safe }}
 
-			{% include "partials/footer.njk" %}
-		</div>
+		{% include "partials/footer.njk" %}
+
 	</div>
-
-	<!-- {% include "partials/cookie-banner.njk" %} -->
 </body>
 </html>

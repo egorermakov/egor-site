@@ -9,16 +9,12 @@ export default {
   ymCounterId: 12345678, // Замените на реальный ID счетчика Яндекс Метрики
   author: {
     name: "Егор Ермаков",
-    descriptor: "Личный блог о веб-разработке",
-    about:
-      "Привет ✌🏻 Я Егор — PHP-разработчик, работаю с WordPress и Laravel. Занимаюсь коммерческими и собственными проектами, открыт к сотрудничеству.",
-    aboutFollowup:
-      "Здесь делюсь заметками о веб-разработке: от создания WordPress-тем и плагинов с нуля до различных прикладных задач.",
+    descriptor: "Личный блог о разработке",
   },
 
   navigation: [
     {
-      title: "Блог",
+      title: "Заметки",
       mobileTitle: "Заметки",
       url: "/",
     },
@@ -27,7 +23,7 @@ export default {
       url: "/about/",
     },
     {
-      title: "CV",
+      title: "Резюме",
       url: "https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d",
       external: true,
     },

@@ -2,23 +2,14 @@
 layout: layouts/base.njk
 ---
 
-{% include "components/back-home.njk" %}
+<main class="page-main">
+	<article>
+		<header class="page-header">
+			<h1>{{ title }}</h1>
+		</header>
 
-<div class="note-layout note-layout--body">
-    <aside class="note-left"></aside>
-
-    <div>
-        <article class="note-article">
-            <h1 class="note-article__title">{{ title }}</h1>
-    
-            <div class="note-article__prose">
-                {{ content | safe }}
-            </div>
-    
-        </article>
-    </div>
-
-    <aside class="note-right">
-
-    </aside>
-</div>
+		<div class="page-body">
+			{{ content | safe }}
+		</div>
+	</article>
+</main>

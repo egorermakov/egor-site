@@ -2,79 +2,36 @@
 layout: layouts/base.njk
 ---
 
-{% include "components/back-home.njk" %}
+<main class="article-main">
+    <article>
+        <a class="back-link" href="{{ '/#notes' | url }}">← Все заметки</a>
 
-<div class="note-layout note-layout--body">
-    <aside class="note-left" aria-label="Информация о заметке">
+        <header class="article-header">
+            <div class="article-meta">
+                <time datetime="2026-11-23">{{ page.date | date }}</time>
+                <span>{{ content | readingTime }} мин</span>
+            </div>
+            <h1>{{ title }}</h1>
+            <div class="article-tags" aria-label="Теги">
+                {% if tags %}
+                    {% for tag in tags %}
+                        {% if tag != " posts" %}
+                            <a class="tag" href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
+                        {% endif %}
+                    {% endfor %}
+                {% endif %}
+            </div>
+        </header>
 
-        <div class="note-left__meta">
-            <span>Опубликовано <time>{{ page.date | date }}</time></span>
-            <span class="note-left__reading-sep" aria-hidden="true">·</span>
-            <span>Время чтения: {{ content | readingTime }} мин</span>
-        </div>
-
-        {% if tags %}
-        <div class="flex flex-wrap gap-2">
-            {% for tag in tags %}
-            {% if tag != " posts" %}
-            <a href="/tags/{{ tag | slugify }}/" class="tag-pill cursor-pointer">{{ tag }}</a>
-            {% endif %}
-            {% endfor %}
-        </div>
-        {% endif %}
-
-    </aside>
-
-    <article class="note-article">
-        <h1 class="note-article__title">{{ title }}</h1>
-
-        <div class="note-article__prose">
+        <div class="article-body">
             {{ content | safe }}
         </div>
-
     </article>
 
-    <nav class="note-footer-nav" aria-label="Предыдущая и следующая статьи">
-        {% set prevPost = collections.posts | getPreviousCollectionItem(page) %}
-        {% set nextPost = collections.posts | getNextCollectionItem(page) %}
+    {% include "components/article-navigation.njk" %}
     
-        {% if prevPost %}
-        <a href="{{ prevPost.url }}" title="{{ prevPost.data.title }}"
-            class="menu-pill cursor-pointer gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0020f4]">
-            <span aria-hidden="true">←</span>
-            <span>ПРЕДЫДУЩАЯ</span>
-        </a>
-        {% endif %}
+    {% set relatedPosts = collections.posts | relatedPosts(tags, page.url, 3) %}
     
-        {% if nextPost %}
-        <a href="{{ nextPost.url }}" title="{{ nextPost.data.title }}"
-            class="menu-pill cursor-pointer gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0020f4]">
-            <span>СЛЕДУЮЩАЯ</span>
-            <span aria-hidden="true">→</span>
-        </a>
-        {% endif %}
+    {% include "components/related-articles.njk" %}
     
-    </nav>
-
-
-    <aside class="note-right" aria-label="Читайте также">
-
-        {% set relatedPosts = collections.posts | relatedPosts(tags, page.url, 3) %}
-
-        {% if relatedPosts | length %}
-        <div class="mb-3 text-[16px] font-bold uppercase tracking-[0.06em] text-[#111111]">Читайте также</div>
-        <div class="divide-y divide-black border-t-2 border-b border-black">
-
-            {% for post in relatedPosts %}
-            <a href="{{ post.url }}"
-                class="flex w-full cursor-pointer items-center justify-between gap-4 py-3.5 text-left text-[16px] leading-snug text-[#111111] transition-colors hover:text-[#0020f4]">
-                <span>{{ post.data.title }}</span>
-                <span class="shrink-0" aria-hidden="true">→</span>
-            </a>
-            {% endfor %}
-
-        </div>
-        {% endif %}
-
-    </aside>
-</div>
+</main>

@@ -69,16 +69,9 @@ export function configureCollections(eleventyConfig) {
   eleventyConfig.addCollection("tagPages", function (collectionApi) {
     const tagPosts = getTagPosts(collectionApi);
 
-    return Object.entries(tagPosts).flatMap(([name, posts]) => {
-      const totalPages = Math.ceil(posts.length / 10);
-
-      return Array.from({ length: totalPages }, (_, pageNumber) => ({
-        name,
-        posts: posts.slice(pageNumber * 10, (pageNumber + 1) * 10),
-        pageNumber,
-        totalPages,
-        pageNumbers: Array.from({ length: totalPages }, (_, i) => i),
-      }));
-    });
+    return Object.entries(tagPosts).map(([name, posts]) => ({
+      name,
+      posts,
+    }));
   });
 }
