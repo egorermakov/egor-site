@@ -1012,6 +1012,10 @@ main {
         padding: 26px 20px 32px;
     }
 
+    main {
+        margin: 56px auto;
+    }
+
     .identity {
         flex-wrap: wrap;
         gap: 12px;
