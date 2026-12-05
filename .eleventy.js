@@ -9,7 +9,7 @@ import { configurePosts } from "./src/_config/posts.js";
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(EleventyVitePlugin, {
     viteOptions: {
-      publicDir: "public",
+      publicDir: "../public",
       plugins: [tailwindcss()],
     },
   });
