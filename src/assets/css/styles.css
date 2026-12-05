@@ -1312,3 +1312,46 @@ main {
         font-size: 13px;
     }
 }
+
+.back-to-top {
+    --back-to-top-gap: 24px;
+    position: fixed;
+    right: 3.2%;
+    bottom: 84px;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--color-muted);
+    color: var(--color-foreground);
+    font-size: 24px;
+    line-height: 1;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    
+    transition:
+        opacity .2s ease,
+        visibility .2s ease,
+        transform .2s ease;
+}
+
+.back-to-top.is-visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: var(--color-hover);
+}
+
+@media (max-width: 700px) {
+    .back-to-top {
+        bottom: 32px;
+    }
+}
