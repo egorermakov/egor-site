@@ -6,6 +6,7 @@
     --color-muted: #f0f0f0;
     --color-muted-foreground: #686868;
     --color-accent: #001dff;
+    --color-hover: #dedede;
     --font-sans: -apple-system,
         BlinkMacSystemFont,
         "Segoe UI",
@@ -16,6 +17,14 @@
 }
 
 :root {
+    --color-hover: #dedede;
+    --color-tag-border: #a5aeff;
+    --color-disabled: #aaa;
+    --color-status: #00d34f;
+    --radius-pill: 99px;
+    --radius-content: 14px;
+    --width-site: 1920px;
+    --width-article: 720px;
     color-scheme: light;
     scroll-behavior: smooth;
 }
@@ -819,7 +828,7 @@ main {
 }
 
 .page-header {
-    margin-top: 36px;
+    margin: 36px 0 28px;
 }
 
 .page-header h1 {
@@ -958,10 +967,6 @@ main {
     flex: none;
     font-size: 18px;
     white-space: nowrap;
-}
-
-.page-header {
-    padding: 0 0 28px;
 }
 
 .page-header h1 {
@@ -1234,4 +1239,76 @@ main {
         margin-top: 40px;
     }
 
+}
+
+.tags-index-collection {
+    margin-top: 44px;
+}
+
+.tags-index-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tags-index-list a {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 12px;
+    max-width: 100%;
+    padding: 12px 18px;
+    border: 1px solid var(--color-tag-border);
+    border-radius: var(--radius-pill);
+    color: var(--color-accent);
+    font-size: 18px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+    transition: background .2s;
+}
+
+.tags-index-list a:hover {
+    background: var(--color-muted);
+}
+
+.tags-index-count {
+    color: var(--color-muted-foreground);
+    font-size: 14px;
+}
+
+.tags-index-empty {
+    margin-top: 68px;
+    color: var(--color-muted-foreground);
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+    .tags-index {
+        margin-top: 56px;
+    }
+
+    .tags-index-header {
+        margin-top: 34px;
+    }
+
+    .tags-index-collection {
+        margin-top: 32px;
+    }
+
+    .tags-index-list {
+        gap: 8px;
+    }
+
+    .tags-index-list a {
+        gap: 10px;
+        padding: 10px 15px;
+        font-size: 16px;
+    }
+
+    .tags-index-count {
+        font-size: 13px;
+    }
 }

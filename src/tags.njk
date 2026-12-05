@@ -1,14 +1,29 @@
 ---
-title: Теги
+title: Темы заметок
 permalink: /tags/index.html
 layout: layouts/base.njk
 ---
 
-<h1>{{ title }}</h1>
+<main class="page-main">
+	<a class="back-link" href="/#notes">← Все заметки</a>
 
-<div class="note-tags note-article-tags">
-	{% for tag, posts in collections.tagPosts %}
-		<a class="note-tag" href="/tags/{{ tag | slugify }}/">{{ tag }} ({{ posts.length }})</a>
-		
-	{% endfor %}
-</div>
+	<header class="page-header">
+		<h1>{{ title }}</h1>
+	</header>
+
+	<section class="tags-index-collection" aria-label="Теги">
+		<ul class="tags-index-list">
+
+			{% for tag, posts in collections.tagPosts %}
+				<li>
+					<a href="/tags/{{ tag | slugify }}/" aria-label="{{ tag }}">
+						<span>{{ tag }}</span>
+						<span class="tags-index-count" aria-hidden="true">{{ posts.length }}</span>
+					</a>
+				</li>
+			{% endfor %}
+
+		</ul>
+	</section>
+
+</main>
