@@ -9,7 +9,7 @@
 
 .article-body:not(.page-body)>p:first-child {
     margin-top: 36px;
-    font-size: 21px;
+    font-size: 20px;
     line-height: 1.6;
 }
 
@@ -237,14 +237,14 @@
 }
 
 @media (max-width: 700px) {
-    .article-body {
-        font-size: 16px;
-        line-height: 1.7;
-    }
-    .article-body .article-lead {
-        font-size: 18px;
-        margin-top: 28px;
-    }
+    // .article-body {
+    //     font-size: 16px;
+    //     line-height: 1.7;
+    // }
+    // .article-body .article-lead {
+    //     font-size: 18px;
+    //     margin-top: 28px;
+    // }
     .article-body section {
         margin-top: 38px;
     }
