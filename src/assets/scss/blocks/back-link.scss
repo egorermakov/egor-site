@@ -1,0 +1,10 @@
+.back-link {
+    display: inline-block;
+    color: var(--color-muted-foreground);
+    font-size: 16px;
+    transition: color .2s;
+}
+
+.back-link:hover {
+    color: var(--color-accent);
+}

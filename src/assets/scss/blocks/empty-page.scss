@@ -1,0 +1,7 @@
+.empty-page {
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid var(--color-foreground);
+    color: var(--color-muted-foreground);
+}

@@ -1,0 +1,14 @@
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 12px 10px 0;
+}
+
+@media (max-width: 700px) {
+    .tags {
+        padding: 0;
+        gap: 6px;
+    }
+}

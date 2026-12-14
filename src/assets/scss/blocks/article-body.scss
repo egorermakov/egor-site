@@ -1,0 +1,258 @@
+.article-body {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.article-body p {
+    margin: 0 0 20px;
+}
+
+.article-body:not(.page-body)>p:first-child {
+    margin-top: 36px;
+    font-size: 21px;
+    line-height: 1.6;
+}
+
+.article-body h2 {
+    margin: 48px 0 20px;
+    font-size: 28px;
+    line-height: 1.25;
+    letter-spacing: -.03em;
+    font-weight: 600;
+    text-wrap: balance;
+}
+
+.article-body h3 {
+    margin: 36px 0 14px;
+    font-size: 22px;
+    line-height: 1.35;
+    letter-spacing: -.025em;
+    font-weight: 600;
+    text-wrap: balance;
+}
+
+.article-body h4 {
+    margin: 28px 0 12px;
+    font-size: 20px;
+    line-height: 1.4;
+    letter-spacing: -.02em;
+    font-weight: 600;
+}
+
+.article-body a {
+    text-decoration: underline;
+    text-decoration-color: #bdbdbd;
+    text-underline-offset: 4px;
+    transition: color .2s, text-decoration-color .2s;
+}
+
+.article-body a:hover {
+    color: var(--color-accent);
+    text-decoration-color: var(--color-accent);
+}
+
+.article-body strong,
+.article-body b {
+    font-weight: 600;
+}
+
+.article-body em,
+.article-body i {
+    font-style: italic;
+}
+
+.article-body ul,
+.article-body ol {
+    margin: 20px 0;
+    padding-left: 26px;
+}
+
+.article-body ul {
+    list-style: disc;
+}
+
+.article-body ol {
+    list-style: decimal;
+}
+
+.article-body li+li {
+    margin-top: 8px;
+}
+
+.article-body li>ul,
+.article-body li>ol {
+    margin: 8px 0;
+}
+
+.article-body blockquote {
+    margin: 28px 0;
+    padding: 4px 0 4px 20px;
+    border-left: 2px solid var(--color-foreground);
+}
+
+.article-body blockquote> :last-child {
+    margin-bottom: 0;
+}
+
+.article-body :not(pre)>code {
+    padding: 2px 6px;
+    border-radius: 4px;
+    background: var(--color-muted);
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: .88em;
+    overflow-wrap: break-word;
+}
+
+.article-body pre {
+    margin: 28px 0;
+    padding: 24px;
+    overflow-x: auto;
+    background: var(--color-muted);
+    color: var(--color-foreground);
+    border-radius: 14px;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.article-body pre code {
+    padding: 0;
+    background: none;
+    border-radius: 0;
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: inherit;
+    overflow-wrap: normal;
+}
+
+.article-body img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 14px;
+    margin: 28px 0;
+}
+
+.article-body figure {
+    margin: 28px 0;
+}
+
+.article-body figure img {
+    margin: 0;
+}
+
+.article-body figcaption {
+    margin-top: 10px;
+    color: var(--color-muted-foreground);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.article-body table {
+    display: block;
+    width: 100%;
+    margin: 28px 0;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-size: 16px;
+}
+
+.article-body th,
+.article-body td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #dedede;
+    text-align: left;
+    vertical-align: top;
+}
+
+.article-body th {
+    font-weight: 600;
+}
+
+.article-body hr {
+    margin: 40px 0;
+    border: 0;
+    border-top: 1px solid #dedede;
+}
+
+.article-body kbd {
+    padding: 3px 7px;
+    border: 1px solid #dedede;
+    border-radius: 5px;
+    background: var(--color-muted);
+    font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+    font-size: .85em;
+}
+
+.article-body sup,
+.article-body sub {
+    font-size: .75em;
+    line-height: 0;
+}
+
+.article-body mark {
+    padding: 2px 4px;
+    background: var(--color-muted);
+    color: inherit;
+}
+
+.article-body abbr[title] {
+    text-decoration: underline dotted;
+    text-underline-offset: 3px;
+    cursor: help;
+}
+
+@media (max-width: 700px) {
+    .article-body {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+    .article-body>p:first-child {
+        margin-top: 28px;
+        font-size: 18px;
+    }
+    .article-body section {
+        margin-top: 38px;
+    }
+    .article-body h2 {
+        font-size: 23px;
+    }
+    .article-body h3 {
+        margin-top: 30px;
+        font-size: 20px;
+    }
+    .article-body h4 {
+        margin-top: 24px;
+        font-size: 18px;
+    }
+    .article-body pre {
+        padding: 18px;
+        font-size: 14px;
+    }
+    .article-body table {
+        font-size: 14px;
+    }
+    .article-body th,
+    .article-body td {
+        padding: 10px 12px;
+    }
+}
+
+@media (max-width: 700px) {
+    .article-body {
+        font-size: 16px;
+        line-height: 1.7;
+    }
+    .article-body .article-lead {
+        font-size: 18px;
+        margin-top: 28px;
+    }
+    .article-body section {
+        margin-top: 38px;
+    }
+    .article-body h2 {
+        font-size: 23px;
+    }
+    .article-body pre {
+        padding: 18px;
+        font-size: 14px;
+    }
+}
