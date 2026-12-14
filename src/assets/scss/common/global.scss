@@ -1,4 +1,10 @@
 :root {
+    --color-background: #fff;
+    --color-foreground: #111;
+    --color-muted: #f0f0f0;
+    --color-muted-foreground: #686868;
+    --color-accent: #001dff;
+    --color-hover: #dedede;
     --color-hover: #dedede;
     --color-tag-border: #a5aeff;
     --color-disabled: #aaa;
@@ -7,6 +13,7 @@
     --radius-content: 14px;
     --width-site: 1920px;
     --width-article: 720px;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     color-scheme: light;
     scroll-behavior: smooth;
 }
