@@ -1,7 +1,7 @@
 <header class="site-header">
 	<div class="identity">
 		<div>
-			<a class="site-name" href="{{ '/' | url }}">{{ site.author.name }}</a>
+			<a class="site-name" href="{{ '/' | url }}">{{ site.author.name }}<span class="availability-indicator" aria-hidden="true"></span></a>
 			<p class="site-description">{{ site.author.descriptor }}</p>
 		</div>
 		<a class="availability" href="https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d" target="_blank"
@@ -19,27 +19,15 @@
 			</a>
 		{% endfor %}
 	</nav>
+
+	<details class="mobile-menu">
+		<summary class="button mobile-menu__toggle"><span class="mobile-menu__label">МЕНЮ</span><span class="mobile-menu__icon" aria-hidden="true"></span></summary>
+		<nav class="mobile-menu__panel" aria-label="Мобильная навигация">
+			{% for item in site.navigation %}
+				<a href="{{ item.url | url }}" {% if item.external %}target="_blank" rel="noopener noreferrer" {% endif %}>
+					{{ item.title }}{% if item.external %} ↗{% endif %}
+				</a>
+			{% endfor %}
+		</nav>
+	</details>
 </header>
-
-
-
-<!-- {% for item in site.navigation %}
-<a href="{{ item.url | url }}" class="menu-item" {% if item.external %}target="_blank" rel="noopener noreferrer" {%
-	endif %}>
-	{{ item.title }}
-	{% if item.external %} ↗{% endif %}
-</a>
-{% endfor %} -->
-
-		<!-- Мобильное меню -->
-		<!-- <details class="menu menu--mobile">
-					<summary>МЕНЮ</summary>
-					<nav class="menu-panel" aria-label="Мобильная навигация">
-						{% for item in site.navigation %}
-						<a href="{{ item.url | url }}" {% if item.external %}target="_blank" rel="noopener noreferrer" {% endif %}>
-							{{ item.mobileTitle or item.title }}
-							{% if item.external %} ↗{% endif %}
-						</a>
-						{% endfor %}
-					</nav>
-				</details> -->
