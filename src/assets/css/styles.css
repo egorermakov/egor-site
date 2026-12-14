@@ -161,7 +161,7 @@ main {
     padding-bottom: 16px;
     border-bottom: 2px solid var(--color-foreground);
     font-size: 20px;
-    font-weight: 700;
+    font-weight: 600;
 }
 
 .notes-heading h1 {
@@ -760,7 +760,7 @@ main {
     border-bottom: 2px solid var(--color-foreground);
     font-size: 20px;
     line-height: 1.3;
-    font-weight: 700;
+    font-weight: 600;
 }
 
 .related-articles ul {
@@ -931,7 +931,7 @@ main {
 .tag-archive-heading {
     padding-bottom: 16px;
     font-size: 20px;
-    font-weight: 700;
+    font-weight: 600;
 }
 
 .tag-archive-list {
