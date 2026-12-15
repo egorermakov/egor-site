@@ -5,7 +5,7 @@
     width: 100%;
     max-width: 1920px;
     margin: 0 auto;
-    padding: 35px 3.2% 44px;
+    padding: 35px 48px 44px;
 }
 
 .site-shell > main {
@@ -23,9 +23,21 @@
     margin-top: 58px;
 }
 
+@media (max-width: 1280px) {
+    .site-shell {
+        padding-inline: 32px;
+    }
+}
+
+@media (max-width: 1050px) {
+    .site-shell {
+        padding-inline: 24px;
+    }
+}
+
 @media (max-width: 700px) {
     .site-shell {
-        padding: 18px 20px 32px;
+        padding: 18px 16px 32px;
     }
 
     .site-shell > main:has(> .notes-section),
