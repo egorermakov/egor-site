@@ -1,12 +1,36 @@
 .site-shell {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
     width: 100%;
     max-width: 1920px;
     margin: 0 auto;
     padding: 35px 3.2% 44px;
 }
 
+.site-shell > main {
+    flex-grow: 1;
+    width: 100%;
+    margin-bottom: 0;
+}
+
+// Preserve the spacing previously produced by collapsing vertical margins.
+.site-shell > main:has(> .notes-section) {
+    margin-top: 30px;
+}
+
+.site-shell > main:has(> article > .page-header) {
+    margin-top: 58px;
+}
+
 @media (max-width: 700px) {
     .site-shell {
         padding: 18px 20px 32px;
+    }
+
+    .site-shell > main:has(> .notes-section),
+    .site-shell > main:has(> article > .page-header),
+    .site-shell > main:has(> .tag-archive) {
+        margin-top: 0;
     }
 }
