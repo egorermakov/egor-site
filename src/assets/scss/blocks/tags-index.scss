@@ -20,7 +20,7 @@
     border: 1px solid var(--color-tag-border);
     border-radius: var(--radius-pill);
     color: var(--color-accent);
-    font-size: 16px;
+    font-size: 1rem;
     line-height: 1.35;
     overflow-wrap: anywhere;
     transition: background .2s;
@@ -32,13 +32,13 @@
 
 .tags-index-count {
     color: var(--color-muted-foreground);
-    font-size: 14px;
+    font-size: 0.875rem;
 }
 
 .tags-index-empty {
     margin-top: 68px;
     color: var(--color-muted-foreground);
-    font-size: 14px;
+    font-size: 0.875rem;
     line-height: 1.5;
 }
 
@@ -55,10 +55,10 @@
     .tags-index-list a {
         gap: 10px;
         padding: 8px 12px;
-        font-size: 16px;
+        font-size: 1rem;
     }
     .tags-index-count {
-        font-size: 14px;
+        font-size: 0.875rem;
     }
     .tags-index-header {
         margin-top: 34px;

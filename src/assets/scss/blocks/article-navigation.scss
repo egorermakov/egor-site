@@ -17,7 +17,7 @@
     border-radius: 99px;
     background: var(--color-muted);
     color: var(--color-foreground);
-    font-size: 16px;
+    font-size: 1rem;
     line-height: 1.2;
     text-transform: uppercase;
     white-space: nowrap;
@@ -39,6 +39,6 @@
     .article-navigation>* {
         gap: 6px;
         padding: 8px;
-        font-size: 16px;
+        font-size: 1rem;
     }
 }

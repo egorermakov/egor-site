@@ -12,7 +12,7 @@
 }
 
 .site-name {
-    font-size: 18px;
+    font-size: 1.125rem;
     line-height: 1.2;
     font-weight: 600;
     letter-spacing: -.035em;
@@ -24,7 +24,7 @@
 
 .site-description {
     color: var(--color-muted-foreground);
-    font-size: 16px;
+    font-size: 1rem;
     line-height: 1.2;
     margin: 2px 0 0;
 }
@@ -36,7 +36,7 @@
     border-radius: 99px;
     padding: 4px 12px;
     background: var(--color-muted);
-    font-size: 12px;
+    font-size: 0.75rem;
     white-space: nowrap;
 }
 
@@ -74,7 +74,7 @@
     }
     .site-name {
         display: inline-block;
-        font-size: 18px;
+        font-size: 1.125rem;
         white-space: nowrap;
     }
     .site-description,
@@ -102,7 +102,7 @@
         list-style: none;
         padding: 8px 20px;
         min-height: 40px;
-        font-size: 16px;
+        font-size: 1rem;
         cursor: pointer;
     }
     .mobile-menu__toggle::-webkit-details-marker {
@@ -122,7 +122,7 @@
     }
     .mobile-menu__panel a {
         padding: 4px 0;
-        font-size: 16px;
+        font-size: 1rem;
         line-height: 1.5;
     }
     .mobile-menu__panel a:hover {

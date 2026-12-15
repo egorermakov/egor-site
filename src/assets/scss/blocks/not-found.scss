@@ -9,7 +9,7 @@
 
 .not-found-main h1 {
     margin: 0;
-    font-size: 30px;
+    font-size: 1.875rem;
     line-height: 1.2;
     letter-spacing: -.045em;
     text-wrap: balance;
@@ -18,14 +18,14 @@
 .not-found-main p {
     margin: 16px 0 0;
     color: var(--color-muted-foreground);
-    font-size: 16px;
+    font-size: 1rem;
     line-height: 1.5;
 }
 
 .not-found-link {
     margin-top: 24px;
     color: var(--color-accent);
-    font-size: 16px;
+    font-size: 1rem;
 }
 
 .not-found-link:hover {
@@ -39,9 +39,9 @@
         padding: 40px 0 24px;
     }
     .not-found-main p {
-        font-size: 16px;
+        font-size: 1rem;
     }
     .not-found-link {
-        font-size: 16px;
+        font-size: 1rem;
     }
 }
