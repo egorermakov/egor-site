@@ -2,13 +2,13 @@
     display: flex;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 24px;
+    gap: 1.5rem;
 }
 
 .identity {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 1rem;
 }
 
 .site-name {
@@ -26,15 +26,15 @@
     color: var(--color-muted-foreground);
     font-size: 1rem;
     line-height: 1.2;
-    margin: 2px 0 0;
+    margin: 0.125rem 0 0;
 }
 
 .availability {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    border-radius: 99px;
-    padding: 4px 12px;
+    gap: 0.5rem;
+    border-radius: 6.1875rem;
+    padding: 0.25rem 0.75rem;
     background: var(--color-muted);
     font-size: 0.75rem;
     white-space: nowrap;
@@ -44,8 +44,8 @@
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 16px;
-    padding-top: 4px;
+    gap: 1rem;
+    padding-top: 0.25rem;
 }
 
 .mobile-menu {
@@ -57,7 +57,7 @@
         flex-direction: column;
     }
     .main-nav {
-        gap: 8px;
+        gap: 0.5rem;
     }
 }
 
@@ -65,7 +65,7 @@
     .site-header {
         flex-direction: row;
         align-items: center;
-        gap: 12px;
+        gap: 0.75rem;
         position: relative;
     }
     .identity {
@@ -84,9 +84,9 @@
     }
     .availability-indicator {
         display: inline-block;
-        width: 7px;
-        height: 7px;
-        margin-left: 3px;
+        width: 0.4375rem;
+        height: 0.4375rem;
+        margin-left: 0.1875rem;
         vertical-align: super;
         border-radius: 50%;
         background: var(--color-status);
@@ -100,8 +100,8 @@
     }
     .mobile-menu__toggle.button {
         list-style: none;
-        padding: 8px 20px;
-        min-height: 40px;
+        padding: 0.5rem 1.25rem;
+        min-height: 2.5rem;
         font-size: 1rem;
         cursor: pointer;
     }
@@ -110,18 +110,18 @@
     }
     .mobile-menu__panel {
         position: absolute;
-        top: calc(100% + 10px);
+        top: calc(100% + 0.625rem);
         right: 0;
         display: flex;
         flex-direction: column;
-        gap: 8px;
-        min-width: 200px;
-        padding: 16px 24px;
-        border: 1px solid var(--color-foreground);
+        gap: 0.5rem;
+        min-width: 12.5rem;
+        padding: 1rem 1.5rem;
+        border: 0.0625rem solid var(--color-foreground);
         background: var(--color-background);
     }
     .mobile-menu__panel a {
-        padding: 4px 0;
+        padding: 0.25rem 0;
         font-size: 1rem;
         line-height: 1.5;
     }
@@ -130,14 +130,14 @@
     }
     .mobile-menu.is-stuck .mobile-menu__toggle {
         position: fixed;
-        top: 12px;
-        right: 16px;
+        top: 0.75rem;
+        right: 1rem;
         z-index: 10;
         background: var(--color-muted);
     }
     .mobile-menu.is-stuck[open] .mobile-menu__panel {
         position: fixed;
-        top: 62px;
-        right: 16px;
+        top: 3.875rem;
+        right: 1rem;
     }
 }

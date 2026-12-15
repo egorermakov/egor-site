@@ -1,7 +1,7 @@
 .empty-page {
-    min-height: 200px;
+    min-height: 12.5rem;
     display: flex;
     align-items: center;
-    border-bottom: 2px solid var(--color-foreground);
+    border-bottom: 0.125rem solid var(--color-foreground);
     color: var(--color-muted-foreground);
 }

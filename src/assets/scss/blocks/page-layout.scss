@@ -1,5 +1,5 @@
 .page-main {
-    max-width: 720px;
+    max-width: 45rem;
 }
 
 .page-body {
@@ -8,7 +8,7 @@
 }
 
 .page-header {
-    margin: 36px 0 28px;
+    margin: 2.25rem 0 1.75rem;
 }
 
 .page-header h1 {
@@ -21,11 +21,11 @@
 }
 
 .page-body p {
-    margin: 0 0 16px;
+    margin: 0 0 1rem;
 }
 
 .page-body h2 {
-    margin: 48px 0 16px;
+    margin: 3rem 0 1rem;
     font-size: 1.5rem;
     line-height: 1.25;
     letter-spacing: -.03em;
@@ -34,7 +34,7 @@
 }
 
 .page-body h3 {
-    margin: 36px 0 12px;
+    margin: 2.25rem 0 0.75rem;
     font-size: 1.25rem;
     line-height: 1.35;
     letter-spacing: -.025em;
@@ -47,19 +47,18 @@
 }
 
 .page-action {
-    margin-top: 56px;
+    margin-top: 3.5rem;
 }
 
 .page-body section {
-    margin-top: 56px;
+    margin-top: 3.5rem;
 }
 
 @media (max-width: 700px) {
     .page-body {
-        font-size: 1.125rem;
-        margin-top: 28px;
+        margin-top: 1.75rem;
     }
     .page-body section {
-        margin-top: 40px;
+        margin-top: 2.5rem;
     }
 }

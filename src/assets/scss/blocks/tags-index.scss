@@ -1,11 +1,11 @@
 .tags-index-collection {
-    margin-top: 44px;
+    margin-top: 2.75rem;
 }
 
 .tags-index-list {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 0.625rem;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -14,10 +14,10 @@
 .tags-index-list a {
     display: inline-flex;
     align-items: baseline;
-    gap: 8px;
+    gap: 0.5rem;
     max-width: 100%;
-    padding: 8px 12px;
-    border: 1px solid var(--color-tag-border);
+    padding: 0.5rem 0.75rem;
+    border: 0.0625rem solid var(--color-tag-border);
     border-radius: var(--radius-pill);
     color: var(--color-accent);
     font-size: 1rem;
@@ -36,7 +36,7 @@
 }
 
 .tags-index-empty {
-    margin-top: 68px;
+    margin-top: 4.25rem;
     color: var(--color-muted-foreground);
     font-size: 0.875rem;
     line-height: 1.5;
@@ -44,23 +44,23 @@
 
 @media (max-width: 700px) {
     .tags-index {
-        margin-top: 56px;
+        margin-top: 3.5rem;
     }
     .tags-index-collection {
-        margin-top: 32px;
+        margin-top: 2rem;
     }
     .tags-index-list {
-        gap: 8px;
+        gap: 0.5rem;
     }
     .tags-index-list a {
-        gap: 10px;
-        padding: 8px 12px;
+        gap: 0.625rem;
+        padding: 0.5rem 0.75rem;
         font-size: 1rem;
     }
     .tags-index-count {
         font-size: 0.875rem;
     }
     .tags-index-header {
-        margin-top: 34px;
+        margin-top: 2.125rem;
     }
 }

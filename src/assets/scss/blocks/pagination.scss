@@ -2,8 +2,8 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
-    padding-top: 16px;
+    gap: 0.75rem;
+    padding-top: 1rem;
 }
 
 .pagination p {
@@ -14,17 +14,17 @@
 
 .pagination nav {
     display: flex;
-    gap: 8px;
+    gap: 0.5rem;
 }
 
 .pagination button {
-    border: 1px solid #dedede;
-    border-radius: 99px;
+    border: 0.0625rem solid #dedede;
+    border-radius: 6.1875rem;
     background: var(--color-background);
     color: var(--color-foreground);
-    min-width: 44px;
-    height: 44px;
-    padding: 0 12px;
+    min-width: 2.75rem;
+    height: 2.75rem;
+    padding: 0 0.75rem;
     cursor: pointer;
 }
 
@@ -49,8 +49,8 @@
         flex-direction: column;
     }
     .pagination button {
-        height: 40px;
-        min-width: 40px;
-        padding: 0 10px;
+        height: 2.5rem;
+        min-width: 2.5rem;
+        padding: 0 0.625rem;
     }
 }

@@ -3,9 +3,9 @@
     flex-direction: column;
     min-height: 100dvh;
     width: 100%;
-    max-width: 1920px;
+    max-width: 120rem;
     margin: 0 auto;
-    padding: 35px 48px 44px;
+    padding: 2.1875rem 3rem 2.75rem;
 }
 
 .site-shell > main {
@@ -16,28 +16,28 @@
 
 // Preserve the spacing previously produced by collapsing vertical margins.
 .site-shell > main:has(> .notes-section) {
-    margin-top: 30px;
+    margin-top: 1.875rem;
 }
 
 .site-shell > main:has(> article > .page-header) {
-    margin-top: 58px;
+    margin-top: 3.625rem;
 }
 
 @media (max-width: 1280px) {
     .site-shell {
-        padding-inline: 32px;
+        padding-inline: 2rem;
     }
 }
 
 @media (max-width: 1050px) {
     .site-shell {
-        padding-inline: 24px;
+        padding-inline: 1.5rem;
     }
 }
 
 @media (max-width: 700px) {
     .site-shell {
-        padding: 18px 16px 32px;
+        padding: 1.125rem 1rem 2rem;
     }
 
     .site-shell > main:has(> .notes-section),
