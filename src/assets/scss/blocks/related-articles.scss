@@ -1,12 +1,12 @@
 .related-articles {
-    margin-top: 72px;
+    margin-top: 48px;
 }
 
 .related-articles h2 {
     margin: 0;
-    padding-bottom: 16px;
+    padding-bottom: 12px;
     border-bottom: 2px solid var(--color-foreground);
-    font-size: 20px;
+    font-size: 24px;
     line-height: 1.3;
     font-weight: 600;
 }
@@ -25,10 +25,10 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 24px;
-    min-height: 62px;
-    padding: 14px 0;
-    font-size: 18px;
+    gap: 16px;
+    min-height: 52px;
+    padding: 12px 0;
+    font-size: 16px;
     line-height: 1.4;
 }
 
@@ -38,22 +38,15 @@
 
 .related-articles-arrow {
     flex: none;
-    font-size: 21px;
+    font-size: 20px;
     line-height: 1;
 }
 
 @media (max-width: 700px) {
     .related-articles {
-        margin-top: 56px;
-    }
-    .related-articles h2 {
-        font-size: 18px;
+        margin-top: 32px;
     }
     .related-articles a {
         gap: 12px;
-        font-size: 16px;
-    }
-    .related-articles-arrow {
-        font-size: 20px;
     }
 }

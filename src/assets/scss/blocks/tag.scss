@@ -2,7 +2,7 @@
     color: var(--color-accent);
     border: 1px solid #a5aeff;
     border-radius: 99px;
-    padding: 5px 14px;
+    padding: 4px 12px;
     font-size: 14px;
     line-height: 1.25;
     white-space: nowrap;
@@ -15,6 +15,6 @@
 @media (max-width: 700px) {
     .tag {
         font-size: 14px;
-        padding: 4px 10px;
+        padding: 4px 8px;
     }
 }

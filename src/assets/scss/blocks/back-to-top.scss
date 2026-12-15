@@ -2,19 +2,19 @@
     --back-to-top-gap: 24px;
     position: fixed;
     right: 3.2%;
-    bottom: 84px;
+    bottom: 64px;
     z-index: 10;
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 48px;
-    height: 48px;
+    width: 44px;
+    height: 44px;
     border-radius: 50%;
     background: rgb(230 230 230 / 72%);
     -webkit-backdrop-filter: blur(16px);
     backdrop-filter: blur(16px);
     color: var(--color-foreground);
-    font-size: 24px;
+    font-size: 20px;
     line-height: 1;
     opacity: 0;
     visibility: hidden;
@@ -36,7 +36,7 @@
 
 @media (max-width: 700px) {
     .back-to-top {
-        bottom: 32px;
+        bottom: 24px;
         box-shadow: 0 4px 16px rgb(0 0 0 / 8%);
     }
 }

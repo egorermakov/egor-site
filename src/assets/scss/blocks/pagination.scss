@@ -2,19 +2,19 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 20px;
-    padding-top: 24px;
+    gap: 12px;
+    padding-top: 16px;
 }
 
 .pagination p {
     color: var(--color-muted-foreground);
-    font-size: 16px;
+    font-size: 14px;
     margin: 0;
 }
 
 .pagination nav {
     display: flex;
-    gap: 9px;
+    gap: 8px;
 }
 
 .pagination button {
@@ -24,7 +24,7 @@
     color: var(--color-foreground);
     min-width: 44px;
     height: 44px;
-    padding: 0 16px;
+    padding: 0 12px;
     cursor: pointer;
 }
 
@@ -51,6 +51,6 @@
     .pagination button {
         height: 40px;
         min-width: 40px;
-        padding: 0 14px;
+        padding: 0 10px;
     }
 }

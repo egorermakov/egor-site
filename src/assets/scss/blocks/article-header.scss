@@ -1,24 +1,24 @@
 .article-header {
-    padding: 42px 0 34px;
+    padding: 24px 0;
 }
 
 .article-meta {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 8px;
     color: var(--color-muted-foreground);
-    font-size: 16px;
+    font-size: 14px;
 }
 
 .article-meta span::before {
     content: '·';
-    margin-right: 16px;
+    margin-right: 8px;
 }
 
 .article-header h1 {
-    margin: 20px 0 24px;
-    font-size: clamp(32px, 4vw, 48px);
-    line-height: 1.13;
+    margin: 12px 0 16px;
+    font-size: 30px;
+    line-height: 1.2;
     letter-spacing: -.045em;
     font-weight: 600;
     text-wrap: balance;
@@ -27,14 +27,11 @@
 .article-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 9px;
+    gap: 8px;
 }
 
 @media (max-width: 700px) {
     .article-header {
-        padding: 32px 0 28px;
-    }
-    .article-header h1 {
-        font-size: 32px;
+        padding: 20px 0;
     }
 }

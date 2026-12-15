@@ -1,11 +1,11 @@
 .site-footer {
     display: flex;
     justify-content: space-between;
-    gap: 20px;
+    gap: 16px;
     align-items: center;
-    margin-top: 84px;
+    margin-top: 56px;
     color: var(--color-muted-foreground);
-    font-size: 16px;
+    font-size: 14px;
 }
 
 .site-footer p {
@@ -13,9 +13,10 @@
 }
 
 .site-footer nav {
+    font-size: 16px;
     display: flex;
     flex-wrap: wrap;
-    gap: 28px;
+    gap: 16px;
 }
 
 .site-footer nav>* {
@@ -31,9 +32,9 @@
     .site-footer {
         align-items: flex-start;
         flex-direction: column;
-        margin-top: 60px;
+        margin-top: 40px;
     }
     .site-footer nav {
-        gap: 20px;
+        gap: 16px;
     }
 }
