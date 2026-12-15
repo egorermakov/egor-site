@@ -1,5 +1,5 @@
 .related-articles {
-    margin-top: 48px;
+    margin-top: 72px;
 }
 
 .related-articles h2 {
@@ -38,13 +38,13 @@
 
 .related-articles-arrow {
     flex: none;
-    font-size: 20px;
+    font-size: inherit;
     line-height: 1;
 }
 
 @media (max-width: 700px) {
     .related-articles {
-        margin-top: 32px;
+        margin-top: 56px;
     }
     .related-articles a {
         gap: 12px;

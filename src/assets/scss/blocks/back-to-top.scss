@@ -7,14 +7,14 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 44px;
-    height: 44px;
+    width: 40px;
+    height: 40px;
     border-radius: 50%;
     background: rgb(230 230 230 / 72%);
     -webkit-backdrop-filter: blur(16px);
     backdrop-filter: blur(16px);
     color: var(--color-foreground);
-    font-size: 20px;
+    font-size: 16px;
     line-height: 1;
     opacity: 0;
     visibility: hidden;
@@ -36,6 +36,8 @@
 
 @media (max-width: 700px) {
     .back-to-top {
+        width: 44px;
+        height: 44px;
         bottom: 24px;
         box-shadow: 0 4px 16px rgb(0 0 0 / 8%);
     }

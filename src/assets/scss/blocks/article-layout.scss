@@ -2,8 +2,17 @@
     max-width: var(--width-article);
 }
 
+.article-main .back-link {
+    display: block;
+    width: fit-content;
+    margin-bottom: 40px;
+}
+
 @media (max-width: 700px) {
     .article-main {
-        margin-top: 32px;
+        margin-top: 56px;
+    }
+    .article-main .back-link {
+        margin-bottom: 20px;
     }
 }

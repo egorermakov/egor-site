@@ -8,11 +8,12 @@
 }
 
 .article-body>p:first-child {
-    margin-top: 4px;
+    margin-top: 36px;
+    font-size: 18px;
 }
 
 .article-body h2 {
-    margin: 32px 0 16px;
+    margin: 48px 0 16px;
     font-size: 24px;
     line-height: 1.25;
     letter-spacing: -.03em;
@@ -21,7 +22,7 @@
 }
 
 .article-body h3 {
-    margin: 24px 0 12px;
+    margin: 36px 0 12px;
     font-size: 20px;
     line-height: 1.35;
     letter-spacing: -.025em;
@@ -30,7 +31,7 @@
 }
 
 .article-body h4 {
-    margin: 20px 0 8px;
+    margin: 28px 0 8px;
     font-size: 18px;
     line-height: 1.4;
     letter-spacing: -.02em;
@@ -83,7 +84,7 @@
 }
 
 .article-body blockquote {
-    margin: 24px 0;
+    margin: 28px 0;
     padding: 4px 0 4px 16px;
     border-left: 2px solid var(--color-foreground);
 }
@@ -102,7 +103,7 @@
 }
 
 .article-body pre {
-    margin: 24px 0;
+    margin: 28px 0;
     padding: 16px;
     overflow-x: auto;
     background: var(--color-muted);
@@ -126,11 +127,11 @@
     max-width: 100%;
     height: auto;
     border-radius: 14px;
-    margin: 24px 0;
+    margin: 28px 0;
 }
 
 .article-body figure {
-    margin: 24px 0;
+    margin: 28px 0;
 }
 
 .article-body figure img {
@@ -147,7 +148,7 @@
 .article-body table {
     display: block;
     width: 100%;
-    margin: 24px 0;
+    margin: 28px 0;
     overflow-x: auto;
     border-collapse: collapse;
     font-size: 16px;
@@ -166,7 +167,7 @@
 }
 
 .article-body hr {
-    margin: 32px 0;
+    margin: 40px 0;
     border: 0;
     border-top: 1px solid #dedede;
 }
@@ -196,4 +197,19 @@
     text-decoration: underline dotted;
     text-underline-offset: 3px;
     cursor: help;
+}
+
+@media (max-width: 700px) {
+    .article-body>p:first-child {
+        margin-top: 28px;
+    }
+    .article-body section {
+        margin-top: 38px;
+    }
+    .article-body h3 {
+        margin-top: 30px;
+    }
+    .article-body h4 {
+        margin-top: 24px;
+    }
 }
