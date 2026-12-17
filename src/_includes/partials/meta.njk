@@ -2,10 +2,7 @@
 {% if noindex %}
 <meta name="robots" content="noindex, follow">
 <meta name="yandex" content="noindex, follow">
-{% endif %}
-
-<!-- Закрываем пагинацию от индексации -->
-{% if pagination and pagination.pageNumber > 0 %}
+{% elif noindexPagination and pagination and pagination.pageNumber > 0 %}
 <meta name="robots" content="noindex, follow">
 {% endif %}
 

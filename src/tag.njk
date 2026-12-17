@@ -4,6 +4,7 @@ pagination:
   data: collections.tagPages
   size: 1
   alias: tagPage
+  addAllPagesToCollections: true
 permalink: "/tags/{{ tagPage.name | slugify }}/index.html"
 eleventyComputed:
   title: "Записи с тегом: {{ tagPage.name }}"

@@ -14,7 +14,6 @@ export default function (eleventyConfig) {
     },
   });
 
-  eleventyConfig.addPassthroughCopy("src/sitemap.njk");
   eleventyConfig.addPassthroughCopy("src/assets");
 
   eleventyConfig.addPassthroughCopy(
