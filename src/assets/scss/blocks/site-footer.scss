@@ -1,11 +1,11 @@
 .site-footer {
     display: flex;
     justify-content: space-between;
-    gap: 1.25rem;
     align-items: center;
-    margin-top: 5.25rem;
-    color: var(--color-muted-foreground);
-    font-size: 1rem;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-3xl);
+    color: var(--color-muted);
+    font-size: var(--text-sm);
 }
 
 .site-footer p {
@@ -15,25 +15,22 @@
 .site-footer nav {
     display: flex;
     flex-wrap: wrap;
-    gap: 1.75rem;
+    gap: var(--spacing-base);
+    font-size: var(--text-sm);
 }
 
-.site-footer nav>* {
+.site-footer nav > * {
     text-decoration: underline;
-    text-underline-offset: 0.25rem;
-}
-
-.site-footer a:hover {
-    color: var(--color-foreground);
+    text-underline-offset: var(--spacing-2xs);
 }
 
 @media (max-width: 700px) {
     .site-footer {
         align-items: flex-start;
         flex-direction: column;
-        margin-top: 3.75rem;
     }
+
     .site-footer nav {
-        gap: 1rem;
+        gap: var(--spacing-sm);
     }
 }

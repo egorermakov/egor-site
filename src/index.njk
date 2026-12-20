@@ -12,7 +12,7 @@ pagination:
 permalink: "{% if pagination.pageNumber == 0 %}/index.html{% else %}/page/{{ pagination.pageNumber + 1 }}/index.html{% endif %}"
 ---
 
-<main>
+<main class="notes-main">
   {% include "partials/notes-section.njk" %}
   
   {% include "partials/about-section.njk" %}

@@ -1,40 +1,36 @@
 .article-header {
-    padding: 0 0 1.5rem;
+    margin-bottom: var(--spacing-xl);
 }
 
 .article-meta {
     display: flex;
     align-items: center;
-    gap: 0.5rem;
-    color: var(--color-muted-foreground);
-    font-size: 1.125rem;
+    gap: var(--spacing-xs);
+    color: var(--color-muted);
+    font-size: var(--text-sm);
 }
 
 .article-meta span::before {
     content: '·';
-    margin-right: 0.5rem;
+    margin-right: var(--spacing-xs);
 }
 
 .article-header h1 {
-    margin: 0.75rem 0 1rem;
-    font-size: 3rem;
-    line-height: 1.25;
-    letter-spacing: -.045em;
-    font-weight: 600;
-    text-wrap: balance;
+    margin: var(--spacing-xs) 0 var(--spacing-sm);
 }
 
 .article-tags {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.5rem;
+    gap: var(--spacing-xs);
 }
 
 @media (max-width: 700px) {
     .article-header {
-        padding-bottom: 1.25rem;
+        margin-bottom: var(--spacing-lg);
     }
+
     .article-header h1 {
-        font-size: 1.875rem;
+        font-size: var(--text-lg);
     }
 }

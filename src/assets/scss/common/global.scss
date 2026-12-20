@@ -1,44 +1,32 @@
 :root {
-    --color-background: #fff;
-    --color-foreground: #111;
-    --color-muted: #f0f0f0;
-    --color-muted-foreground: #727272;
-    --color-accent: #001dff;
-    --color-hover: #dedede;
-    --color-hover: #dedede;
-    --color-tag-border: #a5aeff;
-    --color-disabled: #aaa;
-    --color-status: #00d34f;
-    --radius-pill: 6.1875rem;
-    --radius-content: 0.875rem;
-    --width-site: 120rem;
-    --width-content: 45rem;
-    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 100%;
     color-scheme: light;
     scroll-behavior: smooth;
+    scrollbar-gutter: stable;
 }
 
 * {
     box-sizing: border-box;
 }
 
-html {
-    scrollbar-gutter: stable;
-}
-
 body {
     margin: 0;
-    font-size: 1rem;
-    line-height: 1.5;
     background: var(--color-background);
-    color: var(--color-foreground);
-    font-family: -apple-system,
-        BlinkMacSystemFont,
-        "Segoe UI",
-        Roboto,
-        "Helvetica Neue",
-        Arial,
-        sans-serif;
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: var(--text-base);
+    font-weight: var(--font-weight-normal);
+    line-height: var(--leading-normal);
+}
+
+h1 {
+    margin: 0;
+    font-size: var(--text-xl);
+    font-weight: var(--font-weight-semibold);
+    line-height: var(--leading-tight);
+    letter-spacing: -.045em;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
 }
 
 a {
@@ -46,23 +34,21 @@ a {
     text-decoration: none;
 }
 
+a:hover {
+    color: var(--color-primary);
+}
+
 button {
     font: inherit;
 }
 
-a:focus-visible,
-button:focus-visible {
-    outline: 0.125rem solid var(--color-accent);
-    outline-offset: 0.25rem;
+:where(a, button, summary):focus-visible {
+    outline: var(--border-width-lg) solid var(--color-primary);
+    outline-offset: var(--spacing-2xs);
 }
 
-main {
-    margin: 5.875rem auto;
-}
-
-@media (max-width: 700px) {
-    main {
-        margin: 2rem auto;
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        scroll-behavior: auto;
     }
 }
-
