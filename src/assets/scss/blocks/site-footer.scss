@@ -5,7 +5,7 @@
     align-items: center;
     margin-top: 5.25rem;
     color: var(--color-muted-foreground);
-    font-size: 0.875rem;
+    font-size: 1rem;
 }
 
 .site-footer p {
@@ -13,10 +13,9 @@
 }
 
 .site-footer nav {
-    font-size: 0.875rem;
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem;
+    gap: 1.75rem;
 }
 
 .site-footer nav>* {
