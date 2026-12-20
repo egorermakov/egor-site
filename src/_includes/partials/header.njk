@@ -13,7 +13,7 @@
 
 	<nav class="main-nav" aria-label="Основная навигация">
 		{% for item in site.navigation %}
-			<a class="button" href="{{ item.url | url }}" {% if item.external %}target="_blank" rel="noopener noreferrer" {% endif %}>
+			<a class="button button--secondary" href="{{ item.url | url }}" {% if item.external %}target="_blank" rel="noopener noreferrer" {% endif %}>
 				{{ item.title }}
 				{% if item.external %} ↗{% endif %}
 			</a>
@@ -21,7 +21,7 @@
 	</nav>
 
 	<details class="mobile-menu">
-		<summary class="button mobile-menu__toggle"><span class="mobile-menu__label">МЕНЮ</span></summary>
+		<summary class="button button--secondary mobile-menu__toggle"><span class="mobile-menu__label">МЕНЮ</span></summary>
 		<nav class="mobile-menu__panel" aria-label="Мобильная навигация">
 			{% for item in site.navigation %}
 				<a href="{{ item.url | url }}" {% if item.external %}target="_blank" rel="noopener noreferrer" {% endif %}>

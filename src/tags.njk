@@ -16,7 +16,7 @@ layout: layouts/base.njk
 
 			{% for tag, posts in collections.tagPosts %}
 				<li>
-					<a href="/tags/{{ tag | slugify }}/" aria-label="{{ tag }}">
+					<a class="tag" href="/tags/{{ tag | slugify }}/" aria-label="{{ tag }}">
 						<span>{{ tag }}</span>
 						<span class="tags-index-count" aria-hidden="true">{{ posts.length }}</span>
 					</a>

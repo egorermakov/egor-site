@@ -1,21 +1,21 @@
 <div class="pagination">
-    <p aria-live="polite">
+    <p class="pagination__status" aria-live="polite">
         Страница {{ pagination.pageNumber + 1 }} из {{ pagination.pages.length }}
     </p>
 
-    <nav aria-label="Страницы заметок">
+    <nav class="pagination__controls" aria-label="Страницы заметок">
         {% if pagination.href.previous %}
-        <button type="button" onclick="window.location.href='{{ pagination.href.previous }}'">
+        <button type="button" class="button button--secondary" onclick="window.location.href='{{ pagination.href.previous }}'">
             Назад
         </button>
         {% else %}
-        <button type="button" disabled>
+        <button type="button" class="button button--secondary" disabled>
             Назад
         </button>
         {% endif %}
 
         {% for href in pagination.hrefs %}
-        <button type="button" class="{% if pagination.pageNumber == loop.index0 %}active{% endif %}"
+        <button type="button" class="button button--secondary pagination__number"
             aria-label="Страница {{ loop.index }}" {% if pagination.pageNumber==loop.index0 %} aria-current="page"
             disabled {% else %} onclick="window.location.href='{{ href }}'" {% endif %}>
             {{ loop.index }}
@@ -23,11 +23,11 @@
         {% endfor %}
 
         {% if pagination.href.next %}
-        <button type="button" onclick="window.location.href='{{ pagination.href.next }}'">
+        <button type="button" class="button button--secondary" onclick="window.location.href='{{ pagination.href.next }}'">
             Далее
         </button>
         {% else %}
-        <button type="button" disabled>
+        <button type="button" class="button button--secondary" disabled>
             Далее
         </button>
         {% endif %}

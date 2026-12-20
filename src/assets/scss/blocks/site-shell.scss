@@ -1,48 +1,31 @@
 .site-shell {
+    --site-gutter: var(--spacing-lg);
     display: flex;
     flex-direction: column;
     min-height: 100dvh;
+    max-width: var(--container-lg);
+    margin-inline: auto;
+    padding: var(--spacing-lg) var(--site-gutter);
+}
+
+.site-shell > :is(header, main, footer) {
     width: 100%;
-    max-width: 120rem;
-    margin: 0 auto;
-    padding: 2.1875rem 3rem 2.75rem;
+    margin-inline: auto;
 }
 
 .site-shell > main {
     flex-grow: 1;
-    width: 100%;
-    margin-bottom: 0;
+    margin-top: var(--spacing-3xl);
+    scroll-margin-top: var(--spacing-lg);
 }
 
-// Preserve the spacing previously produced by collapsing vertical margins.
-.site-shell > main:has(> .notes-section) {
-    margin-top: 1.875rem;
-}
-
-.site-shell > main:has(> article > .page-header) {
-    margin-top: 3.625rem;
-}
-
-@media (max-width: 1280px) {
-    .site-shell {
-        padding-inline: 2rem;
-    }
-}
-
-@media (max-width: 1050px) {
-    .site-shell {
-        padding-inline: 1.5rem;
-    }
+.site-shell > :is(.notes-main, .article-main) {
+    margin-top: var(--spacing-2xl);
 }
 
 @media (max-width: 700px) {
     .site-shell {
-        padding: 1.125rem 1rem 2rem;
-    }
-
-    .site-shell > main:has(> .notes-section),
-    .site-shell > main:has(> article > .page-header),
-    .site-shell > main:has(> .tag-archive) {
-        margin-top: 0;
+        --site-gutter: var(--spacing-sm);
+        padding-top: var(--spacing-sm);
     }
 }

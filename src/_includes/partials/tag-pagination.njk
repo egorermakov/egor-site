@@ -1,23 +1,23 @@
 {% if tagPage.totalPages > 1 %}
-<nav class="home-pagination" aria-label="Пагинация заметок">
-	<div class="text-[0.875rem] tabular-nums text-[#666666]">
+<nav class="pagination" aria-label="Пагинация заметок">
+	<div class="pagination__status tabular-nums">
 		Страница {{ tagPage.pageNumber + 1 }} из {{ tagPage.totalPages }}
 	</div>
 
-	<div class="flex items-center gap-2">
+	<div class="pagination__controls">
 		{% if tagPage.pageNumber > 0 %}
-		<a class="home-pagination__btn cursor-pointer"
+		<a class="button button--secondary"
 			href="/tags/{{ tagPage.name | slugify }}{% if tagPage.pageNumber > 1 %}/page/{{ tagPage.pageNumber }}{% endif %}/">
 			Назад
 		</a>
 		{% else %}
-		<button type="button" disabled class="home-pagination__btn cursor-pointer">
+		<button type="button" disabled class="button button--secondary">
 			Назад
 		</button>
 		{% endif %}
 
 		{% for pageNumber in tagPage.pageNumbers %}
-		<a class="home-pagination__btn cursor-pointer tabular-nums{% if tagPage.pageNumber == pageNumber %} home-pagination__btn--active{% endif %}"
+		<a class="button button--secondary pagination__number tabular-nums"
 			href="/tags/{{ tagPage.name | slugify }}{% if pageNumber > 0 %}/page/{{ pageNumber + 1 }}{% endif %}/"
 			aria-label="Страница {{ pageNumber + 1 }}" {% if tagPage.pageNumber==pageNumber %}aria-current="page" {%
 			endif %}>
@@ -25,13 +25,13 @@
 		</a>
 		{% endfor %}
 
-		{% if tagPage.pageNumber + 1 < tagPage.totalPages %} <a class="home-pagination__btn cursor-pointer"
+		{% if tagPage.pageNumber + 1 < tagPage.totalPages %} <a class="button button--secondary"
 			href="/tags/{{ tagPage.name | slugify }}/page/{{ tagPage.pageNumber + 2 }}/"
 			aria-label="Следующая страница">
 			Далее
 			</a>
 			{% else %}
-			<button type="button" disabled class="home-pagination__btn cursor-pointer">
+			<button type="button" disabled class="button button--secondary">
 				Далее
 			</button>
 			{% endif %}
