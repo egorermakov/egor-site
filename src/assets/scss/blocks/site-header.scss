@@ -13,7 +13,7 @@
 
 .site-name {
     font-size: 1.25rem;
-    // line-height: 1.2;
+    line-height: 1.2;
     font-weight: 600;
     letter-spacing: -.035em;
 }
@@ -23,10 +23,10 @@
 }
 
 .site-description {
-    color: var(--color-muted-foreground);
+    margin: 0.25rem 0 0;
     font-size: 1.25rem;
-    // line-height: 1.2;
-    margin: 0.125rem 0 0;
+    line-height: 1.2;
+    color: var(--color-muted-foreground);
 }
 
 .availability {
