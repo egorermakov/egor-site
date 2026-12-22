@@ -22,16 +22,16 @@ export default {
       title: "Обо мне",
       url: "/about/",
     },
-    {
-      title: "Резюме",
-      url: "https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d",
-      external: true,
-    },
-    {
-      title: "Telegram",
-      url: "https://t.me/egorermakov",
-      external: true,
-    },
+    // {
+    //   title: "Резюме",
+    //   url: "https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d",
+    //   external: true,
+    // },
+    // {
+    //   title: "Telegram",
+    //   url: "https://t.me/egorermakov",
+    //   external: true,
+    // },
   ],
 
   contacts: [
