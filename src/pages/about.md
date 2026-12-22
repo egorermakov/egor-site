@@ -22,7 +22,7 @@ metadescription: "Веб-разработчик. Пишу о разработк�
 			
 			<h2 class="sr-only">Связаться</h2>
 			
-			Если вам нужна помощь с разработкой сайта на WordPress, доработкой темы, плагином, интеграцией или новым функционалом — напишите мне в Telegram ~~или на почту~~.
+			Если вам нужна помощь с разработкой сайта на WordPress, доработкой темы, плагином, интеграцией или новым функционалом — напишите мне в Telegram или на почту.
 			
 			<div class="page-action">
 				<a class="button button--secondary" href="https://t.me/egorermakov" target="_blank" rel="noopener noreferrer">Написать в Telegram ↗</a>
