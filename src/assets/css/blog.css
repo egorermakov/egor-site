@@ -157,11 +157,11 @@ body { margin: 0; }
   font-weight: var(--hz-weight-regular);
 }
 
-.notes-archive { margin-top: var(--hz-space-80); }
+.notes-archive { margin-top: var(--hz-space-64); }
 .notes-archive .notes-list { margin-top: var(--hz-space-16); }
 
 .intro, .notes-section, .reading-section {
-  margin-top: var(--hz-space-80);
+  margin-top: var(--hz-space-64);
 }
 
 .intro {
@@ -196,7 +196,7 @@ body { margin: 0; }
   margin-top: var(--hz-space-48);
 }
 
-.article-content { margin-top: var(--hz-space-80); }
+.article-content { margin-top: var(--hz-space-64); }
 .article-heading {
   display: grid;
   gap: var(--hz-space-16);
@@ -206,7 +206,7 @@ body { margin: 0; }
 .article-tags { display: flex; flex-wrap: wrap; gap: var(--hz-space-8); }
 .article-tags a { text-decoration: none; }
 .article-tags a:hover { color: var(--hz-link); text-decoration: none; }
-.tag-archive { margin-top: var(--hz-space-80); }
+.tag-archive { margin-top: var(--hz-space-64); }
 .site .tag-heading h1 { font-size: var(--hz-size-h3); }
 .tag-archive .notes-section { margin-top: var(--hz-space-16); }
 .article-body {
@@ -243,7 +243,7 @@ body { margin: 0; }
   margin-top: var(--hz-space-64);
 }
 
-.related-articles { margin-top: var(--hz-space-80); }
+.related-articles { margin-top: var(--hz-space-64); }
 .site .related-articles h2 { font-size: var(--hz-size-h2); }
 .related-articles ul {
   list-style: none;
@@ -267,7 +267,7 @@ body { margin: 0; }
 .intro p + p { color: var(--hz-muted); }
 
 .series-announcement {
-  margin-top: var(--hz-space-80);
+  margin-top: var(--hz-space-64);
 }
 
 .site .series-card {
