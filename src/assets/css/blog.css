@@ -231,8 +231,8 @@ body { margin: 0; }
 .article-body :not(pre) > code {
   font-size: var(--hz-size-small);
   background: var(--hz-surface);
-  padding: var(--hz-space-4) var(--hz-space-8);
-  border-radius: var(--hz-radius-6);
+  padding: 2px var(--hz-space-8);
+  border-radius: 4px;
 }
 
 .article-navigation {
