@@ -98,6 +98,7 @@ body { margin: 0; }
 
 .availability {
   display: inline-flex;
+  transform: translateY(-50%);
   align-items: center;
   gap: var(--hz-space-8);
   padding: var(--hz-space-4) var(--hz-space-8);
