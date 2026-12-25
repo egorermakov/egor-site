@@ -87,7 +87,7 @@ body { margin: 0; }
 
 .site-name {
   display: inline-flex;
-  align-items: center;
+  align-items: flex-start;
   gap: var(--hz-space-8);
   line-height: var(--hz-leading-heading);
   color: var(--hz-text);
