@@ -429,6 +429,11 @@ body { margin: 0; }
 .site .back-top[hidden] { display: none; }
 
 @media (max-width: 40rem) {
+  .note:has(> time) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--hz-space-4);
+  }
+
   .site { padding: var(--hz-space-24) var(--hz-space-16) var(--hz-space-48); }
   .intro, .series-announcement, .notes-section, .reading-section { margin-top: var(--hz-space-64); }
   .site-footer { padding-top: var(--hz-space-64); }
