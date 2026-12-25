@@ -12,7 +12,7 @@ metadescription: "Веб-разработчик. Пишу о разработк�
   <p>Этот сайт — место, где я собираю рабочие заметки: от пошагового создания тем с нуля до прикладных решений для бэкенда и верстки.</p>
   <section class="about-contact" aria-labelledby="contact-title">
     <h2 id="contact-title">Связаться</h2>
-    <p>Если вам нужна помощь с разработкой сайта на WordPress, доработкой темы, плагином, интеграцией или новым функционалом — напишите мне в <a href="https://t.me/egorermakov" target="_blank" rel="noopener noreferrer">Telegram</a> или <a href="mailto:{{ site.emailUser }}@{{ site.emailDomain }}">на почту</a>.</p>
+    <p>Если вам нужна помощь с разработкой сайта на WordPress, доработкой темы, плагином, интеграцией или новым функционалом — напишите мне в <a href="https://t.me/egorermakov" target="_blank" rel="noopener noreferrer">Telegram</a>.</p>
     <div class="about-actions">
       <a class="btn secondary" href="https://t.me/egorermakov" target="_blank" rel="noopener noreferrer">Написать в Telegram ↗</a>
       <a class="btn secondary" href="https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d" target="_blank" rel="noopener noreferrer">CV ↗</a>
