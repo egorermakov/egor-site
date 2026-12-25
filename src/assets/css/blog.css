@@ -117,7 +117,11 @@ body { margin: 0; }
   height: var(--hz-space-8);
   flex-shrink: 0;
   border-radius: var(--hz-radius-full);
-  background: #00d34f;
+  background: #65A30D;
+}
+
+.site[data-scheme="dark"] .status-dot {
+  background: #34D399;
 }
 
 .status-dot::before {
