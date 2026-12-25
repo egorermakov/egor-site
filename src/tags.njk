@@ -1,29 +1,17 @@
 ---
+layout: layouts/base.njk
 title: Все теги
 permalink: /tags/index.html
-layout: layouts/base.njk
 ---
 
 <main id="main" class="notes-archive">
-	<a class="back-link" href="/notes/">← Все заметки</a>
-
-	<header class="page-header">
-		<h1>{{ title }}</h1>
-	</header>
-
-	<section class="tags-index-collection" aria-label="Теги">
-		<ul class="tags-index-list">
-
-			{% for tag, posts in collections.tagPosts %}
-				<li>
-					<a class="tag" href="/tags/{{ tag | slugify }}/" aria-label="{{ tag }}">
-						<span>{{ tag }}</span>
-						<span class="tags-index-count" aria-hidden="true">{{ posts.length }}</span>
-					</a>
-				</li>
-			{% endfor %}
-
-		</ul>
-	</section>
-
+  <h1>{{ title }}</h1>
+  <ul class="notes-list">
+    {% for tag in collections.tagList %}
+      <li class="note">
+        <h2><a href="/tags/{{ tag.name | slugify }}/">{{ tag.name }}</a></h2>
+        <span class="note-count" title="Количество записей">{{ tag.count }}</span>
+      </li>
+    {% endfor %}
+  </ul>
 </main>

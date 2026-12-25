@@ -27,18 +27,12 @@
 .notes-archive h1 { font-size: var(--hz-size-h3); }
 .article-navigation .btn { font-weight: 400; }
 
-.tags-index-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--hz-space-8);
-  padding: 0;
-  margin-top: var(--hz-space-16);
-  list-style: none;
+.note-count {
+  color: var(--hz-muted);
+  font-size: var(--hz-size-small);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
 }
-.tags-index-list a { text-decoration: none; }
-.tags-index-list a:hover { color: var(--hz-link); text-decoration: underline; }
-.tags-index-count { color: var(--hz-muted); }
-.back-link { display: inline-block; margin-bottom: var(--hz-space-16); }
 
 .error-page .page-header h1 {
   font-size: var(--hz-size-h1);
