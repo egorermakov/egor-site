@@ -104,7 +104,7 @@ body { margin: 0; }
   border-radius: var(--hz-radius-full);
   background: var(--hz-surface);
   color: var(--hz-text);
-  font-size: var(--hz-size-small);
+  font-size: var(--hz-size-caption);
   line-height: var(--hz-leading-body);
   text-decoration: none;
   white-space: nowrap;
