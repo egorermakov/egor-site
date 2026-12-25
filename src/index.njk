@@ -12,8 +12,37 @@ pagination:
 permalink: "{% if pagination.pageNumber == 0 %}/index.html{% else %}/page/{{ pagination.pageNumber + 1 }}/index.html{% endif %}"
 ---
 
-<main class="notes-main">
-  {% include "partials/notes-section.njk" %}
-  
-  {% include "partials/about-section.njk" %}
+{% if pagination.pageNumber == 0 %}
+<main id="main">
+  <section class="intro" aria-label="Обо мне">
+    <h1>Привет ✌🏻</h1>
+    <p>Я PHP-разработчик, специализируюсь на WordPress. Создаю темы и плагины, работаю над коммерческими и личными проектами.</p>
+    <p>Здесь делюсь заметками о веб-разработке, интересными находками и опытом работы.</p>
+  </section>
+  {% for post in collections.posts %}
+    {% if 'Серия' in post.data.tags %}
+      <aside class="series-announcement" aria-label="Анонс серии статей">
+        <a class="card series-card" href="{{ post.url }}">
+          <span class="series-label">Серия статей · 15 частей</span>
+          <span class="series-title">Создание классической темы WordPress с нуля</span>
+          <span class="series-action">Читать серию →</span>
+        </a>
+      </aside>
+    {% endif %}
+  {% endfor %}
+  <section class="notes-section" id="notes" aria-labelledby="notes-title">
+    <div class="section-heading"><h2 id="notes-title">Заметки</h2></div>
+    {% include "partials/notes-section.njk" %}
+    <a class="btn secondary all-notes" href="/notes/">Все заметки <span aria-hidden="true">→</span></a>
+  </section>
+  <section class="reading-section" aria-label="Читаю сейчас">
+    {% include "components/reading-card.njk" %}
+  </section>
 </main>
+{% else %}
+<main id="main" class="notes-archive">
+  <h1>Заметки</h1>
+  {% include "partials/notes-section.njk" %}
+  <a class="btn secondary all-notes" href="/notes/">Все заметки →</a>
+</main>
+{% endif %}

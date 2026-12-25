@@ -1,37 +1,22 @@
 ---
 layout: layouts/base.njk
 ---
-
-<main class="content-main article-main">
-    <article>
-        <a class="back-link" href="{{ '/#notes' | url }}">← Все заметки</a>
-
-        <header class="article-header">
-            <div class="article-meta">
-                <time datetime="2026-11-23">{{ page.date | date }}</time>
-                <span>{{ content | readingTime }} мин</span>
-            </div>
-            <h1>{{ title }}</h1>
-            <div class="article-tags" aria-label="Теги">
-                {% if tags %}
-                    {% for tag in tags %}
-                        {% if tag != " posts" %}
-                            <a class="tag" href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
-                        {% endif %}
-                    {% endfor %}
-                {% endif %}
-            </div>
-        </header>
-
-        <div class="article-body">
-            {{ content | safe }}
-        </div>
-    </article>
-
-    {% include "components/article-navigation.njk" %}
-    
-    {% set relatedPosts = collections.posts | relatedPosts(tags, page.url, 3) %}
-    
-    {% include "components/related-articles.njk" %}
-    
+<main id="main" class="article-content">
+  <article>
+    <header class="article-heading">
+      <time datetime="{{ page.date.toISOString().slice(0, 10) }}">{{ page.date | date }}</time>
+      <h1>{{ title }}</h1>
+      <div class="article-tags" aria-label="Теги">
+        {% for tag in tags %}
+          {% if tag != 'posts' %}
+            <a class="tag" href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </header>
+    <div class="article-body">{{ content | safe }}</div>
+  </article>
+  {% include "components/article-navigation.njk" %}
+  {% set relatedPosts = collections.posts | relatedPosts(tags, page.url, 3) %}
+  {% include "components/related-articles.njk" %}
 </main>

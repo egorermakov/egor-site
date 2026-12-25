@@ -1,33 +1,16 @@
 <header class="site-header">
-	<div class="identity">
-		<div>
-			<a class="site-name" href="{{ '/' | url }}">{{ site.author.name }}<span class="availability-indicator" aria-hidden="true"></span></a>
-			<p class="site-description">{{ site.author.descriptor }}</p>
-		</div>
-		<a class="availability" href="https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d" target="_blank"
-			rel="noopener noreferrer" aria-label="Ищу работу — посмотреть резюме на HeadHunter">
-			<span class="status-dot"></span>
-			Ищу работу
-		</a>
-	</div>
-
-	<nav class="main-nav" aria-label="Основная навигация">
-		{% for item in site.navigation %}
-			<a class="button button--secondary" href="{{ item.url | url }}" {% if item.external %}target="_blank" rel="noopener noreferrer" {% endif %}>
-				{{ item.title }}
-				{% if item.external %} ↗{% endif %}
-			</a>
-		{% endfor %}
-	</nav>
-
-	<details class="mobile-menu">
-		<summary class="button button--secondary mobile-menu__toggle"><span class="mobile-menu__label">МЕНЮ</span></summary>
-		<nav class="mobile-menu__panel" aria-label="Мобильная навигация">
-			{% for item in site.navigation %}
-				<a href="{{ item.url | url }}" {% if item.external %}target="_blank" rel="noopener noreferrer" {% endif %}>
-					{{ item.title }}{% if item.external %} ↗{% endif %}
-				</a>
-			{% endfor %}
-		</nav>
-	</details>
+  <div class="header-top">
+    <div class="identity">
+      <a class="site-name" href="/" aria-label="{{ site.author.name }}, главная">{{ site.author.name }}</a>
+      <a class="status-dot" href="https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d" target="_blank" rel="noopener noreferrer" aria-label="Резюме на HeadHunter" title="Резюме на HeadHunter"></a>
+    </div>
+    <button class="btn secondary icon theme-toggle" type="button" aria-label="Переключить цветовую схему" aria-pressed="false">
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 14.1A8.8 8.8 0 0 1 9.9 3.2 9 9 0 1 0 20.8 14.1Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg>
+    </button>
+  </div>
+  <nav class="main-nav" aria-label="Основная навигация">
+    <a class="btn sm {% if page.url == '/notes/' or page.url == '/' or '/posts/' in page.url or '/tags/' in page.url %}section-active{% else %}secondary{% endif %}" href="/notes/" {% if page.url == '/notes/' %}aria-current="page"{% endif %}>Заметки</a>
+    <a class="btn sm {% if page.url == '/about/' %}section-active{% else %}secondary{% endif %}" href="/about/" {% if page.url == '/about/' %}aria-current="page"{% endif %}>Обо мне</a>
+  </nav>
 </header>

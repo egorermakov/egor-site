@@ -1,0 +1,10 @@
+---
+layout: layouts/base.njk
+title: "Заметки — Егор Ермаков"
+permalink: /notes/index.html
+---
+<main id="main" class="notes-archive">
+  <h1>Заметки</h1>
+  {% set posts = collections.posts | reverse %}
+  {% include "partials/notes-section.njk" %}
+</main>

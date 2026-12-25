@@ -1,24 +1,14 @@
 <nav class="article-navigation" aria-label="Навигация между записями">
-	{% set prevPost = collections.posts | getPreviousCollectionItem(page) %}
-	{% set nextPost = collections.posts | getNextCollectionItem(page) %}
-
-	{% if prevPost %}
-	<a class="button button--secondary" href="{{ prevPost.url }}" aria-label="Предыдущая запись: {{ prevPost.data.title }}">
-		<span aria-hidden="true">←</span> Предыдущая
-	</a>
-	{% else %}
-	<span class="button button--secondary article-navigation-disabled" role="link" aria-disabled="true" aria-label="Нет предыдущей записи">
-		<span aria-hidden="true">←</span> Предыдущая
-	</span>
-	{% endif %}
-
-	{% if nextPost %}
-	<a class="button button--secondary" href="{{ nextPost.url }}" aria-label="Следующая запись: {{ nextPost.data.title }}">
-		Следующая <span aria-hidden="true">→</span>
-	</a>
-	{% else %}
-	<span class="button button--secondary article-navigation-disabled" role="link" aria-disabled="true" aria-label="Нет следующей записи">
-		Следующая <span aria-hidden="true">→</span>
-	</span>
-	{% endif %}
+  {% set prevPost = collections.posts | getPreviousCollectionItem(page) %}
+  {% set nextPost = collections.posts | getNextCollectionItem(page) %}
+  {% if prevPost %}
+    <a class="btn secondary sm" rel="prev" href="{{ prevPost.url }}" title="{{ prevPost.data.title }}">← Предыдущая</a>
+  {% else %}
+    <span class="btn secondary sm" aria-disabled="true">← Предыдущая</span>
+  {% endif %}
+  {% if nextPost %}
+    <a class="btn secondary sm" rel="next" href="{{ nextPost.url }}" title="{{ nextPost.data.title }}">Следующая →</a>
+  {% else %}
+    <span class="btn secondary sm" aria-disabled="true">Следующая →</span>
+  {% endif %}
 </nav>

@@ -9,25 +9,10 @@ permalink: "/tags/{{ tagPage.name | slugify }}/index.html"
 eleventyComputed:
   title: "Записи с тегом: {{ tagPage.name }}"
 ---
-
-<main>
-<section class="tag-archive"> 
-
-  <h1>Записи с тегом: {{ tagPage.name }}</h1>
-
-  <div class="notes-heading" aria-hidden="true">
-    <span>Заметки</span>
-    <span>Теги</span>
-    <span>Дата</span>
-  </div>
-  
-  <ul class="notes-list">
-    {% for post in tagPage.posts %}
-      {% include "components/note-row.njk" %}
-    {% endfor %}
-  </ul>
-  
-</section>
+<main id="main" class="tag-archive">
+  <div class="tag-heading"><h1>Записи с тегом: {{ tagPage.name }}</h1></div>
+  <section class="notes-section">
+    {% set posts = tagPage.posts | reverse %}
+    {% include "partials/notes-section.njk" %}
+  </section>
 </main>
-
-

@@ -1,33 +1,35 @@
 <!DOCTYPE html>
-<html lang="ru">
-
+<html lang="ru" data-scheme="light">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-
-	<title>{% if metatitle %}{{ metatitle }}{% elif tag %}Тег: {{ tag.name }}{% else %}{{ title }}{% endif %}</title>
-	
-	{% include "../partials/meta.njk" %}
-
-	<link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | url }}">
-
-	<!-- Styles -->
-	<link rel="stylesheet" href="{{ '/assets/css/tailwind.css' | url }}">
-	<link rel="stylesheet" href="{{ '/assets/scss/styles.scss' | url }}">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if metatitle %}{{ metatitle }}{% else %}{{ title }}{% endif %}</title>
+  {% include "partials/meta.njk" %}
+  <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | url }}">
+  <script>
+    try {
+      document.documentElement.dataset.scheme = localStorage.getItem('egor-scheme') === 'dark' ? 'dark' : 'light';
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="{{ '/assets/css/horizon.css' | url }}">
 </head>
-
 <body>
-	<div class="site-shell" id="top">
-		
-		{% include "partials/header.njk" %}
-
-		{{ content | safe }}
-
-		{% include "partials/footer.njk" %}
-
-		<a class="back-to-top" href="#top" aria-label="Наверх">↑</a>
-	</div>
-
-	<script type="module" src="{{ '/assets/js/main.js' | url }}"></script>
+  <div class="hz site" data-theme="lime" data-scheme="light" data-typography="sans" data-radius="28" data-density="regular">
+    <script>
+      {
+        const site = document.currentScript.parentElement;
+        site.dataset.scheme = document.documentElement.dataset.scheme;
+        site.dataset.theme = site.dataset.scheme === 'dark' ? 'cobalt' : 'lime';
+      }
+    </script>
+    <a class="skip-link" href="#main">К содержанию</a>
+    <div class="shell" id="top">
+      {% include "partials/header.njk" %}
+      {{ content | safe }}
+      {% include "partials/footer.njk" %}
+    </div>
+    <a class="btn icon back-top" href="#top" aria-label="Наверх" hidden>↑</a>
+  </div>
+  <script type="module" src="{{ '/assets/js/main.js' | url }}"></script>
 </body>
 </html>
