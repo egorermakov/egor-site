@@ -14,7 +14,7 @@ metadescription: "Веб-разработчик. Пишу о разработк�
 		</header>
 		<div class="page-body">
 
-			Привет! Я Егор Ермаков — PHP-разработчик, специализируюсь на WordPress. Разрабатываю кастомные темы и плагины. Работаю над собственными проектами на PHP и Laravel.
+			PHP-разработчик, специализируюсь на WordPress. Разрабатываю кастомные темы и плагины. Работаю над собственными проектами на PHP и Laravel.
 			
 			Уделяю внимание простой архитектуре, производительности и отсутствию лишних зависимостей. Использую AI-агентов в разработке и экспериментирую с подходами к организации работы с ними.
 			
@@ -22,10 +22,11 @@ metadescription: "Веб-разработчик. Пишу о разработк�
 			
 			<h2 class="sr-only">Связаться</h2>
 			
-			Если вам нужна помощь с разработкой сайта на WordPress, доработкой темы, плагином, интеграцией или новым функционалом — напишите мне в Telegram или на почту.
+			Если вам нужна помощь с разработкой сайта на WordPress, доработкой темы, плагином, интеграцией или новым функционалом — напишите мне в Telegram.
 			
 			<div class="page-action">
 				<a class="button button--secondary" href="https://t.me/egorermakov" target="_blank" rel="noopener noreferrer">Написать в Telegram ↗</a>
+				<a class="button button--secondary" href="https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d" target="_blank" rel="noopener noreferrer">CV ↗</a>
 			</div>
 		</div>
 	</article>
