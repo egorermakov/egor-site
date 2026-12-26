@@ -1,10 +1,5 @@
-<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip0_310_2)">
-<path d="M256 512C397.385 512 512 397.385 512 256C512 114.615 397.385 0 256 0C114.615 0 0 114.615 0 256C0 397.385 114.615 512 256 512Z" fill="#00E054"/>
-</g>
-<defs>
-<clipPath id="clip0_310_2">
-<rect width="512" height="512" fill="white"/>
-</clipPath>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Егор Ермаков</title>
+  <rect width="32" height="32" rx="8" fill="#141923"/>
+  <path transform="translate(2 0)" d="M7 7h14v3H10v4h9v3h-9v5h11v3H7z" fill="#EDF1FA"/>
 </svg>
