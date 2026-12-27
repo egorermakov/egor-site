@@ -1,8 +1,1 @@
-<a 
-    href="{{ contact.url }}" 
-    target="_blank" 
-    rel="noreferrer" 
-    {% if contact.external %}target="_blank" rel="noopener"{% endif %}
->
-    {{ contact.title }}
-</a>
+<a href="{{ contact.url }}"{% if contact.external %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ contact.title }}</a>

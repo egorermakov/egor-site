@@ -15,6 +15,9 @@ export default function (eleventyConfig) {
   });
 
   eleventyConfig.addPassthroughCopy("src/assets");
+  eleventyConfig.addWatchTarget("src/assets/scss/");
+  eleventyConfig.addWatchTarget("src/assets/css/");
+  eleventyConfig.addWatchTarget("src/assets/horizon/");
 
   eleventyConfig.addPassthroughCopy(
     "src/posts/**/*.{png,jpg,jpeg,webp,gif,svg}",

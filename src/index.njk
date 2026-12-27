@@ -3,17 +3,9 @@ layout: layouts/base.njk
 title: "Егор Ермаков — личный блог"
 metatitle: "Егор Ермаков — личный блог"
 metadescription: "Заметки о WordPress, PHP, веб-разработке и собственных проектах."
-noindexPagination: true
-pagination:
-  data: collections.posts
-  size: 10
-  alias: posts
-  reverse: true
-permalink: "{% if pagination.pageNumber == 0 %}/index.html{% else %}/page/{{ pagination.pageNumber + 1 }}/index.html{% endif %}"
+permalink: /index.html
 ---
 
 <main class="notes-main">
-  {% include "partials/notes-section.njk" %}
-  
-  {% include "partials/about-section.njk" %}
+	{% include "partials/notes-section.njk" %}
 </main>

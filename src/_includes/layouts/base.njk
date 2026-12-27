@@ -10,10 +10,7 @@
 	{% include "../partials/meta.njk" %}
 
 	<link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | url }}">
-
-	<!-- Styles -->
-	<link rel="stylesheet" href="{{ '/assets/css/tailwind.css' | url }}">
-	<link rel="stylesheet" href="{{ '/assets/scss/styles.scss' | url }}">
+	<link rel="stylesheet" href="{{ '/assets/site.css' | url }}">
 </head>
 
 <body>
@@ -23,11 +20,7 @@
 
 		{{ content | safe }}
 
-		{% include "partials/footer.njk" %}
-
-		<a class="back-to-top" href="#top" aria-label="Наверх">↑</a>
 	</div>
 
-	<script type="module" src="{{ '/assets/js/main.js' | url }}"></script>
 </body>
 </html>

@@ -1,35 +1,48 @@
 .site-shell {
-    --site-gutter: var(--spacing-lg);
     display: flex;
     flex-direction: column;
     min-height: 100dvh;
-    max-width: var(--container-lg);
-    margin-inline: auto;
-    padding: var(--spacing-lg) var(--site-gutter);
+    padding-block: var(--hz-space-32);
 }
 
 .site-shell > :is(header, main, footer) {
     width: 100%;
-    margin-inline: auto;
+    padding-inline: var(--hz-space-32);
 }
 
 .site-shell > main {
     flex-grow: 1;
-    margin-top: var(--spacing-3xl);
-    scroll-margin-top: var(--spacing-lg);
+    margin-top: var(--hz-space-96);
+    scroll-margin-top: var(--hz-space-24);
 }
 
-.site-shell > :is(.notes-main, .article-main) {
-    margin-top: var(--spacing-2xl);
+.site-shell:has(> .notes-main) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 1fr auto;
 }
 
-@media (max-width: 700px) {
-    .site-shell {
-        --site-gutter: var(--spacing-sm);
-        padding-top: var(--spacing-sm);
-    }
+.site-shell:has(> .notes-main) > .site-header {
+    grid-area: 1 / 1;
+    align-self: start;
+    z-index: 1;
+}
 
-    .site-shell > main {
-        margin-top: var(--spacing-2xl);
-    }
+.site-shell > .notes-main {
+    grid-area: 1 / 1;
+    margin-top: 0;
+    padding-top: max(var(--hz-space-64), calc(50dvh - var(--hz-space-32)));
+}
+
+.notes-main .notes-section {
+    margin-top: 0;
+}
+
+.site-shell:has(> .notes-main) > .site-footer {
+    grid-area: 2 / 1;
+}
+
+
+.site-shell:has(> .notes-main) a {
+    text-decoration: none;
 }

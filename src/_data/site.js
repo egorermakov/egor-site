@@ -36,6 +36,11 @@ export default {
 
   contacts: [
     {
+      title: "Telegram",
+      url: "https://t.me/egorermakov",
+      external: true,
+    },
+    {
       title: "X",
       url: "https://x.com/egorermakov",
       external: true,
@@ -43,11 +48,6 @@ export default {
     {
       title: "GitHub",
       url: "https://github.com/egorermakov",
-      external: true,
-    },
-    {
-      title: "Telegram",
-      url: "https://t.me/egorermakov",
       external: true,
     },
   ],

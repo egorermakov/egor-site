@@ -1,5 +1,5 @@
 .page-header {
-    margin-bottom: var(--spacing-lg);
+    margin-bottom: var(--hz-space-32);
 }
 
 .page-header:has(> .sr-only:only-child) {
@@ -7,25 +7,25 @@
 }
 
 .back-link + .page-header {
-    margin-top: var(--spacing-base);
+    margin-top: var(--hz-space-24);
 }
 
 .page-body p {
-    margin: 0 0 var(--spacing-sm);
+    margin: 0 0 var(--hz-space-16);
     text-wrap: pretty;
 }
 
 .page-body h2,
 .page-body h3 {
-    margin: var(--spacing-xl) 0 var(--spacing-sm);
-    font-size: var(--text-lg);
-    font-weight: var(--font-weight-semibold);
+    margin: var(--hz-space-48) 0 var(--hz-space-16);
+    font-size: var(--hz-size-h3);
+    font-weight: var(--hz-weight-regular);
     text-wrap: balance;
 }
 
 .page-body h3 {
-    margin-top: var(--spacing-lg);
-    font-size: var(--text-base);
+    margin-top: var(--hz-space-32);
+    font-size: var(--hz-size-h3);
 }
 
 .page-body > :first-child:is(h2, h3) {
@@ -35,24 +35,24 @@
 .page-action {
     display: flex;
     flex-wrap: wrap;
-    gap: var(--spacing-xs);
-    margin-top: var(--spacing-xl);
+    gap: var(--hz-space-8);
+    margin-top: var(--hz-space-48);
 }
 
 .page-body section {
-    margin-top: var(--spacing-xl);
+    margin-top: var(--hz-space-48);
 }
 
 @media (max-width: 700px) {
     .page-header {
-        margin-bottom: var(--spacing-base);
+        margin-bottom: var(--hz-space-24);
     }
 
     .page-header h1 {
-        font-size: var(--text-lg);
+        font-size: var(--hz-size-h3);
     }
 
     .page-body section {
-        margin-top: var(--spacing-lg);
+        margin-top: var(--hz-space-32);
     }
 }

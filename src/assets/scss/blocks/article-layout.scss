@@ -1,5 +1,19 @@
-.article-main .back-link {
-    display: block;
-    width: fit-content;
-    margin-bottom: var(--spacing-xl);
+.site-shell > .article-main {
+    max-width: none;
+}
+
+.article-main > :is(article, .article-navigation) {
+    max-width: 680px;
+}
+
+.article-main > article:has(> .article-header) {
+    display: flex;
+    flex-direction: column;
+    gap: var(--hz-space-48);
+}
+
+@media (max-width: 700px) {
+    .article-main > article:has(> .article-header) {
+        gap: var(--hz-space-32);
+    }
 }

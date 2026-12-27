@@ -70,13 +70,3 @@
 //   const email = el.dataset.u + "@" + el.dataset.d;
 //   el.innerHTML = "<strong>" + email + "</strong>";
 // });
-
-const backToTop = document.querySelector(".back-to-top");
-const mobileMenu = document.querySelector(".mobile-menu");
-
-window.addEventListener("scroll", () => {
-  backToTop.classList.toggle("is-visible", window.scrollY > 600);
-  if (mobileMenu && window.matchMedia("(max-width: 700px)").matches) {
-    mobileMenu.classList.toggle("is-stuck", window.scrollY > 40);
-  }
-});

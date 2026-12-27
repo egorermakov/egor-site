@@ -1,9 +1,17 @@
 .tag-archive h1 {
-    margin-bottom: var(--spacing-lg);
+    margin-bottom: var(--hz-space-32);
 }
 
 @media (max-width: 700px) {
     .tag-archive h1 {
-        font-size: var(--text-lg);
+        font-size: var(--hz-size-h3);
     }
+}
+
+.tag-archive .note-row a {
+    text-decoration: none;
+}
+
+.tag-archive .note-row a {
+    text-decoration: none;
 }

@@ -2,13 +2,9 @@
 <section class="related-articles" aria-labelledby="related-articles-heading">
 	<h2 id="related-articles-heading">Читайте также</h2>
 	<ul>
+		{% set noteHeading = "h3" %}
 		{% for post in relatedPosts %}
-		<li>
-			<a href="{{ post.url }}">
-				<span>{{ post.data.title }}</span>
-				<span class="related-articles-arrow" aria-hidden="true">→</span>
-			</a>
-		</li>
+			{% include "components/note-row.njk" %}
 		{% endfor %}
 	</ul>
 </section>

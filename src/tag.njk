@@ -15,12 +15,6 @@ eleventyComputed:
 
   <h1>Записи с тегом: {{ tagPage.name }}</h1>
 
-  <div class="notes-heading" aria-hidden="true">
-    <span>Заметки</span>
-    <span>Теги</span>
-    <span>Дата</span>
-  </div>
-  
   <ul class="notes-list">
     {% for post in tagPage.posts %}
       {% include "components/note-row.njk" %}

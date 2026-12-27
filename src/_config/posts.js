@@ -35,13 +35,14 @@ function getRelatedPosts(
   currentTags = [],
   currentUrl = "",
   limit = 5,
+  excludedUrl = "",
 ) {
   if (!Array.isArray(currentTags) || currentTags.length === 0) {
     return [];
   }
 
   return posts
-    .filter((post) => post.url !== currentUrl)
+    .filter((post) => post.url !== currentUrl && post.url !== excludedUrl)
     .map((post) => {
       const postTags = post.data?.tags ?? [];
       const matches = postTags.filter((tag) =>

@@ -1,15 +1,10 @@
 <section class="notes-section" id="notes" aria-labelledby="notes-title">
-	<div class="notes-heading">
-		<h1 id="notes-title">Заметки</h1>
-		<span>Теги</span>
-		<span>Дата</span>
-	</div>
+	<h1 id="notes-title">Заметки</h1>
 
 	<ul class="notes-list">
-		{% for post in posts %}
+		{% set noteHeading = "h2" %}
+		{% for post in collections.posts | reverse %}
 			{% include "components/note-row.njk" %}
 		{% endfor %}
 	</ul>
-
-	{% include "components/pagination.njk" %}
 </section>

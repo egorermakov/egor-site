@@ -2,47 +2,23 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: var(--spacing-xs);
-    padding: 0.75rem var(--spacing-base);
-    border: var(--border-width-base) solid transparent;
-    border-radius: var(--radius-full);
-    background-color: transparent;
-    color: var(--color-text);
-    font-size: var(--text-sm);
-    font-weight: var(--font-weight-medium);
-    line-height: var(--leading-normal);
-    text-align: center;
+    gap: var(--hz-space-8);
+    padding: var(--hz-space-8) var(--hz-space-16);
+    border: 0;
+    background: transparent;
+    color: var(--hz-text);
+    font-size: var(--hz-size-h3);
+    font-weight: var(--hz-weight-regular);
+    line-height: var(--hz-leading-body);
     cursor: pointer;
 }
 
-.button--primary {
-    border-color: var(--color-primary);
-    background-color: var(--color-primary);
-    color: var(--color-on-primary);
-}
-
-.button--primary:hover {
-    border-color: var(--color-text);
-    background-color: var(--color-text);
-    color: var(--color-on-primary);
-}
-
-.button--secondary {
-    background-color: var(--color-surface);
-    text-transform: uppercase;
-}
-
-.button--secondary:hover:where(:not(:disabled, [aria-disabled="true"])) {
-    background-color: var(--color-border);
-    color: var(--color-text);
-}
-
-.button--text:hover:where(:not(:disabled, [aria-disabled="true"])) {
-    text-decoration: underline;
-    text-underline-offset: var(--spacing-2xs);
-}
-
 .button:is(:disabled, [aria-disabled="true"]) {
-    color: var(--color-disabled);
+    color: var(--hz-muted);
     cursor: not-allowed;
+}
+
+.button--primary {
+    background: var(--hz-text);
+    color: var(--hz-background);
 }

@@ -1,11 +1,7 @@
-<section class="about-section" id="about" aria-label="Обо мне">
-	<div class="about-copy"><span class="about-dot" aria-hidden="true"></span>
-		<div>
-			<p>Привет ✌🏻 Я PHP-разработчик, специализируюсь на WordPress. Создаю кастомные темы и плагины. 	Работаю с коммерческими и собственными проектами, открыт к сотрудничеству.</p>
-			<p>Здесь делюсь заметками о веб-разработке: от создания WordPress-тем и плагинов с нуля до прикладных задач, с которыми сталкиваюсь в работе.</p>
-		</div>
+<section class="about-section" id="about" aria-labelledby="about-title">
+	<h1 id="about-title">Инфо</h1>
+	<div class="about-copy">
+		<p>Я PHP-разработчик, специализируюсь на WordPress. Создаю кастомные темы и плагины. Работаю с коммерческими и собственными проектами, открыт к сотрудничеству.</p>
+		<a class="text-link" href="{{ '/about/' | url }}">Подробнее обо мне <span aria-hidden="true">→</span></a>
 	</div>
-	
-	{% include "components/reading-card.njk" %}
-	
 </section>

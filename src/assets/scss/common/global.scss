@@ -1,5 +1,10 @@
 :root {
-    font-size: 100%;
+    --hz-paper: #d6d6d6;
+    --hz-size-h3: 1.75rem;
+    --hz-ink: #000;
+    --hz-link: #000;
+    --hz-muted: color-mix(in srgb, var(--hz-ink) 90%, var(--hz-paper));
+    font-size: 16px;
     color-scheme: light;
     scroll-behavior: smooth;
     scrollbar-gutter: stable;
@@ -11,12 +16,12 @@
 
 body {
     margin: 0;
-    background: var(--color-background);
-    color: var(--color-text);
-    font-family: var(--font-sans);
-    font-size: var(--text-base);
-    font-weight: var(--font-weight-normal);
-    line-height: var(--leading-normal);
+    background: var(--hz-background);
+    color: var(--hz-text);
+    font-family: var(--hz-font-sans);
+    font-size: var(--hz-size-h3);
+    font-weight: var(--hz-weight-regular);
+    line-height: var(--hz-leading-body);
 }
 
 h1,
@@ -25,25 +30,32 @@ h3,
 h4,
 h5,
 h6 {
-    line-height: 1.2;
+    font-size: var(--hz-size-h3);
+    line-height: var(--hz-leading-heading);
 }
 
 h1 {
     margin: 0;
-    font-size: var(--text-xl);
-    font-weight: var(--font-weight-semibold);
-    letter-spacing: -.045em;
+    font-size: var(--hz-size-h3);
+    font-weight: var(--hz-weight-regular);
+    letter-spacing: var(--hz-tracking-heading);
     text-wrap: balance;
     overflow-wrap: anywhere;
 }
 
 a {
     color: inherit;
-    text-decoration: none;
+    text-decoration: underline;
+    text-underline-offset: .2em;
 }
 
 a:hover {
-    color: var(--color-primary);
+    opacity: .95;
+}
+
+strong,
+b {
+    font-weight: inherit;
 }
 
 button {
@@ -51,8 +63,8 @@ button {
 }
 
 :where(a, button, summary):focus-visible {
-    outline: var(--border-width-lg) solid var(--color-primary);
-    outline-offset: var(--spacing-2xs);
+    outline: var(--hz-border-2) solid var(--hz-link);
+    outline-offset: var(--hz-space-4);
 }
 
 @media (prefers-reduced-motion: reduce) {

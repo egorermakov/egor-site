@@ -1,57 +1,20 @@
-.notes-heading,
-.note-row {
-    display: grid;
-    grid-template-columns: minmax(0, 5fr) minmax(0, 4fr) minmax(0, 1fr);
-    align-items: center;
-    gap: var(--spacing-sm);
+.notes-section {
+    margin-top: var(--hz-space-64);
 }
 
-.notes-heading {
-    padding-bottom: var(--spacing-sm);
-    border-bottom: var(--border-width-lg) solid var(--color-text);
-    font-size: var(--text-base);
-    font-weight: var(--font-weight-semibold);
-}
-
-.notes-heading h1 {
-    font-size: inherit;
-    letter-spacing: inherit;
-}
-
-.notes-heading > :last-child {
-    text-align: right;
+.notes-section > :is(h1, h2) {
+    margin: 0;
+    font-size: var(--hz-size-h3);
+    font-weight: var(--hz-weight-regular);
+    line-height: var(--hz-leading-heading);
 }
 
 .notes-list {
+    display: grid;
+    gap: var(--hz-space-4);
+    line-height: var(--hz-leading-body);
+    max-width: var(--hz-container-1120);
     list-style: none;
-    margin: 0;
+    margin: var(--hz-space-32) 0 0 var(--hz-space-48);
     padding: 0;
-}
-
-@media (max-width: 1050px) {
-    .notes-heading,
-    .note-row {
-        grid-template-columns: minmax(0, 48fr) minmax(0, 38fr) minmax(0, 14fr);
-    }
-}
-
-@media (max-width: 700px) {
-    .notes-heading {
-        display: block;
-    }
-
-    .notes-heading span {
-        display: none;
-    }
-
-    .tag-archive .notes-heading {
-        padding: 0;
-    }
-
-    .note-row {
-        display: flex;
-        align-items: flex-start;
-        flex-direction: column;
-        gap: var(--spacing-xs);
-    }
 }

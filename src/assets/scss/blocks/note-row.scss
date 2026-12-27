@@ -1,35 +1,16 @@
 .note-row {
-    padding-block: var(--spacing-sm);
-    border-bottom: var(--border-width-lg) solid var(--color-text);
-    transition: background-color .2s ease;
+    padding-block: var(--hz-space-4);
 }
 
-.notes-main .note-row:is(:hover, :focus-within) {
-    background-color: color-mix(in srgb, var(--color-surface) 50%, var(--color-background));
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .note-row {
-        transition: none;
-    }
-}
-
-.note-row h2 {
+.note-row :is(h2, h3) {
     margin: 0;
-    font-size: var(--text-base);
-    font-weight: var(--font-weight-normal);
+    font-weight: var(--hz-weight-regular);
+    line-height: var(--hz-leading-body);
     overflow-wrap: anywhere;
 }
 
-.note-row time {
-    justify-self: end;
-    color: var(--color-muted);
-    font-size: var(--text-sm);
-}
-
-.tags {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: var(--spacing-xs);
+.note-row__date {
+    color: var(--hz-text);
+    opacity: .4;
+    white-space: nowrap;
 }
