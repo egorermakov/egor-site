@@ -561,3 +561,18 @@ a {
     animation-delay: 0s !important;
   }
 }
+
+.post-date {
+  color: var(--muted-foreground);
+}
+
+@media (max-width: 640px) {
+  .post-date {
+    display: block;
+    margin-top: 2px;
+  }
+
+  .post-date-separator {
+    display: none;
+  }
+}
