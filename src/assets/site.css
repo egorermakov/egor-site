@@ -306,6 +306,12 @@ a {
   margin: 0;
 }
 
+@media (width <=759px) {
+  .archive-title {
+    margin-bottom: 12px;
+  }
+}
+
 .post {
   max-width: var(--measure);
 }
