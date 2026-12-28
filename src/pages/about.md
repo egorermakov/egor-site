@@ -19,6 +19,7 @@ metadescription: "Специализация, технологии, опыт и 
 
 - PHP 8+, JavaScript
 - WordPress, MODX, Laravel
+- Gutenberg, ACF, Carbon Fields, WooCommerce
 - HTML, CSS, SCSS, Tailwind CSS
 - MySQL, REST API
 - Docker, Vite, Git
