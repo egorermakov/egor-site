@@ -10,18 +10,11 @@ eleventyComputed:
   title: "Записи с тегом: {{ tagPage.name }}"
 ---
 
-<main>
-<section class="tag-archive"> 
-
-  <h1>Записи с тегом: {{ tagPage.name }}</h1>
-
-  <ul class="notes-list">
-    {% for post in tagPage.posts %}
+<section aria-labelledby="tag-title">
+  <h1 id="tag-title" class="archive-title page-enter">{{ tagPage.name }}</h1>
+  <ol class="post-list">
+    {% for post in tagPage.posts | reverse %}
       {% include "components/note-row.njk" %}
     {% endfor %}
-  </ul>
-  
+  </ol>
 </section>
-</main>
-
-

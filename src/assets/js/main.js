@@ -1,72 +1,50 @@
-// // Yandex Metrika
-// (function () {
-//   const COUNTER_ID = "XXXXXXXX";
-//   const STORAGE_KEY = "ym_consent_accepted";
+const root = document.documentElement;
+const toggle = document.querySelector(".theme-toggle");
+const themeColor = document.querySelector('meta[name="theme-color"]');
 
-//   // Load counter
-//   function loadYandexMetrika() {
-//     if (window.ym) return;
+function applyTheme(dark) {
+  root.classList.toggle("dark", dark);
+  toggle.setAttribute("aria-pressed", String(dark));
+  toggle.setAttribute("aria-label", dark ? "Включить светлую тему" : "Включить тёмную тему");
+  themeColor.content = dark ? "#1c1c1c" : "#cccccc";
+}
 
-//     (function (m, e, t, r, i, k, a) {
-//       m[i] =
-//         m[i] ||
-//         function () {
-//           (m[i].a = m[i].a || []).push(arguments);
-//         };
-//       m[i].l = 1 * new Date();
+function restoreTheme() {
+  try {
+    applyTheme(localStorage.getItem("theme") === "dark");
+  } catch {
+    applyTheme(root.classList.contains("dark"));
+  }
+}
 
-//       for (let j = 0; j < document.scripts.length; j++) {
-//         if (document.scripts[j].src === r) return;
-//       }
+restoreTheme();
+window.addEventListener("pageshow", restoreTheme);
+toggle.hidden = false;
+toggle.addEventListener("click", () => {
+  const dark = !root.classList.contains("dark");
+  applyTheme(dark);
+  try {
+    localStorage.setItem("theme", dark ? "dark" : "light");
+  } catch {
+    // The page can switch themes even if storage is unavailable.
+  }
+});
 
-//       k = e.createElement(t);
-//       a = e.getElementsByTagName(t)[0];
-//       k.async = 1;
-//       k.src = r;
-//       a.parentNode.insertBefore(k, a);
-//     })(window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
-
-//     window.ym(COUNTER_ID, "init", {
-//       clickmap: true,
-//       trackLinks: true,
-//       accurateTrackBounce: true,
-//     });
-//   }
-
-//   // Initialize after DOM is ready
-//   function init() {
-//     const banner = document.getElementById("cookie-banner");
-//     const button = document.getElementById("cookie-accept");
-
-//     // Check consent
-//     if (localStorage.getItem(STORAGE_KEY) === "true") {
-//       loadYandexMetrika();
-//       return;
-//     }
-
-//     if (!banner || !button) return;
-
-//     // Show banner
-//     banner.classList.remove("hidden");
-
-//     // Accept cookies
-//     button.addEventListener("click", function () {
-//       localStorage.setItem(STORAGE_KEY, "true");
-//       banner.classList.add("hidden");
-
-//       loadYandexMetrika();
-//     });
-//   }
-
-//   if (document.readyState === "loading") {
-//     document.addEventListener("DOMContentLoaded", init);
-//   } else {
-//     init();
-//   }
-// })();
-
-// // Email obfuscation
-// document.querySelectorAll(".js-email").forEach(function (el) {
-//   const email = el.dataset.u + "@" + el.dataset.d;
-//   el.innerHTML = "<strong>" + email + "</strong>";
-// });
+const sortNav = document.querySelector(".site-sort");
+if (sortNav) {
+  const params = new URLSearchParams(location.search);
+  if ((params.get("sort") ?? params.get("order")) === "title") {
+    const list = document.querySelector(".post-list");
+    const collator = new Intl.Collator("ru", { numeric: true });
+    const items = Array.from(list.children);
+    items.sort((a, b) => collator.compare(
+      a.querySelector(".post-title").textContent,
+      b.querySelector(".post-title").textContent
+    ));
+    items.forEach((item, index) => item.style.setProperty("--i", index));
+    list.append(...items);
+    sortNav.querySelector("[aria-current]").removeAttribute("aria-current");
+    sortNav.querySelector('[href="?sort=title"]').setAttribute("aria-current", "true");
+  }
+  sortNav.hidden = false;
+}

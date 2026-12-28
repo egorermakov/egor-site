@@ -1,11 +1,16 @@
 ---
 layout: layouts/base.njk
+sortableNotes: true
 title: "Егор Ермаков — личный блог"
 metatitle: "Егор Ермаков — личный блог"
 metadescription: "Заметки о WordPress, PHP, веб-разработке и собственных проектах."
 permalink: /index.html
 ---
 
-<main class="notes-main">
-	{% include "partials/notes-section.njk" %}
-</main>
+<section aria-label="Записи">
+  <ol class="post-list">
+    {% for post in collections.posts | reverse %}
+      {% include "components/note-row.njk" %}
+    {% endfor %}
+  </ol>
+</section>

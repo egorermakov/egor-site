@@ -30,42 +30,7 @@ function isPost(data) {
   return /\/posts\/(?:[^/]+\.md|[^/]+\/index\.md)$/.test(normalizedPath);
 }
 
-function getRelatedPosts(
-  posts = [],
-  currentTags = [],
-  currentUrl = "",
-  limit = 5,
-  excludedUrl = "",
-) {
-  if (!Array.isArray(currentTags) || currentTags.length === 0) {
-    return [];
-  }
-
-  return posts
-    .filter((post) => post.url !== currentUrl && post.url !== excludedUrl)
-    .map((post) => {
-      const postTags = post.data?.tags ?? [];
-      const matches = postTags.filter((tag) =>
-        currentTags.includes(tag),
-      ).length;
-
-      return { post, matches };
-    })
-    .filter((item) => item.matches > 0)
-    .sort((a, b) => {
-      if (b.matches !== a.matches) {
-        return b.matches - a.matches;
-      }
-
-      return new Date(b.post.date) - new Date(a.post.date);
-    })
-    .slice(0, limit)
-    .map((item) => item.post);
-}
-
 export function configurePosts(eleventyConfig) {
-  eleventyConfig.addFilter("relatedPosts", getRelatedPosts);
-
   eleventyConfig.addGlobalData("eleventyComputed", {
     date: (data) => {
       if (!isPost(data)) return data.date;

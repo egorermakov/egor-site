@@ -1,26 +1,22 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-
-	<title>{% if metatitle %}{{ metatitle }}{% elif tag %}Тег: {{ tag.name }}{% else %}{{ title }}{% endif %}</title>
-	
-	{% include "../partials/meta.njk" %}
-
-	<link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | url }}">
-	<link rel="stylesheet" href="{{ '/assets/site.css' | url }}">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ metatitle or title }}</title>
+  {% include "partials/meta.njk" %}
+  <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | url }}">
+  <script>
+    try {
+      if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("dark");
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="{{ '/assets/site.css' | url }}">
+  <script type="module" src="{{ '/assets/js/main.js' | url }}"></script>
 </head>
-
 <body>
-	<div class="site-shell" id="top">
-		
-		{% include "partials/header.njk" %}
-
-		{{ content | safe }}
-
-	</div>
-
+  <a href="#content" class="skip-link">К содержанию</a>
+  {% include "partials/header.njk" %}
+  <main id="content" class="page-main" tabindex="-1">{{ content | safe }}</main>
 </body>
 </html>

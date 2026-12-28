@@ -1,25 +1,39 @@
 ---
-layout: layouts/base.njk
+layout: layouts/page.njk
 permalink: /about/
-title: Обо мне
-metatitle: "Обо мне — Егор Ермаков"
-metadescription: "Веб-разработчик. Пишу о разработке, делюсь заметками и рассказываю о собственных проектах."
+title: Об авторе
+metatitle: "Об авторе — Егор Ермаков"
+metadescription: "Специализация, технологии, опыт и контакты."
 ---
 
+Меня зовут Егор, я PHP-разработчик, специализируюсь на WordPress. Разрабатываю кастомные темы и плагины, работаю с интеграциями и серверной логикой. В собственных проектах использую Laravel. Уделяю внимание простой архитектуре, производительности и решениям без лишних зависимостей.
 
-<main class="content-main about-page">
-	<article class="max-w-[800px]!">
-		<h1 class="sr-only">{{ title }}</h1>
-		<div class="about-page__copy">
-			<p>PHP-разработчик, специализируюсь на WordPress. Разрабатываю кастомные темы и плагины. Работаю над собственными проектами на Laravel.</p>
+## Специализация
 
-			<p>Уделяю внимание простой архитектуре, производительности и отсутствию лишних зависимостей. Использую AI-агентов в разработке и экспериментирую с подходами к организации работы с ними.</p>
+- WordPress: темы, плагины и Gutenberg
+- PHP и Laravel
+- MODX
+- Верстка интерфейсов и современные CSS-инструменты
+- AI-агенты и автоматизация разработки
 
-			<p>Этот сайт — место, где я собираю рабочие заметки: от пошагового создания тем с нуля до прикладных решений для бэкенда и верстки.</p>
+## Технологии
 
-			<p>Мое резюме можно посмотреть на <a href="https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d" target="_blank" rel="noopener noreferrer">HeadHunter</a>, а некоторые проекты есть на <a href="https://github.com/egorermakov" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+- PHP 8+, JavaScript
+- WordPress, MODx, Laravel
+- HTML, CSS, SCSS, Tailwind CSS
+- MySQL, REST API
+- Docker, Vite, Git
+- Eleventy
 
-			<p>Если хотите пообщаться со мной, лучший способ — написать мне в <a href="https://t.me/egorermakov" target="_blank" rel="noopener noreferrer">Telegram</a> или <a href="https://x.com/egorermakov" target="_blank" rel="noopener noreferrer">X</a>.</p>
-		</div>
-	</article>
-</main>
+## Опыт
+
+- 2024 — 2026 · WordPress-разработчик, <a href="https://fix.ru/" target="_blank" rel="noopener noreferrer">FIX</a>
+- 2019 — 2024 · веб-разработчик, частная практика
+- 2012 — 2019 · веб-разработчик, гостиничная сеть
+
+## Контакты
+
+- <a href="https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d" target="_blank" rel="noopener noreferrer nofollow">Резюме (HeadHunter)</a>
+- <a href="https://t.me/egorermakov" target="_blank" rel="noopener noreferrer nofollow">Telegram</a>
+- <a href="https://github.com/egorermakov" target="_blank" rel="noopener noreferrer nofollow">GitHub</a>
+- <a href="https://x.com/egorermakov" target="_blank" rel="noopener noreferrer nofollow">X</a>
