@@ -2,7 +2,6 @@
   <a href="{{ post.url | url }}">
     <span class="post-title">{{ post.data.title }}</span>
     <span class="post-date">
-      <span class="post-date-separator"> — </span>
       <time datetime="{{ post.date | dateISO }}">{{ post.date | date }}</time>
     </span>
   </a>

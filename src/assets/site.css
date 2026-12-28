@@ -272,7 +272,8 @@ a {
 
 @media (width <=759px) {
   .post-list li {
-    margin-bottom: 8px;
+    /* margin-bottom: 8px; */
+    margin-bottom: 12px;
   }
 }
 
