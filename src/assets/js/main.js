@@ -1,3 +1,5 @@
+import "./keyboard-navigation.js";
+
 const root = document.documentElement;
 const toggle = document.querySelector(".theme-toggle");
 const themeColor = document.querySelector('meta[name="theme-color"]');
@@ -5,7 +7,10 @@ const themeColor = document.querySelector('meta[name="theme-color"]');
 function applyTheme(dark) {
   root.classList.toggle("dark", dark);
   toggle.setAttribute("aria-pressed", String(dark));
-  toggle.setAttribute("aria-label", dark ? "Включить светлую тему" : "Включить тёмную тему");
+  toggle.setAttribute(
+    "aria-label",
+    dark ? "Включить светлую тему" : "Включить тёмную тему",
+  );
   themeColor.content = dark ? "#1c1c1c" : "#cccccc";
 }
 
@@ -37,14 +42,18 @@ if (sortNav) {
     const list = document.querySelector(".post-list");
     const collator = new Intl.Collator("ru", { numeric: true });
     const items = Array.from(list.children);
-    items.sort((a, b) => collator.compare(
-      a.querySelector(".post-title").textContent,
-      b.querySelector(".post-title").textContent
-    ));
+    items.sort((a, b) =>
+      collator.compare(
+        a.querySelector(".post-title").textContent,
+        b.querySelector(".post-title").textContent,
+      ),
+    );
     items.forEach((item, index) => item.style.setProperty("--i", index));
     list.append(...items);
     sortNav.querySelector("[aria-current]").removeAttribute("aria-current");
-    sortNav.querySelector('[href="?sort=title"]').setAttribute("aria-current", "true");
+    sortNav
+      .querySelector('[href="?sort=title"]')
+      .setAttribute("aria-current", "true");
   }
   sortNav.hidden = false;
 }
