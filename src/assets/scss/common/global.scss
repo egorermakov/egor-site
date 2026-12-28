@@ -1,9 +1,18 @@
 :root {
-    --hz-paper: #d6d6d6;
+    --hz-page-offset-top: clamp(140px, 24vh, 280px);
+    --hz-paper: #dfe0e1;
+    --hz-accent: #38383b;
+    --hz-hover: #38383b;
+    --hz-brand: #38383b;
+    --hz-onaccent: #fff;
+    --hz-on-brand: #fff;
     --hz-size-h3: 1.75rem;
     --hz-ink: #000;
-    --hz-link: #000;
-    --hz-muted: color-mix(in srgb, var(--hz-ink) 90%, var(--hz-paper));
+    --hz-link: var(--hz-accent);
+    --hz-muted: #38383b;
+    --hz-border: #a8a6a1;
+    --hz-surface: #fff;
+    --hz-surface-subtle: #a8a6a1;
     font-size: 16px;
     color-scheme: light;
     scroll-behavior: smooth;
@@ -43,14 +52,17 @@ h1 {
     overflow-wrap: anywhere;
 }
 
-a {
-    color: inherit;
+a[href] {
+    color: rgb(0 0 0 / 50%);
     text-decoration: underline;
-    text-underline-offset: .2em;
+    text-decoration-color: currentColor;
+    text-underline-offset: var(--hz-space-4);
+    transition: color var(--hz-duration-fast) var(--hz-ease);
 }
 
-a:hover {
-    opacity: .95;
+a[href]:hover {
+    color: var(--hz-ink);
+    text-decoration: none;
 }
 
 strong,
@@ -68,7 +80,18 @@ button {
 }
 
 @media (prefers-reduced-motion: reduce) {
+    a[href] {
+        transition: none;
+    }
+
     :root {
         scroll-behavior: auto;
+    }
+}
+
+@media (max-width: 48rem) {
+    :root {
+        --hz-size-h2: var(--hz-size-h4);
+        --hz-size-h3: var(--hz-size-h4);
     }
 }

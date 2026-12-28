@@ -7,30 +7,27 @@ layout: layouts/base.njk
         <header class="article-header">
             <div class="article-meta">
                 <time datetime="{{ page.date | dateISO }}">{{ page.date | date }}</time>
-                <span><span aria-hidden="true">·</span> {{ content | readingTime }} мин</span>
+                <span aria-hidden="true">·</span>
+                <span>{{ content | readingTime }} мин</span>
             </div>
             <h1>{{ title }}</h1>
-            {% if tags %}
-                <div class="article-tags" aria-label="Теги">
-                    {% for tag in tags if tag != "posts" %}
-                        <a href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
-                    {% endfor %}
-                </div>
-            {% endif %}
-
         </header>
 
         <div class="article-body">
             {{ content | safe }}
         </div>
 
+        {% if tags and tags.length and (tags.length > 1 or tags[0] != "posts") %}
+            <div class="article-tags" aria-label="Теги">
+                {% for tag in tags if tag != "posts" %}
+                    <a href="/tags/{{ tag | slugify }}/">{{ tag }}</a>
+                {% endfor %}
+            </div>
+        {% endif %}
+
     </article>
 
     {% set nextPost = collections.posts | getNextCollectionItem(page) %}
     {% include "components/article-navigation.njk" %}
 
-    {% set relatedPosts = collections.posts | relatedPosts(tags, page.url, 3, nextPost.url) %}
-    
-    {% include "components/related-articles.njk" %}
-    
 </main>

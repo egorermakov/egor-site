@@ -1,6 +1,6 @@
 <li class="note-row">
 	<{{ noteHeading | default("h2") }}>
 		<a href="{{ post.url }}">{{ post.data.title }}</a>
-		<span class="note-row__date">— <time datetime="{{ post.date | dateISO }}">{{ post.date | monthYear }}</time></span>
+		<span class="note-row__date"><span aria-hidden="true">— </span><time datetime="{{ post.date | dateISO }}">{{ post.date | monthYear }}</time></span>
 	</{{ noteHeading | default("h2") }}>
 </li>

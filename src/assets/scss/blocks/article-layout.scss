@@ -1,19 +1,41 @@
-.site-shell > .article-main {
-    max-width: none;
+:root {
+    --hz-article-width: 640px;
 }
 
-.article-main > :is(article, .article-navigation) {
-    max-width: 680px;
+.article-main > .article-navigation {
+    width: 100%;
+    max-width: var(--hz-article-width);
+}
+
+.article-main :is(h1, h2, h3, h4, h5, h6) {
+    font-weight: var(--hz-weight-regular);
+    line-height: var(--hz-leading-heading);
+    letter-spacing: normal;
+    text-wrap: balance;
+}
+
+.article-main h1 {
+    font-size: var(--hz-size-h2);
+}
+
+.article-body :is(h2, h3, h4, h5, h6) {
+    font-size: var(--hz-size-h2);
 }
 
 .article-main > article:has(> .article-header) {
     display: flex;
     flex-direction: column;
-    gap: var(--hz-space-48);
 }
 
-@media (max-width: 700px) {
-    .article-main > article:has(> .article-header) {
-        gap: var(--hz-space-32);
-    }
+.article-main .article-header {
+    margin-block-end: var(--hz-space-48);
+}
+
+.article-main .article-body + .article-tags {
+    margin-block-start: var(--hz-space-32);
+}
+
+.article-main a:focus-visible {
+    outline: 1px solid var(--hz-ink);
+    outline-offset: 3px;
 }

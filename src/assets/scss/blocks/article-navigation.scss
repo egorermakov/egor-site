@@ -1,20 +1,27 @@
 .article-navigation {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: var(--hz-space-8);
-    margin-top: var(--hz-space-48);
+    margin-top: var(--hz-space-64);
     font-size: var(--hz-size-body);
+    font-weight: var(--hz-weight-regular);
+    line-height: var(--hz-leading-body);
 }
 
-.article-navigation a {
+.article-navigation a[href] {
+    color: var(--hz-ink);
     text-decoration: none;
-    color: var(--hz-text);
-    opacity: .4;
 }
 
-.article-navigation a:hover,
-.article-navigation a:focus-visible {
-    color: var(--hz-text);
-    opacity: 1;
+.article-navigation a[href]:hover {
+    opacity: .7;
+}
+
+@media (max-width: 48rem) {
+    .article-navigation {
+        margin-top: var(--hz-space-48);
+    }
+}
+
+@media (max-width: 40rem) {
+    .article-navigation {
+        margin-top: 40px;
+    }
 }
