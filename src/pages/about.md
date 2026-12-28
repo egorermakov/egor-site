@@ -19,7 +19,7 @@ metadescription: "Специализация, технологии, опыт и 
 ## Технологии
 
 - PHP 8+, JavaScript
-- WordPress, MODx, Laravel
+- WordPress, MODX, Laravel
 - HTML, CSS, SCSS, Tailwind CSS
 - MySQL, REST API
 - Docker, Vite, Git
