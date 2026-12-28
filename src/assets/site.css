@@ -63,7 +63,7 @@
   --muted-foreground: #666;
   --surface: #c2c2c2;
   --border: #0000002e;
-  --type-size: clamp(15px, .729rem + .857vw, 24px);
+  --type-size: clamp(16px, .729rem + .857vw, 24px);
   --type-leading: 1.5;
   --tracking: -.01em;
   --measure: 42.75rem;
