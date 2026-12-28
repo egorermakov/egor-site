@@ -35,9 +35,14 @@ metadescription: "Веб-разработчик. Пишу о разработк�
 - 2019 — 2024 · веб-разработчик, частная практика
 - 2012 — 2019 · веб-разработчик, гостиничная сеть
 
-## Контакты
 
-- <a href="https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d" target="_blank" rel="noopener noreferrer nofollow">Резюме (HeadHunter)</a>
-- <a href="https://t.me/egorermakov" target="_blank" rel="noopener noreferrer nofollow">Telegram</a>
-- <a href="https://github.com/egorermakov" target="_blank" rel="noopener noreferrer nofollow">GitHub</a>
-- <a href="https://x.com/egorermakov" target="_blank" rel="noopener noreferrer nofollow">X</a>
+
+<div class="contacts">
+	<h2>Контакты</h2>
+	<div class="contacts-links">
+		<a href="https://hh.ru/resume/df4b798bff10ca44ad0039ed1f34384c34466d" target="_blank" rel="noopener noreferrer nofollow">Резюме</a>
+		<a href="https://t.me/egorermakov" target="_blank" rel="noopener noreferrer nofollow">Telegram</a>
+		<a href="https://github.com/egorermakov" target="_blank" rel="noopener noreferrer nofollow">GitHub</a>
+		<a href="https://x.com/egorermakov" target="_blank" rel="noopener noreferrer nofollow">X</a>
+	</div>
+</div>

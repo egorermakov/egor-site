@@ -589,3 +589,15 @@ a {
 .post-date {
   color: var(--muted-foreground);
 }
+
+.contacts-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.contacts-links a + a::before {
+  content: "\00B7";
+  display: inline-block;
+  margin-right: 0.75rem;
+}
