@@ -67,7 +67,7 @@
   --type-leading: 1.5;
   --tracking: -.01em;
   --measure: 42.75rem;
-  --code-size: clamp(13px, calc(var(--type-size) * .66), 16px);
+  --code-size: clamp(14px, calc(var(--type-size) * .66), 16px);
   --gutter-left: 10vw;
   --gutter-right: 24px;
   --header-pad: 24px;
