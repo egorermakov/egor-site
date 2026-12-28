@@ -1,6 +1,8 @@
 ---
 layout: layouts/base.njk
 ---
+{% set prevPost = collections.posts | getPreviousCollectionItem(page) %}
+{% set nextPost = collections.posts | getNextCollectionItem(page) %}
 <article class="post page-enter">
   <p class="post-meta"><time datetime="{{ page.date | dateISO }}">{{ page.date | date }}</time></p>
   <h1 class="post-title">{{ title }}</h1>
@@ -13,3 +15,9 @@ layout: layouts/base.njk
     </footer>
   {% endif %}
 </article>
+<div
+  data-keyboard-navigation
+  data-prev-url="{% if prevPost %}{{ prevPost.url | url }}{% endif %}"
+  data-next-url="{% if nextPost %}{{ nextPost.url | url }}{% endif %}"
+  hidden
+></div>

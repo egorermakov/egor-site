@@ -18,12 +18,6 @@
   {% include "partials/header.njk" %}
   <main id="content" class="page-main" tabindex="-1">
     {{ content | safe }}
-    
-      <div 
-        data-keyboard-navigation 
-        data-prev-url="{{ prevPost.url if prevPost else '' }}"
-        data-next-url="{{ nextPost.url if nextPost else '' }}"
-      ></div>
   </main>
 </body>
 </html>
