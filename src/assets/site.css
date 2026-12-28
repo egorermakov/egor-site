@@ -270,7 +270,7 @@ a {
   animation-delay: calc(min(var(--i,0), 10) * 26ms);
 }
 
-@media (width <=759px) {
+@media (max-width: 809px) {
   .post-list li {
     /* margin-bottom: 8px; */
     margin-bottom: 12px;
@@ -306,7 +306,7 @@ a {
   margin: 0;
 }
 
-@media (width <=759px) {
+@media (max-width: 809px) {
   .archive-title {
     margin-bottom: 12px;
   }
@@ -414,6 +414,12 @@ a {
 
 .post-body li > * + * {
   margin-top: .5em;
+}
+
+@media (max-width: 809px) {
+  .post-body li + li {
+    margin-top: .25em;
+  }
 }
 
 .post-body ul > li:before {
