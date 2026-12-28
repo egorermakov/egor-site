@@ -555,6 +555,10 @@ a {
   text-wrap: pretty;
 }
 
+.about p + p {
+  margin-top: 1.5em;
+}
+
 .about h2 {
   font-size: inherit;
   font-weight: 400;
