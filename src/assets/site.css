@@ -264,6 +264,13 @@ a {
   animation: rise .52s var(--ease-out) both;
 }
 
+.post-list,
+.archive-list {
+  display: flex;
+  flex-direction: column;
+  gap: .25em;
+}
+
 .post-list {
   margin: 0;
   padding: 0;
@@ -276,9 +283,9 @@ a {
 }
 
 @media (max-width: 809px) {
-  .post-list li {
-    /* margin-bottom: 8px; */
-    margin-bottom: 12px;
+  .post-list,
+  .archive-list {
+    gap: 12px;
   }
 }
 
@@ -295,10 +302,6 @@ a {
 .post-list .post-date {
   color: var(--muted-foreground);
   white-space: nowrap;
-}
-
-.article-list li + li {
-  margin-top: .25em;
 }
 
 .article-list .post-title {
@@ -343,12 +346,6 @@ a {
   letter-spacing: inherit;
   color: var(--muted-foreground);
   margin: 0;
-}
-
-@media (max-width: 809px) {
-  .archive-title {
-    margin-bottom: 12px;
-  }
 }
 
 .post {
