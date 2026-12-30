@@ -5,6 +5,10 @@ const publicationDate = new Intl.DateTimeFormat("ru-RU", {
 });
 
 export function configureFilters(eleventyConfig) {
+  eleventyConfig.addFilter("dateFull", (date) =>
+    date.toISOString().slice(0, 10).split("-").reverse().join("/"),
+  );
+
   eleventyConfig.addFilter("dateISO", (date) =>
     date.toISOString().slice(0, 10),
   );

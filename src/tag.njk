@@ -12,8 +12,7 @@ eleventyComputed:
 
 <section aria-labelledby="tag-title">
   <h1 id="tag-title" class="archive-title page-enter">{{ tagPage.name }}</h1>
-  <p><a href="{{ '/tags/' | url }}">Все теги</a></p>
-  <ol class="post-list">
+  <ol class="post-list article-list">
     {% for post in tagPage.posts | reverse %}
       {% include "components/note-row.njk" %}
     {% endfor %}

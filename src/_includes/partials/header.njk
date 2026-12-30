@@ -1,19 +1,10 @@
 <header class="site-header">
   <a class="site-name" href="{{ '/' | url }}">{{ site.author.name }}</a>
-  {% if sortableNotes %}
-    <nav class="site-sort" aria-label="Порядок записей" hidden>
-      <a href="{{ '/' | url }}" aria-current="true">Новые</a>
-      <a href="?sort=title">А–Я</a>
-    </nav>
-  {% endif %}
-  <div class="site-actions">
-    {% if page.url == "/about/" %}
-      <a href="{{ '/' | url }}">Закрыть</a>
-    {% else %}
-      <a href="{{ '/about/' | url }}">Обо мне</a>
-    {% endif %}
-    <button type="button" class="theme-toggle" aria-pressed="false" aria-label="Включить тёмную тему" hidden>
-      <span class="theme-toggle-dot" aria-hidden="true"></span>
-    </button>
-  </div>
+  <nav class="header-nav" aria-label="Основная навигация">
+    <a href="{{ '/' | url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Заметки</a>
+    <a href="{{ '/about/' | url }}"{% if page.url == "/about/" %} aria-current="page"{% endif %}>Обо мне</a>
+  </nav>
+  <button type="button" class="theme-toggle" aria-pressed="false" aria-label="Включить тёмную тему" hidden>
+    <span class="theme-toggle-dot" aria-hidden="true"></span>
+  </button>
 </header>

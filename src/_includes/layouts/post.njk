@@ -6,7 +6,7 @@ layout: layouts/base.njk
 <article class="post page-enter">
   <p class="post-meta"><time datetime="{{ page.date | dateISO }}">{{ page.date | date }}</time></p>
   <h1 class="post-title">{{ title }}</h1>
-  <div class="post-body">{{ content | safe }}</div>
+  <div class="post-body article-content">{{ content | safe }}</div>
   {% set topics = tags | reject("equalto", "posts") | list %}
   {% if topics.length %}
     <footer class="post-tags">

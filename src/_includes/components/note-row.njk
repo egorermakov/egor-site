@@ -2,7 +2,7 @@
   <a href="{{ post.url | url }}">
     <span class="post-title">{{ post.data.title }}</span>
     <span class="post-date">
-      <time datetime="{{ post.date | dateISO }}">{{ post.date | date }}</time>
+      <time datetime="{{ post.date | dateISO }}">{{ post.date | dateFull }}</time>
     </span>
   </a>
 </li>
