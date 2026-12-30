@@ -9,7 +9,9 @@
   <script>
     try {
       const theme = localStorage.getItem("theme");
-      if (theme === "dark" || (theme !== "light" && matchMedia("(prefers-color-scheme: dark)").matches)) {
+      if (theme === "medium") {
+        document.documentElement.classList.add("medium");
+      } else if (theme === "dark" || (theme !== "light" && matchMedia("(prefers-color-scheme: dark)").matches)) {
         document.documentElement.classList.add("dark");
       }
     } catch {

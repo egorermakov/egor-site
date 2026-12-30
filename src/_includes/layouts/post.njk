@@ -4,7 +4,11 @@ layout: layouts/base.njk
 {% set prevPost = collections.posts | getPreviousCollectionItem(page) %}
 {% set nextPost = collections.posts | getNextCollectionItem(page) %}
 <article class="post page-enter">
-  <p class="post-meta"><time datetime="{{ page.date | dateISO }}">{{ page.date | date }}</time></p>
+  <p class="post-meta">
+    <time datetime="{{ page.date | dateISO }}">{{ page.date | date }}</time>
+    <span aria-hidden="true">·</span>
+    <span>{{ content | readingMinutes }} мин</span>
+  </p>
   <h1 class="post-title">{{ title }}</h1>
   <div class="post-body article-content">{{ content | safe }}</div>
   {% set topics = tags | reject("equalto", "posts") | list %}

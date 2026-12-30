@@ -45,6 +45,11 @@ export async function configureCodeBlocks(eleventyConfig) {
       highlight(source, language) {
         return highlighter.codeToHtml(source, {
           lang: supported.has(language) ? language : "text",
+          transformers: [{
+            pre(node) {
+              if (language) node.properties["data-language"] = language;
+            },
+          }],
           themes: { light: "paper-light", dark: "paper-dark" },
         });
       },
