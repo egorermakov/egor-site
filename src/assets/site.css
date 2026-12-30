@@ -537,35 +537,6 @@ a {
   color: var(--muted-foreground);
 }
 
-.post-navigation {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 1em;
-  max-width: var(--measure);
-  margin-top: 3.5em;
-}
-
-.related-posts {
-  max-width: var(--measure);
-  margin-top: 3.5em;
-}
-
-.related-posts h2 {
-  color: var(--muted-foreground);
-  font-size: inherit;
-  font-weight: 400;
-}
-
-.related-posts ul {
-  padding: 0;
-  list-style: none;
-}
-
-.tag-index-link {
-  margin-top: 2em;
-}
-
 .about {
   max-width: var(--measure);
 }

@@ -10,28 +10,11 @@ layout: layouts/base.njk
   {% set topics = tags | reject("equalto", "posts") | list %}
   {% if topics.length %}
     <footer class="post-tags">
-      <p class="post-tags-label"><a href="{{ '/tags/' | url }}">Темы</a></p>
+      <p class="post-tags-label">Темы</p>
       <p>{% for tag in topics %}{% if not loop.first %}, {% endif %}<a href="{{ '/tags/' | url }}{{ tag | slugify }}/">{{ tag }}</a>{% endfor %}</p>
     </footer>
   {% endif %}
 </article>
-{% if prevPost or nextPost %}
-  <nav class="post-navigation" aria-label="Навигация между записями">
-    {% if prevPost %}<a rel="prev" href="{{ prevPost.url | url }}">← Предыдущая</a>{% endif %}
-    {% if nextPost %}<a rel="next" href="{{ nextPost.url | url }}">Следующая →</a>{% endif %}
-  </nav>
-{% endif %}
-{% set related = collections.posts | relatedPosts(tags, page.url) %}
-{% if related | length %}
-  <section class="related-posts" aria-labelledby="related-title">
-    <h2 id="related-title">Читайте также</h2>
-    <ul>
-      {% for post in related %}
-        <li><a href="{{ post.url | url }}">{{ post.data.title }}</a></li>
-      {% endfor %}
-    </ul>
-  </section>
-{% endif %}
 <div
   data-keyboard-navigation
   data-prev-url="{% if prevPost %}{{ prevPost.url | url }}{% endif %}"
