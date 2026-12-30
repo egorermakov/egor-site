@@ -1,18 +1,6 @@
-<svg width="180" height="180" viewBox="0 0 180 180"
-  fill="none" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    @media (prefers-color-scheme: light) {
-      .background { fill: #000000; }
-      .foreground { fill: #ffffff; }
-    }
-    @media (prefers-color-scheme: dark) {
-      .background { fill: #ffffff; }
-      .foreground { fill: #000000; }
-    }
-  </style>
-
-  <rect class="background" width="180" height="180" rx="37"/>
-
-  <path class="foreground"
-    d="M48 42H132V62H68V80H116V100H68V118H132V138H48V42Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Егор Ермаков</title>
+  <rect width="32" height="32" rx="8" fill="#141923"/>
+  <path d="M7 7h14v3H10v4h9v3h-9v5h11v3H7z" fill="#EDF1FA"/>
+  <circle cx="25" cy="7" r="3" fill="#34D399"/>
 </svg>

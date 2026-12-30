@@ -42,7 +42,7 @@ export function configureCollections(eleventyConfig) {
 
     return [...tags.entries()]
       .map(([name, count]) => ({ name, count }))
-      .sort((a, b) => a.name.localeCompare(b.name, "ru"));
+      .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "ru"));
   });
 
   eleventyConfig.addCollection("tagPosts", function (collectionApi) {

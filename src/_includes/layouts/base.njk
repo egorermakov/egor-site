@@ -8,13 +8,19 @@
   <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | url }}">
   <script>
     try {
-      if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("dark");
-    } catch {}
+      const theme = localStorage.getItem("theme");
+      if (theme === "dark" || (theme !== "light" && matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.classList.add("dark");
+      }
+    } catch {
+      if (matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.classList.add("dark");
+    }
   </script>
   <link rel="stylesheet" href="{{ '/assets/site.css' | url }}">
   <script type="module" src="{{ '/assets/js/main.js' | url }}"></script>
 </head>
 <body>
+  <a class="skip-link" href="#content">К содержанию</a>
   {% include "partials/header.njk" %}
   <main id="content" class="page-main" tabindex="-1">
     {{ content | safe }}

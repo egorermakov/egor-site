@@ -16,14 +16,20 @@ function applyTheme(dark) {
 
 function restoreTheme() {
   try {
-    applyTheme(localStorage.getItem("theme") === "dark");
+    const theme = localStorage.getItem("theme");
+    applyTheme(theme === "dark" || (theme !== "light" && systemTheme.matches));
   } catch {
     applyTheme(root.classList.contains("dark"));
   }
 }
 
+const systemTheme = matchMedia("(prefers-color-scheme: dark)");
 restoreTheme();
 window.addEventListener("pageshow", restoreTheme);
+systemTheme.addEventListener("change", restoreTheme);
+window.addEventListener("storage", (event) => {
+  if (event.key === "theme" || event.key === null) restoreTheme();
+});
 toggle.hidden = false;
 toggle.addEventListener("click", () => {
   const dark = !root.classList.contains("dark");
