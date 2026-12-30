@@ -683,6 +683,10 @@ a {
   margin-top: 1lh;
 }
 
+.about > p:nth-of-type(2) {
+  text-wrap: balance;
+}
+
 .about h2 {
   font-size: inherit;
   font-weight: 400;
@@ -699,6 +703,10 @@ a {
 .about ul {
   margin: 0;
   list-style: none;
+}
+
+.about > h2 + ul {
+  margin-top: .25em;
 }
 
 @media (prefers-reduced-motion: reduce) {
