@@ -95,14 +95,15 @@
 }
 
 .medium {
-  color-scheme: light;
-  --background: #94928d;
-  --foreground: #111111;
-  --muted-foreground: #292824;
-  --surface: #87857f;
-  --border: #00000038;
-}
+    color-scheme: light;
 
+    --background: #D5F542;
+    --foreground: #171A0D;
+    --muted-foreground: #4B5429;
+    --surface: #C4E331;
+    --border: #171A0D38;
+  }
+  
 @media (max-width: 809px) {
   :root {
     --type-size: 18px;
