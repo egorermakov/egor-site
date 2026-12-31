@@ -533,6 +533,7 @@ a {
 }
 
 .post-body :not(pre) > code {
+  overflow-wrap: anywhere;
   font-size: var(--code-size);
   letter-spacing: 0;
   background-color: var(--surface);
