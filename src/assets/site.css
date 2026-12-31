@@ -310,7 +310,6 @@ a {
 
 .post-list .post-title {
   text-decoration: none;
-  transition: color 250ms ease;
 }
 
 .post-list .post-date {
@@ -324,12 +323,20 @@ a {
 
 .article-list .post-date {
   font-variant-numeric: tabular-nums;
-  transition: color 250ms ease;
 }
 
-.article-list a:hover .post-date,
-.article-list a:focus-visible .post-date {
-  color: var(--foreground);
+.article-list a {
+  border-radius: 0;
+  transition: background-color 180ms ease;
+}
+
+.article-list a:hover,
+.article-list a:focus-visible {
+  background-color: color-mix(in srgb, var(--foreground) 5%, var(--background));
+}
+
+.article-list a:focus-visible {
+  outline: none;
 }
 
 .home-list,
@@ -348,10 +355,6 @@ a {
   .article-list .post-date {
     text-align: right;
   }
-}
-
-.post-list a:hover .post-title, .post-list a:focus-visible .post-title {
-  color: var(--muted-foreground);
 }
 
 .archive-title {
