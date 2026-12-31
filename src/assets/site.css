@@ -67,7 +67,7 @@
   --type-leading: 1.5;
   --tracking: -.01em;
   --measure: 42.75rem;
-  --code-size: 0.875rem;
+  --code-size: 16px;
   --gutter-left: min(10vw, 192px);
   --gutter-right: 24px;
   --header-pad: 24px;
@@ -106,12 +106,10 @@
   
 @media (max-width: 809px) {
   :root {
-    --type-size: 18px;
-    --code-size: 18px;
     --gutter-left: 16px;
     --gutter-right: 16px;
     --header-pad: 16px;
-    --page-top: 32px;
+    --page-top: 64px;
     --page-bottom: 64px;
   }
 }
