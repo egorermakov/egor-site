@@ -578,7 +578,7 @@ a {
   height: 2em;
   padding: .35em;
   border: 0;
-  border-radius: .35em;
+  border-radius: 0;
   background: transparent;
   color: var(--foreground);
   font-size: var(--code-size);
@@ -610,7 +610,9 @@ a {
 @media (max-width: 809px) {
   .copy-message {
     transform: translate(-100%, -50%);
-    max-width: calc(100vw - 5rem);
+    width: max-content;
+    max-width: calc(100vw - 16px);
+    text-align: left;
   }
 }
 

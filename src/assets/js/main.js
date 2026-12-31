@@ -91,7 +91,7 @@ document.querySelectorAll("pre").forEach((pre, index) => {
     popover.showPopover();
     if (window.matchMedia("(max-width: 809px)").matches) {
       popover.style.top = `${bounds.top + bounds.height / 2}px`;
-      popover.style.left = `${bounds.left - 8}px`;
+      popover.style.left = `${Math.max(popover.offsetWidth + 8, bounds.left - 8)}px`;
       return;
     }
     const halfWidth = popover.offsetWidth / 2;
