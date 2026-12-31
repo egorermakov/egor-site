@@ -5,7 +5,7 @@ layout: layouts/base.njk
 {% set nextPost = collections.posts | getNextCollectionItem(page) %}
 <article class="post page-enter">
   <p class="post-meta">
-    <time datetime="{{ page.date | dateISO }}">{{ page.date | date }}</time>
+    <time datetime="{{ page.date | dateISO }}">{{ page.date | dateFull }}</time>
     <span aria-hidden="true">·</span>
     <span>{{ content | readingMinutes }} мин</span>
   </p>
