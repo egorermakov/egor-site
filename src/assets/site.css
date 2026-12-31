@@ -111,7 +111,7 @@
     --gutter-left: 16px;
     --gutter-right: 16px;
     --header-pad: 16px;
-    --page-top: calc(var(--gutter-left) * 2);
+    --page-top: 64px;
     --page-bottom: var(--page-top);
   }
 }
