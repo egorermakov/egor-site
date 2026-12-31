@@ -18,7 +18,6 @@ tags:
 <?php get_header(); ?>
 
 <?php if ( have_posts() ) : ?>
-
     <?php while ( have_posts() ) : the_post(); ?>
 
         <article <?php post_class(); ?>>
@@ -34,11 +33,8 @@ tags:
         </article>
 
     <?php endwhile; ?>
-
 <?php else : ?>
-
     <p>Записей пока нет.</p>
-
 <?php endif; ?>
 
 <?php get_footer(); ?>
