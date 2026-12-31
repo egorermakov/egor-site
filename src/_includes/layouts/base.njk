@@ -22,9 +22,8 @@
   <script type="module" src="{{ '/assets/js/main.js' | url }}"></script>
 </head>
 <body>
-  <a class="skip-link" href="#content">К содержанию</a>
   {% include "partials/header.njk" %}
-  <main id="content" class="page-main" tabindex="-1">
+  <main id="content" class="page-main">
     {{ content | safe }}
   </main>
 </body>

@@ -111,8 +111,8 @@
     --gutter-left: 16px;
     --gutter-right: 16px;
     --header-pad: 16px;
-    --page-top: 64px;
-    --page-bottom: var(--page-top);
+    --page-top: 32px;
+    --page-bottom: 64px;
   }
 }
 
@@ -150,22 +150,6 @@ a {
 :focus-visible {
   outline: 2px solid var(--foreground);
   outline-offset: 4px;
-}
-
-.skip-link {
-  position: absolute;
-  top: 0;
-  left: -9999px;
-}
-
-.skip-link:focus-visible {
-  z-index: 100;
-  background-color: var(--foreground);
-  color: var(--background);
-  outline-offset: 0;
-  padding: .25em .5em;
-  top: 12px;
-  left: 12px;
 }
 
 .site-header {
