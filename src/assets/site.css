@@ -207,7 +207,7 @@ a {
   height: 1.5em;
   color: inherit;
   cursor: pointer;
-  background: var(--surface);
+  background: transparent;
   border: 2px solid var(--muted-foreground);
   border-radius: 9999px;
   flex: none;
