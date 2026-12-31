@@ -67,7 +67,7 @@
   --type-leading: 1.5;
   --tracking: -.01em;
   --measure: 42.75rem;
-  --code-size: clamp(16px, calc(16px + (100vw - 768px) / 336), 18px);
+  --code-size: 0.875rem;
   --gutter-left: min(10vw, 192px);
   --gutter-right: 24px;
   --header-pad: 24px;
@@ -110,7 +110,8 @@
     --gutter-left: 16px;
     --gutter-right: 16px;
     --header-pad: 16px;
-    --page-bottom: 104px;
+    --page-top: calc(var(--gutter-left) * 2);
+    --page-bottom: var(--page-top);
   }
 }
 
